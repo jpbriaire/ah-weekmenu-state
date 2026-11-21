@@ -1,5 +1,14 @@
 # Weekmenu-geschiedenis
 
+## Week 48 (2026) — 23-11 t/m 27-11
+Verzonden: 2026-11-21
+
+- Maandag 23-11: Geroosterde Italiaanse kip met groenten van de bakplaat — eiwit: AH Scharrel kipfilet (kip)
+- Dinsdag 24-11: Classic American cheeseburger met coleslaw en tomatensalade — eiwit: AH Runderhamburger (rund)
+- Woensdag 25-11: Pasta met burrata, tomaat en paprika — eiwit: Zanetti Burrata (vegetarisch/kaas)
+- Donderdag 26-11: Filetlapjes met uiensaus, sperziebonen en stokbrood — eiwit: AH Filetlapjes à la minute (varken)
+- Vrijdag 27-11: Spaanse kippenstoof met paprika en chorizo — eiwit: AH Kipfilethaasjes + AH Chorizo blokjes (kip/varken)
+
 ## Week 47 (2026) — 16-11 t/m 20-11
 Verzonden: 2026-11-14
 
