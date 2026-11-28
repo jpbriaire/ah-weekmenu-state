@@ -1,5 +1,14 @@
 # Weekmenu-geschiedenis
 
+## Week 49 (2026) — 30-11 t/m 04-12
+Verzonden: 2026-11-28
+
+- Maandag 30-11: Kalkoenschnitzel met citroen-bieslookpesto, aardappelkoekjes en courgette — eiwit: AH Kalkoenfilet schnitzel (kalkoen)
+- Dinsdag 01-12: Bifteki — Griekse gehaktburgers met feta, pitabroodjes en tzatziki — eiwit: AH Rundergehakt (rund)
+- Woensdag 02-12: Spaghetti bolognese met plantaardig gehakt, cherrytomaten en rucola — eiwit: AH Terra Plantaardig gehakt (vegetarisch)
+- Donderdag 03-12: Eendenborst met sinaasappelsaus, geroosterde groente en stokbrood — eiwit: AH Excellent Scharrel eendenborstfilet (eend)
+- Vrijdag 04-12: Hertenbiefstuk met specerijen-portsaus, sperziebonen en stokbrood — eiwit: AH Excellent Hertenbiefstuk (hert)
+
 ## Week 48 (2026) — 23-11 t/m 27-11
 Verzonden: 2026-11-21
 
