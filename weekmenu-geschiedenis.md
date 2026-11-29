@@ -3,11 +3,11 @@
 ## Week 49 (2026) — 30-11 t/m 04-12
 Verzonden: 2026-11-29 (handmatige nieuwe versie; vervangt de run van 2026-11-28 met eend/hert)
 
-- Maandag 30-11: Kipshoarma met pita, knoflooksaus en paprika — eiwit: AH Scharrel kip shoarma (kip)
-- Dinsdag 01-12: Klassieke hutspot met rookworst — eiwit: Unox Rookworst Gelders (varken)
-- Woensdag 02-12: Quiche spinazie-geitenkaas met tomatensalade en stokbrood — eiwit: AH Quiche spinazie geitenkaas (vegetarisch)
-- Donderdag 03-12: Spaghetti bolognese met verse spaghetti — eiwit: AH Rundergehakt (rund)
-- Vrijdag 04-12: Kiprolletjes met pesto en spek, Italiaanse groente en ciabatta — eiwit: kipfilet + AH Gerookt ontbijtspek (kip)
+- Maandag 30-11: Kipshoarma met pita, knoflooksaus en paprika — eiwit: AH Scharrel kip shoarma (kip) — recept: https://www.ah.nl/allerhande/recept/R-R1194510/kipshoarma-met-pita-en-paprika
+- Dinsdag 01-12: Klassieke hutspot met rookworst — eiwit: Unox Rookworst Gelders (varken) — recept: https://www.ah.nl/allerhande/recept/R-R1192924/hutspot
+- Woensdag 02-12: Quiche spinazie-geitenkaas met tomatensalade en stokbrood — eiwit: AH Quiche spinazie geitenkaas (vegetarisch) — recept: https://www.ah.nl/allerhande/recept/R-R810630/spinazietaart-met-geitenkaas
+- Donderdag 03-12: Spaghetti bolognese met verse spaghetti — eiwit: AH Rundergehakt (rund) — recept: https://www.ah.nl/allerhande/recept/R-R1190390/snelle-spaghetti-bolognese
+- Vrijdag 04-12: Kiprolletjes met pesto en spek, Italiaanse groente en ciabatta — eiwit: kipfilet + AH Gerookt ontbijtspek (kip) — recept: https://www.ah.nl/allerhande/recept/R-R351652/kiprolletjes-met-italiaanse-wokmix
 
 ## Week 48 (2026) — 23-11 t/m 27-11
 Verzonden: 2026-11-21
