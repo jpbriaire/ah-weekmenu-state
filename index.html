@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Feed · weekmenu</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3Erect%7Bfill:%236a4fd6%7Dg%7Bcolor:%23ffffff%7D%40media (prefers-color-scheme:dark)%7Brect%7Bfill:%23a08cff%7Dg%7Bcolor:%23160c3a%7D%7D%3C/style%3E%3Crect width='32' height='32' rx='8'/%3E%3Cg transform='translate(5 5) scale(.9167)' fill='none' stroke='currentColor' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11h16a8 8 0 0 1-16 0z'/%3E%3Cpath d='M9.5 3.8c-.8 1 .8 2 0 3.2M14.5 3.8c-.8 1 .8 2 0 3.2'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="description" content="Vijf avondmaaltijden per week op basis van de AH-bonus.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Design v2.3 · tokens.css (volledig) + de delen van design.css die Feed gebruikt */
-/* Design · design tokens · v2.3 (2026-11-29)
+/* Design v2.5 · tokens.css (volledig) + de delen van design.css die Feed gebruikt */
+/* Design · design tokens · v2.5 (2026-11-29)
    Eén bron voor alle apps en tools. Kopieer dit bestand (of plak het inline) en zet
    daarna alleen de app-laag: --app-accent / --app-accent-dark (en eventueel --app-font-display).
    Licht en donker volgen het systeem; data-theme="light|dark" op <html> overschrijft dat. */
@@ -221,6 +222,11 @@ img { max-width: 100%; }
 .app-header { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); height: 64px; }
 .app-header .right { display: flex; align-items: center; gap: var(--s-3); font-size: var(--fs-sm); color: var(--ink-3); }
 .app-header.sticky { position: sticky; top: 0; z-index: var(--z-sticky); background: color-mix(in srgb, var(--bg) 86%, transparent); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+/* Header, app-merk: het eigen icoon van de app (Design.apps) op een tegel in zijn accent, vóór de naam.
+   <span class="brand"><span class="tile"><i data-icon="bolt"></i></span>Charge</span> */
+.brand { display: inline-flex; align-items: center; gap: var(--s-3); }
+.brand > .tile { width: 28px; height: 28px; border-radius: 8px; background: var(--c, var(--accent)); color: var(--c-ink, var(--accent-ink)); }
+.brand > .tile .ico { width: 16px; height: 16px; stroke-width: 1.8; }
 /* Status: stip + tekst ("Live · bijgewerkt 09:27") */
 .status { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-sm); color: var(--ink-3); white-space: nowrap; }
 .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ink-3); flex: none; }
@@ -302,6 +308,16 @@ img { max-width: 100%; }
 .tile .ico { vertical-align: 0; }
 .tile.solid { background: var(--c, var(--ink)); color: var(--c-ink, var(--bg)); }
 .tile.lg { width: 44px; height: 44px; border-radius: 12px; }
+/* Tegel in de kleur van een andere app: data-a="teal" op een tegel, kaart of rij zet --c en --c-ink op het accent
+   van die app, licht en donker (bijvoorbeeld in Hub). Waarden gelijk aan de presets in tokens.css. */
+[data-a="blauw"]  { --c-l: #355fd6; --c-d: #6c93ff; --c-id: #071230; }
+[data-a="kobalt"] { --c-l: #2f4bff; --c-d: #7c93ff; --c-id: #0b1022; }
+[data-a="inkt"]   { --c-l: #141518; --c-d: #f2f2f0; --c-id: #0b0b0c; }
+[data-a="teal"]   { --c-l: #0e7c86; --c-d: #3fc9c0; --c-id: #04201f; }
+[data-a="violet"] { --c-l: #6a4fd6; --c-d: #a08cff; --c-id: #160c3a; }
+[data-a] { --c: var(--c-l); --c-ink: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) [data-a] { --c: var(--c-d); --c-ink: var(--c-id); } }
+:root[data-theme="dark"] [data-a] { --c: var(--c-d); --c-ink: var(--c-id); }
 /* Link-rij: een rij in een .list die naar iets anders gaat (een app, een pagina, een detail).
    Hover en toetsenbordfocus geven dezelfde reactie: het vlak licht op, de tegel wordt vol
    en kantelt licht, de pijl schuift mee. Hover alleen op apparaten met een muis. */
@@ -407,10 +423,10 @@ mark { background: color-mix(in srgb, var(--accent) 24%, transparent); color: in
 }
 </style>
 <script>
-/* Design v2.3 · design.js */
-/* Design · hulpscripts · v2.3 (2026-11-29)
+/* Design v2.5 · design.js */
+/* Design · hulpscripts · v2.5 (2026-11-29)
    Gewoon script, geen module en geen buildstap: plak inline of laad met <script src>.
-   Alles hangt onder window.Design: Design.theme, Design.fmt, Design.icon, Design.icons. */
+   Alles hangt onder window.Design: Design.theme, Design.fmt, Design.icon, Design.icons, Design.spark, Design.apps. */
 (function () {
   const B = (window.Design = window.Design || {});
 
@@ -557,7 +573,46 @@ mark { background: color-mix(in srgb, var(--accent) 24%, transparent); color: in
     sparkle: '<path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1-5.1-1.9 5.1-1.9z"/><path d="M19 16v4M17 18h4"/>',
     more: dotC(5.5, 12) + dotC(12, 12) + dotC(18.5, 12),
     menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+    // App icons (see Design.apps): only for the mark of an app, never as a UI icon.
+    bolt: '<path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/>',
+    pulse: '<path d="M3 12h4l2.5 6 5-12 2.5 6h4"/>',
+    layers: '<path d="M12 4l8.5 4.5L12 13 3.5 8.5z"/><path d="M3.5 12.5L12 17l8.5-4.5M3.5 16.5L12 21l8.5-4.5"/>',
+    hanger: '<path d="M10 7.5a2 2 0 1 1 2 2V11"/><path d="M12 11l8.5 7h-17z"/>',
+    bowl: '<path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9.5 3.8c-.8 1 .8 2 0 3.2M14.5 3.8c-.8 1 .8 2 0 3.2"/>',
+    jar: '<rect x="5.5" y="8.5" width="13" height="12" rx="2.5"/><path d="M7 4h10v4.5H7zM9 13.5h6"/>',
   };
+
+  /* ── Apps ────────────────────────────────────────────────
+     Elke app, agent en tool heeft één icoon, overal hetzelfde: favicon, merk in de header en tegel in Hub.
+     accent is een preset uit tokens.css; null betekent nog geen accent (dan inkt).
+     Favicons: python3 tools/app-icons.py. Houd dit gelijk aan het register in richtlijnen §14. */
+  B.apps = {
+    balance: { name: 'Balance', icon: 'chart', accent: 'inkt' },
+    charge: { name: 'Charge', icon: 'bolt', accent: 'teal' },
+    feed: { name: 'Feed', icon: 'bowl', accent: 'violet' },
+    wear: { name: 'Wear', icon: 'hanger', accent: 'kobalt' },
+    signal: { name: 'Signal', icon: 'wifi', accent: 'blauw' },
+    hub: { name: 'Hub', icon: 'grid', accent: 'inkt' },
+    design: { name: 'Design', icon: 'layers', accent: 'inkt' },
+    pulse: { name: 'Pulse', icon: 'pulse', accent: null },
+    cadence: { name: 'Cadence', icon: 'list', accent: null },
+    cue: { name: 'Cue', icon: 'eye', accent: null },
+    pantry: { name: 'Pantry', icon: 'jar', accent: null },
+  };
+  /* ── Mini-grafiek ────────────────────────────────────────
+     Design.spark([12, 18, null, 25], { on: 3 }) geeft een <svg class="spark"> met een staaf
+     per waarde; null is geen staaf. on: index of lijst van indexen die vol kleuren. Kleur via --c. */
+  B.spark = (values, { on = [] } = {}) => {
+    const sel = new Set([].concat(on)), n = values.length || 1, w = 120 / n;
+    const max = Math.max(0.0001, ...values.map((v) => Math.abs(v || 0)));
+    const bars = values.map((v, i) => {
+      if (v == null || v === 0) return '';
+      const h = Math.max(1.5, Math.abs(v) / max * 32);
+      return `<rect${sel.has(i) ? ' class="on"' : ''} x="${(i * w + w * .18).toFixed(2)}" y="${(34 - h).toFixed(2)}" width="${(w * .64).toFixed(2)}" height="${h.toFixed(2)}" rx="1"/>`;
+    }).join('');
+    return `<svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none" aria-hidden="true">${bars}</svg>`;
+  };
+
   B.icon = (name, cls = '') =>
     `<svg class="ico ${cls}" viewBox="0 0 24 24" aria-hidden="true">${P[name] || ''}</svg>`;
   B.icons = {
@@ -575,7 +630,7 @@ mark { background: color-mix(in srgb, var(--accent) 24%, transparent); color: in
 <body>
 <div class="page narrow">
   <header class="app-header">
-    <span class="brand">Feed</span>
+    <span class="brand"><span class="tile"><i data-icon="bowl"></i></span>Feed</span>
     <div class="right">
       <span class="status" id="status"><span class="dot pulse"></span>Laden</span>
       <button class="icon-btn" id="themeBtn" aria-label="Wissel licht en donker"><i data-icon="contrast"></i></button>
