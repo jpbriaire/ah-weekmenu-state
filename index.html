@@ -216,6 +216,15 @@
     color: var(--text-primary);
     line-height: 1.4;
   }
+  .dish-recipe {
+    display: inline-block;
+    margin-top: 3px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .dish-recipe:hover { text-decoration: underline; }
 
   .empty-note {
     padding: 40px 20px;
@@ -257,10 +266,11 @@
       const dishes = lines
         .filter((l) => l.startsWith('- '))
         .map((l) => {
-          const m = l.match(/^- (\S+)\s+(\d{2}-\d{2}):\s*(.+?)(?:\s*—\s*eiwit:.*)?$/);
+          const m = l.match(/^- (\S+)\s+(\d{2}-\d{2}):\s*(.+?)(?:\s*—\s*(?:eiwit|recept):.*)?$/);
           if (!m) return null;
           const [, day, date, dish] = m;
-          return { day, date, dish: dish.trim() };
+          const r = l.match(/—\s*recept:\s*(https:\/\/\S+)/);
+          return { day, date, dish: dish.trim(), recept: r ? r[1] : null };
         })
         .filter(Boolean);
       return { weekNum: Number(weekNum), year: Number(year), range, verzonden, dishes };
@@ -296,7 +306,7 @@
       const dishRows = w.dishes.map((d) => `
         <li class="dish-row">
           <span class="dish-day">${d.day}<span class="dish-date">${d.date}</span></span>
-          <span class="dish-name">${escapeHtml(d.dish)}</span>
+          <span class="dish-name">${escapeHtml(d.dish)}${d.recept ? `<br><a class="dish-recipe" href="${escapeHtml(d.recept)}" target="_blank" rel="noopener">Bekijk recept →</a>` : ''}</span>
         </li>`).join('');
       return `
         <article class="week-card${i === 0 ? ' open' : ''}" data-index="${i}">
