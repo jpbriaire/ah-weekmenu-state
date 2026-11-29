@@ -1,150 +1,607 @@
-<!DOCTYPE html>
-<html lang="nl">
+<!doctype html>
+<html lang="nl" data-accent="violet">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AH Weekmenu</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feed · weekmenu</title>
+<meta name="description" content="Vijf avondmaaltijden per week op basis van de AH-bonus.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root {
-    color-scheme: light;
-    --bg: #f3f4f2;
-    --surface: #ffffff;
-    --ink: #17191c;
-    --ink-2: #50565f;
-    --ink-3: #6b717a;
-    --line: rgba(23,25,28,0.08);
-    --line-2: rgba(23,25,28,0.14);
-    --accent: #23744a;
-    --today: rgba(35,116,74,0.07);
-    --kip: #e9b52c; --varken: #e28fb4; --rund: #e0795c; --vega: #6fbf8b; --overig: #b9bec5;
-    --tint: 22%;
-    --mark: rgba(233,181,44,0.35);
-    --shadow: 0 1px 2px rgba(23,25,28,0.04), 0 6px 20px rgba(23,25,28,0.05);
+/* Design v2.3 · tokens.css (volledig) + de delen van design.css die Feed gebruikt */
+/* Design · design tokens · v2.3 (2026-11-29)
+   Eén bron voor alle apps en tools. Kopieer dit bestand (of plak het inline) en zet
+   daarna alleen de app-laag: --app-accent / --app-accent-dark (en eventueel --app-font-display).
+   Licht en donker volgen het systeem; data-theme="light|dark" op <html> overschrijft dat. */
+
+:root {
+  color-scheme: light;
+
+  /* ── Neutraal ─────────────────────────────────────────── */
+  --bg: #f4f4f2;              /* pagina: warm gebroken wit */
+  --surface: #ffffff;         /* panelen, menu's, invoer */
+  --surface-2: #f8f8f6;       /* hover in lijsten, zachte vlakken */
+  --ink: #141518;             /* tekst en actieve staat */
+  --ink-2: #55575b;           /* secundaire tekst, labels */
+  --ink-3: #6c6d70;           /* tertiair: assen, bijschriften (≥ 4,5:1) */
+  --line: rgba(20, 21, 24, .10);   /* randen van bedieningselementen */
+  --hair: rgba(20, 21, 24, .07);   /* haarlijnen tussen inhoud */
+  --track: rgba(20, 21, 24, .055); /* sporen, pil-achtergronden, hover */
+  --scrim: rgba(0, 0, 0, .22);
+  --glass: rgba(255, 255, 255, .74);
+  --shadow: 0 1px 1px rgba(20, 21, 24, .04), 0 12px 32px -12px rgba(20, 21, 24, .22);
+
+  /* ── Accent (app-laag) ────────────────────────────────── */
+  --accent: var(--app-accent, #355fd6);
+  --accent-ink: var(--app-accent-ink, #ffffff);
+  --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
+
+  /* ── Status: alleen voor betekenis, nooit als decoratie ─ */
+  --good: #0f7a52;
+  --warn: #8f5e00;
+  --bad: #c13c27;
+  --plan: #7a52d6;            /* gepland, voorstel, toekomst */
+  --warn-bg: #fbf0cc;
+  --warn-ink: #5c4400;
+  --pos: var(--good);         /* stijging */
+  --neg: var(--bad);          /* daling */
+
+  /* ── Data: kleur volgt de entiteit, niet de rangorde ─── */
+  --d-blue: #2a78d6;
+  --d-orange: #eb6834;
+  --d-green: #1baf7a;
+  --d-amber: #eda100;
+  --d-violet: #6250d6;
+  --d-teal: #0e8f8a;
+  --d-pink: #bd4579;
+  --d-neutral: #d3d1c7;       /* "overig", schattingen, achtergrondreeksen */
+
+  /* ── Typografie ───────────────────────────────────────── */
+  --font: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-display: var(--app-font-display, var(--font));
+  --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --fs-xs: 11px;    /* assen, badges */
+  --fs-sm: 12px;    /* bijschriften, status */
+  --fs-md: 13px;    /* labels, kleine knoppen, tabellen */
+  --fs-base: 14px;  /* lopende tekst in dashboards */
+  --fs-lg: 16px;    /* lopende tekst in apps, lede */
+  --fs-xl: 18px;    /* verhaalzin, intro */
+  --fs-2xl: 22px;   /* sectietitel */
+  --fs-3xl: 30px;   /* tweede getal */
+  --fs-4xl: clamp(34px, 5vw, 56px);  /* paginatitel */
+  --fs-hero: clamp(56px, 7vw, 96px); /* het ene grote getal */
+
+  --tr-hero: -.045em;
+  --tr-display: -.035em;
+  --tr-title: -.02em;
+  --tr-caps: .16em;
+
+  /* ── Ruimte (4-raster) ───────────────────────────────── */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 20px;
+  --s-6: 24px; --s-7: 32px; --s-8: 40px; --s-9: 56px; --s-10: 80px;
+
+  /* ── Vorm ─────────────────────────────────────────────── */
+  --r-xs: 3px;     /* kleurstaaltjes */
+  --r-sm: 6px;     /* focusring, kleine vlakken */
+  --r-md: 10px;    /* meldingen, lijstitems in menu's */
+  --r-lg: 16px;    /* panelen, menu's, popovers */
+  --r-xl: 24px;    /* grote kaarten, beeldvlakken */
+  --r-pill: 999px; /* knoppen, chips, segmenten, invoer */
+
+  --ctl-sm: 32px;  /* icoonknop, kleine knop */
+  --ctl: 36px;     /* chip, segment */
+  --ctl-lg: 40px;  /* knop, zoekveld */
+
+  /* ── Beweging ─────────────────────────────────────────── */
+  --ease: cubic-bezier(.16, 1, .3, 1);   /* uit: snel starten, zacht landen */
+  --ease-io: cubic-bezier(.65, 0, .35, 1);
+  --t-fast: 150ms;   /* hover, kleur */
+  --t-med: 250ms;    /* toggles, segmenten */
+  --t-slow: 550ms;   /* panelen, binnenkomst */
+
+  /* ── Layout ───────────────────────────────────────────── */
+  --w-page: 1200px;  /* dashboards (desktop eerst) */
+  --w-app: 720px;    /* apps die mobiel eerst zijn */
+  --w-text: 62ch;
+  --gutter: max(16px, env(safe-area-inset-left, 0px));
+  --z-sticky: 20; --z-dock: 30; --z-sheet: 40; --z-toast: 50;
+}
+
+@media (min-width: 760px) {
+  :root { --gutter: max(24px, env(safe-area-inset-left, 0px)); }
+}
+
+/* ── Donker ─────────────────────────────────────────────
+   Twee identieke blokken: één volgt het systeem, één forceert donker. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0b0b0c;
+    --surface: #141517;
+    --surface-2: #1b1c1f;
+    --ink: #f2f2f0;
+    --ink-2: #a3a4a7;
+    --ink-3: #86878b;
+    --line: rgba(255, 255, 255, .11);
+    --hair: rgba(255, 255, 255, .075);
+    --track: rgba(255, 255, 255, .07);
+    --scrim: rgba(0, 0, 0, .55);
+    --glass: rgba(24, 25, 28, .72);
+    --shadow: 0 1px 1px rgba(0, 0, 0, .4), 0 18px 40px -14px rgba(0, 0, 0, .7);
+    --accent: var(--app-accent-dark, #6c93ff);
+    --accent-ink: var(--app-accent-ink-dark, #071230);
+    --good: #3fcf8e; --warn: #e3a52a; --bad: #f0694f; --plan: #b79cff;
+    --warn-bg: #3a3112; --warn-ink: #f1dc9a;
+    --d-blue: #3987e5; --d-orange: #d95926; --d-green: #199e70; --d-amber: #c98500;
+    --d-violet: #9085e9; --d-teal: #3fc9c0; --d-pink: #f08cba; --d-neutral: #5f5e5a;
   }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      color-scheme: dark;
-      --bg: #101214; --surface: #181b1e; --ink: #eceef0; --ink-2: #b3b8bf; --ink-3: #8f959d;
-      --line: rgba(236,238,240,0.08); --line-2: rgba(236,238,240,0.15);
-      --accent: #6ccf97; --today: rgba(108,207,151,0.08);
-      --tint: 30%; --mark: rgba(233,181,44,0.3);
-      --shadow: 0 1px 2px rgba(0,0,0,0.35), 0 6px 20px rgba(0,0,0,0.3);
-    }
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; }
-  body { background: var(--bg); color: var(--ink); font-family: "Onest", system-ui, -apple-system, sans-serif; font-size: 15px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
-  ::selection { background: var(--mark); }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px 96px; }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b0b0c;
+  --surface: #141517;
+  --surface-2: #1b1c1f;
+  --ink: #f2f2f0;
+  --ink-2: #a3a4a7;
+  --ink-3: #86878b;
+  --line: rgba(255, 255, 255, .11);
+  --hair: rgba(255, 255, 255, .075);
+  --track: rgba(255, 255, 255, .07);
+  --scrim: rgba(0, 0, 0, .55);
+  --glass: rgba(24, 25, 28, .72);
+  --shadow: 0 1px 1px rgba(0, 0, 0, .4), 0 18px 40px -14px rgba(0, 0, 0, .7);
+  --accent: var(--app-accent-dark, #6c93ff);
+  --accent-ink: var(--app-accent-ink-dark, #071230);
+  --good: #3fcf8e; --warn: #e3a52a; --bad: #f0694f; --plan: #b79cff;
+  --warn-bg: #3a3112; --warn-ink: #f1dc9a;
+  --d-blue: #3987e5; --d-orange: #d95926; --d-green: #199e70; --d-amber: #c98500;
+  --d-violet: #9085e9; --d-teal: #3fc9c0; --d-pink: #f08cba; --d-neutral: #5f5e5a;
+}
 
-  .top { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; padding: 44px 0 24px; }
-  .top h1 { margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.025em; }
-  .top p { margin: 2px 0 0; color: var(--ink-3); font-size: 14px; }
+/* ── App-laag: accentpresets ────────────────────────────
+   Zet één preset op <html data-accent="…">, of definieer --app-accent* zelf in je app. */
+:root[data-accent="blauw"]  { --app-accent: #355fd6; --app-accent-dark: #6c93ff; --app-accent-ink-dark: #071230; }
+:root[data-accent="kobalt"] { --app-accent: #2f4bff; --app-accent-dark: #7c93ff; --app-accent-ink-dark: #0b1022; }
+:root[data-accent="teal"]   { --app-accent: #0e7c86; --app-accent-dark: #3fc9c0; --app-accent-ink-dark: #04201f; }
+:root[data-accent="violet"] { --app-accent: #6a4fd6; --app-accent-dark: #a08cff; --app-accent-ink-dark: #160c3a; }
+:root[data-accent="inkt"]   { --app-accent: #141518; --app-accent-dark: #f2f2f0; --app-accent-ink-dark: #0b0b0c; }
+/* ── Reset ─────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 var(--fs-base)/1.5 var(--font);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
+}
+h1, h2, h3, h4, p, figure { margin: 0; font-weight: inherit; }
+button, select, input, textarea { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+a { color: inherit; text-underline-offset: 3px; text-decoration-color: var(--ink-3); }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+::selection { background: color-mix(in srgb, var(--accent) 30%, transparent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--r-sm); }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--line); border-radius: 10px; border: 3px solid transparent; background-clip: content-box; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+/* ── Layout ────────────────────────────────────────────── */
+.page { max-width: var(--w-page); margin: 0 auto; padding: 0 var(--gutter) var(--s-10); }
+.page.narrow { max-width: var(--w-app); }
+.row { display: flex; align-items: center; gap: var(--s-2); flex-wrap: wrap; }
+.between { justify-content: space-between; }
+.stack > * + * { margin-top: var(--s-4); }
+.auto-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--min, 220px), 1fr)); gap: var(--s-6); }
+.section { margin-top: var(--s-9); }
+.rule { border: 0; border-top: 1px solid var(--hair); margin: 0; }
+/* ── Tekst ─────────────────────────────────────────────── */
+.brand { font-size: var(--fs-base); font-weight: 600; letter-spacing: var(--tr-caps); text-transform: uppercase; }
+.display { font-family: var(--font-display); font-size: var(--fs-4xl); font-weight: 500; line-height: 1.04; letter-spacing: var(--tr-display); text-wrap: balance; }
+.title { font-family: var(--font-display); font-size: var(--fs-2xl); font-weight: 500; line-height: 1.2; letter-spacing: var(--tr-title); }
+.label { font-size: var(--fs-md); font-weight: 500; color: var(--ink-2); }
+.lede { font-size: var(--fs-xl); line-height: 1.5; color: var(--ink-2); max-width: var(--w-text); text-wrap: pretty; }
+.small { font-size: var(--fs-sm); }
+.muted { color: var(--ink-3); }
+.mono { font-family: var(--mono); font-size: .93em; }
+.unknown { color: var(--ink-3); font-style: italic; }   /* "onbekend": nooit een gok tonen */
+.pos { color: var(--pos); } .neg { color: var(--neg); }
+/* Sectiekop: klein label links, toelichting rechts */
+.sh { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-3); margin-bottom: var(--s-4); }
+.sh h2 { font-size: var(--fs-md); font-weight: 500; color: var(--ink-2); }
+.sh .aside { font-size: var(--fs-sm); color: var(--ink-3); }
+/* ── Iconen ────────────────────────────────────────────── */
+.ico { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vertical-align: -5px; }
+.ico.sm { width: 16px; height: 16px; vertical-align: -3px; }
+.ico.lg { width: 28px; height: 28px; stroke-width: 1.4; }
+/* ── Header ────────────────────────────────────────────── */
+.app-header { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); height: 64px; }
+.app-header .right { display: flex; align-items: center; gap: var(--s-3); font-size: var(--fs-sm); color: var(--ink-3); }
+.app-header.sticky { position: sticky; top: 0; z-index: var(--z-sticky); background: color-mix(in srgb, var(--bg) 86%, transparent); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+/* Status: stip + tekst ("Live · bijgewerkt 09:27") */
+.status { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-sm); color: var(--ink-3); white-space: nowrap; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ink-3); flex: none; }
+.dot.good { background: var(--good); } .dot.warn { background: var(--warn); } .dot.bad { background: var(--bad); } .dot.plan { background: var(--plan); }
+.dot.pulse { animation: pulse 2s var(--ease-io) infinite; }
+/* ── Knoppen ───────────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  height: var(--ctl-lg); padding: 0 18px; border-radius: var(--r-pill);
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  font-size: var(--fs-base); font-weight: 500; white-space: nowrap; text-decoration: none;
+  transition: border-color var(--t-fast), background var(--t-fast), transform var(--t-fast);
+}
+.btn:hover { border-color: var(--ink); }
+.btn:active { transform: scale(.98); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.primary:hover { background: color-mix(in srgb, var(--accent) 88%, var(--ink)); }
+.btn.quiet { background: var(--track); border-color: transparent; }
+.btn.quiet:hover { background: color-mix(in srgb, var(--ink) 10%, transparent); }
+.btn.danger { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 40%, transparent); }
+.btn.danger:hover { border-color: var(--bad); }
+.btn.sm { height: var(--ctl-sm); padding: 0 14px; font-size: var(--fs-md); }
+.btn.block { display: flex; width: 100%; }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
 
-  .search { position: relative; display: block; width: 100%; margin-bottom: 10px; }
-  .search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--ink-3); pointer-events: none; }
-  .search input { width: 100%; font: inherit; font-size: 15px; color: var(--ink); background: var(--surface); border: 1px solid var(--line-2); border-radius: 12px; padding: 12px 14px 12px 40px; }
-  .search input::placeholder { color: var(--ink-3); }
-  .search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+.icon-btn { width: var(--ctl-sm); height: var(--ctl-sm); border-radius: 50%; display: inline-grid; place-items: center; color: var(--ink-2); flex: none; transition: background var(--t-fast), color var(--t-fast); }
+.icon-btn:hover { background: var(--track); color: var(--ink); }
+.icon-btn .ico { width: 18px; height: 18px; vertical-align: 0; }
+.icon-btn.lg { width: var(--ctl-lg); height: var(--ctl-lg); }
+/* ── Chips (filters, meerdere tegelijk) ────────────────── */
+.chips { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.chip { display: inline-flex; align-items: center; gap: 6px; height: var(--ctl); padding: 0 14px; border-radius: var(--r-pill); border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); font-size: var(--fs-md); font-weight: 500; transition: color var(--t-fast), background var(--t-med), border-color var(--t-fast); }
+.chip:hover { border-color: var(--ink); color: var(--ink); }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.chip .n { font-size: var(--fs-xs); opacity: .7; }
+/* ── Tags en tellers ───────────────────────────────────── */
+.tag { display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 9px; border-radius: var(--r-pill); font-size: var(--fs-sm); font-weight: 500; white-space: nowrap; background: var(--track); color: var(--ink-2); }
+.tag.good { color: var(--good); background: color-mix(in srgb, var(--good) 12%, transparent); }
+.tag.warn { color: var(--warn); background: color-mix(in srgb, var(--warn) 14%, transparent); }
+.tag.bad { color: var(--bad); background: color-mix(in srgb, var(--bad) 12%, transparent); }
+.tag.plan { color: var(--plan); background: color-mix(in srgb, var(--plan) 14%, transparent); }
+.tag.accent { color: var(--accent); background: var(--accent-soft); }
+.tag.outline { background: none; border: 1px solid var(--hair); }
+.count { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 5px; border-radius: var(--r-pill); background: var(--bad); color: #fff; font-size: var(--fs-xs); font-weight: 600; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: var(--r-xs); flex: none; background: var(--c, var(--ink-3)); }
+/* ── Invoer ────────────────────────────────────────────── */
+.field { display: flex; align-items: center; gap: var(--s-2); height: var(--ctl-lg); padding: 0 14px; border-radius: var(--r-pill); border: 1px solid var(--line); background: var(--surface); color: var(--ink-3); transition: border-color var(--t-fast), box-shadow var(--t-fast); }
+.field:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.field input { flex: 1; min-width: 0; height: 100%; border: 0; background: none; outline: none; color: var(--ink); }
+.field input::placeholder { color: var(--ink-3); }
+.field kbd { font: var(--fs-xs) var(--mono); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 0 6px; }
+.field:focus-within kbd { display: none; }
+.input { width: 100%; padding: 10px 14px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--surface); color: var(--ink); outline: none; transition: border-color var(--t-fast), box-shadow var(--t-fast); }
+.input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.form-row { display: grid; gap: 6px; }
+.form-row > label { font-size: var(--fs-md); font-weight: 500; color: var(--ink-2); }
+.form-row .help { font-size: var(--fs-sm); color: var(--ink-3); }
+/* ── Meldingen ─────────────────────────────────────────── */
+.notice { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border-radius: var(--r-md); background: var(--track); color: var(--ink-2); font-size: var(--fs-md); }
+.notice.warn { background: var(--warn-bg); color: var(--warn-ink); }
+.notice.bad { background: color-mix(in srgb, var(--bad) 12%, transparent); color: var(--ink); }
+.notice.accent { background: var(--accent-soft); color: var(--ink); }
+.notice .ico { flex: none; margin-top: 1px; vertical-align: 0; width: 18px; height: 18px; }
+.notice summary { cursor: pointer; }
+.notice b { font-weight: 600; }
+/* Lijst met haarlijnen */
+.list { list-style: none; margin: 0; padding: 0; }
+.list > li { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); padding: 12px 0; border-top: 1px solid var(--hair); }
+.list > li:last-child { border-bottom: 1px solid var(--hair); }
+.list .main { display: grid; gap: 2px; min-width: 0; }
+.list .sub { font-size: var(--fs-sm); color: var(--ink-3); }
+.list.interactive > li { margin: 0 calc(-1 * var(--s-3)); padding-inline: var(--s-3); border-radius: var(--r-md); cursor: pointer; transition: background var(--t-fast); }
+.list.interactive > li:hover { background: var(--surface-2); }
+/* Tegel: icoon op een vlak in de kleur van een entiteit of app.
+   --c is de kleur, --c-ink de icoonkleur op de volle tegel. Zonder --c is hij neutraal. */
+.tile { width: var(--ctl); height: var(--ctl); border-radius: var(--r-md); display: grid; place-items: center; flex: none;
+  background: color-mix(in srgb, var(--c, var(--ink-3)) 14%, transparent); color: var(--c, var(--ink-2));
+  transition: background var(--t-fast), color var(--t-fast), transform var(--t-med) var(--ease); }
+.tile .ico { vertical-align: 0; }
+.tile.solid { background: var(--c, var(--ink)); color: var(--c-ink, var(--bg)); }
+.tile.lg { width: 44px; height: 44px; border-radius: 12px; }
+/* Link-rij: een rij in een .list die naar iets anders gaat (een app, een pagina, een detail).
+   Hover en toetsenbordfocus geven dezelfde reactie: het vlak licht op, de tegel wordt vol
+   en kantelt licht, de pijl schuift mee. Hover alleen op apparaten met een muis. */
+.list > li:has(> .link-row) { padding: 0; }
+.link-row { display: flex; align-items: flex-start; gap: var(--s-4); width: 100%; margin: 0 calc(-1 * var(--s-3)); padding: var(--s-4) var(--s-3); box-sizing: content-box; border-radius: var(--r-md); color: inherit; text-decoration: none; transition: background var(--t-fast), transform var(--t-fast); }
+.link-row .main { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.link-row .name { display: flex; align-items: center; gap: var(--s-2); flex-wrap: wrap; font-size: var(--fs-lg); font-weight: 500; letter-spacing: -.005em; }
+.link-row .desc { color: var(--ink-2); text-wrap: pretty; }
+.link-row .meta { display: flex; flex-wrap: wrap; gap: 2px var(--s-3); margin-top: var(--s-1); font-size: var(--fs-sm); color: var(--ink-3); }
+.link-row .meta span { display: inline-flex; align-items: center; gap: 5px; }
+.link-row .go { flex: none; margin-top: 8px; color: var(--ink-3); transition: color var(--t-fast), transform var(--t-med) var(--ease); }
+.link-row.off { opacity: .72; }
+@media (hover: hover) {
+  a.link-row:hover { background: var(--surface-2); }
+  a.link-row:hover .tile { background: var(--c, var(--ink)); color: var(--c-ink, var(--bg)); transform: rotate(-6deg) scale(1.06); }
+  a.link-row:hover .go { color: var(--ink); transform: translate(2px, -2px); }
+}
+a.link-row:focus-visible { outline-offset: 0; background: var(--surface-2); }
+a.link-row:focus-visible .tile { background: var(--c, var(--ink)); color: var(--c-ink, var(--bg)); transform: rotate(-6deg) scale(1.06); }
+a.link-row:focus-visible .go { color: var(--ink); transform: translate(2px, -2px); }
+a.link-row:active { transform: scale(.99); }
+@media (max-width: 520px) {
+  .link-row { gap: var(--s-3); }
+  .link-row .go { display: none; }
+}
+/* ── Staten ────────────────────────────────────────────── */
+.skel { background: var(--track); border-radius: var(--r-sm); animation: pulse 1.6s var(--ease-io) infinite; min-height: 1em; }
+.empty { display: grid; justify-items: center; gap: var(--s-2); padding: var(--s-9) var(--s-4); text-align: center; color: var(--ink-2); }
+.empty .ico { width: 28px; height: 28px; color: var(--ink-3); stroke-width: 1.4; }
+.empty b { color: var(--ink); font-weight: 500; font-size: var(--fs-lg); }
+.empty p { max-width: 40ch; font-size: var(--fs-md); }
+/* ── Beweging ──────────────────────────────────────────── */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes pulse { 50% { opacity: .45; } }
+.rise { animation: rise var(--t-slow) var(--ease) both; }
 
-  .seg { display: inline-flex; gap: 2px; padding: 3px; background: var(--surface); border: 1px solid var(--line-2); border-radius: 10px; margin: 0 0 28px; flex-wrap: wrap; }
-  .seg button { font: inherit; font-size: 13px; font-weight: 600; color: var(--ink-2); background: none; border: none; border-radius: 7px; padding: 6px 12px; cursor: pointer; }
-  .seg button:hover { color: var(--ink); }
-  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
-  .seg button:focus-visible, .wk-head:focus-visible, .go:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* ── Feed ──────────────────────────────────────────────── */
+/* Protein types bound once to Design data colours (register: richtlijnen §14) */
+:root { --e-kip: var(--d-amber); --e-varken: var(--d-pink); --e-rund: var(--d-orange); --e-vega: var(--d-green); --e-overig: var(--d-neutral); }
+body { font-size: var(--fs-lg); }
+.app-header .status { color: var(--ink-3); }
 
-  h2.section { font-size: 13px; font-weight: 600; color: var(--ink-3); margin: 0 0 10px; }
+.week-head { padding: var(--s-6) 0 var(--s-5); }
+.week-head .meta { font-size: var(--fs-md); color: var(--ink-3); }
+.week-head h1 { margin-top: 6px; }
 
-  /* Uitgelichte week */
-  .card { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; }
-  .card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 20px 22px 14px; flex-wrap: wrap; }
-  .card-head h3 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.015em; }
-  .card-head h3 span { font-weight: 500; color: var(--ink-3); font-size: 15px; margin-left: 6px; letter-spacing: 0; }
-  .status { font-size: 13px; font-weight: 600; color: var(--accent); }
+/* Day row: a .link-row with a day block instead of a tile */
+.days .link-row { align-items: center; }
+.days .dn { width: 48px; flex: none; font-size: var(--fs-md); color: var(--ink-3); line-height: 1.2; }
+.days .dn b { display: block; font-size: var(--fs-2xl); font-weight: 300; color: var(--ink); letter-spacing: var(--tr-title); }
+.days .link-row .name { text-wrap: pretty; line-height: 1.3; }
+.days .link-row .meta { margin-top: 6px; align-items: center; }
+.days .link-row .go { margin-top: 0; display: inline-flex; align-items: center; gap: 4px; font-size: var(--fs-md); }
+.days .today { background: var(--accent-soft); }
+.days .today .dn, .days .today .dn b { color: var(--accent); }
+.days .today .dn b { font-weight: 400; }
+@media (hover: hover) { .days a.link-row.today:hover { background: color-mix(in srgb, var(--accent) 17%, transparent); } }
+.days a.link-row:hover .go { color: var(--accent); }
 
-  .rows { list-style: none; margin: 0; padding: 0; }
-  .row { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto 36px; align-items: center; gap: 14px; padding: 14px 22px; border-top: 1px solid var(--line); }
-  .row.today { background: var(--today); }
-  .when { font-size: 13px; color: var(--ink-3); font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
-  .when b { display: block; font-size: 20px; color: var(--ink); font-weight: 600; letter-spacing: -0.02em; }
-  .row.today .when, .row.today .when b { color: var(--accent); }
-  .dish { font-size: 16px; font-weight: 500; line-height: 1.35; text-wrap: pretty; }
-  .dish small { display: block; font-size: 12.5px; color: var(--accent); font-weight: 600; margin-bottom: 1px; }
-  .tag { font-size: 12px; font-weight: 600; color: var(--ink-2); background: color-mix(in srgb, var(--c) var(--tint), transparent); border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
-  .go { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; color: var(--ink-2); text-decoration: none; border: 1px solid var(--line-2); }
-  .go:hover { color: var(--accent); border-color: var(--accent); }
-  .go.none { border-color: transparent; }
+/* Protein label: tint of the entity colour, text stays ink */
+.etag { display: inline-flex; align-items: center; height: 22px; padding: 0 9px; border-radius: var(--r-pill); font-size: var(--fs-sm); font-weight: 500; color: var(--ink); white-space: nowrap; background: color-mix(in srgb, var(--e) 26%, transparent); }
 
-  /* Eerdere weken */
-  .past { margin-top: 40px; }
-  .list { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; }
-  .wk + .wk { border-top: 1px solid var(--line); }
-  .wk-head { width: 100%; display: grid; grid-template-columns: 82px minmax(0, 1fr) 96px 16px; align-items: center; gap: 14px; padding: 15px 22px; background: none; border: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
-  .wk-head:hover { background: color-mix(in srgb, var(--ink) 3%, transparent); }
-  .wk-head b { font-weight: 600; font-size: 15px; }
-  .wk-head .rng { color: var(--ink-3); font-size: 14px; font-variant-numeric: tabular-nums; }
-  .bar { display: flex; gap: 2px; height: 8px; border-radius: 4px; overflow: hidden; }
-  .bar i { flex: 1; background: var(--c); }
-  .chev { color: var(--ink-3); transition: transform .2s ease; }
-  .wk.open .chev { transform: rotate(180deg); }
-  .wk-body { display: none; }
-  .wk.open .wk-body { display: block; }
-  .wk-body .row { padding-top: 11px; padding-bottom: 11px; }
-  .wk-body .dish { font-size: 15px; }
-  .wk-body .when b { font-size: 17px; }
+.find { display: grid; gap: var(--s-3); margin: var(--s-9) 0 var(--s-4); }
+.find .sh { margin: 0; }
+.chips .sw { border-radius: 50%; }
 
-  /* Zoekresultaten */
-  .hit .when b { font-size: 15px; }
-  .hit .dish small { color: var(--ink-3); font-weight: 500; }
-  mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1px; }
-  .note { color: var(--ink-3); font-size: 13px; margin: 0 0 10px; }
-  .empty { padding: 36px 22px; color: var(--ink-3); text-align: center; }
+/* Weeks archive: one <details> per week */
+.weeks details { border-top: 1px solid var(--hair); }
+.weeks details:last-child { border-bottom: 1px solid var(--hair); }
+.weeks summary { list-style: none; display: grid; grid-template-columns: 1fr 120px 20px; gap: var(--s-4); align-items: center; padding: var(--s-4) 0; cursor: pointer; }
+.weeks summary::-webkit-details-marker { display: none; }
+.weeks summary > .ico { color: var(--ink-3); transition: transform var(--t-med) var(--ease), color var(--t-fast); }
+.weeks summary:hover > .ico { color: var(--ink); }
+.weeks details[open] > summary > .ico { transform: rotate(180deg); }
+.weeks summary b { font-weight: 500; }
+.weeks summary small { display: block; font-size: var(--fs-sm); color: var(--ink-3); }
+.five { display: flex; gap: 3px; height: 8px; }
+.five i { flex: 1; border-radius: 2px; background: var(--e); }
 
-  @media (max-width: 560px) {
-    .wrap { padding: 0 16px 72px; }
-    .top { padding: 28px 0 18px; }
-    .top h1 { font-size: 25px; }
-    .card-head { padding: 16px 16px 12px; }
-    .row { grid-template-columns: 44px minmax(0, 1fr) 32px; gap: 12px; padding: 13px 16px; }
-    .row .tag { grid-column: 2; grid-row: 2; justify-self: start; margin-top: -4px; }
-    .row .go { grid-column: 3; grid-row: 1 / span 2; width: 32px; height: 32px; }
-    .wk-head { grid-template-columns: 64px minmax(0, 1fr) 56px 16px; padding: 14px 16px; gap: 10px; }
-    .seg button { padding: 6px 10px; }
-  }
+.mini { list-style: none; margin: 0 0 var(--s-4); padding: 0; display: grid; gap: 2px; font-size: var(--fs-base); }
+.mini .r { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto 16px; gap: var(--s-3); align-items: center; margin: 0 calc(-1 * var(--s-2)); padding: 6px var(--s-2); border-radius: var(--r-sm); color: inherit; text-decoration: none; transition: background var(--t-fast); }
+.mini .d { color: var(--ink-3); font-size: var(--fs-sm); }
+.mini .w { display: block; color: var(--ink-3); font-size: var(--fs-sm); }
+.mini .go { color: var(--ink-3); transition: color var(--t-fast), transform var(--t-med) var(--ease); }
+@media (hover: hover) {
+  .mini a.r:hover { background: var(--surface-2); }
+  .mini a.r:hover .go { color: var(--ink); transform: translate(2px, -2px); }
+}
+.mini a.r:focus-visible { outline-offset: 0; background: var(--surface-2); }
+
+mark { background: color-mix(in srgb, var(--accent) 24%, transparent); color: inherit; border-radius: 2px; }
+.foot { margin-top: var(--s-8); }
+
+/* Loading skeleton */
+.sk-row { display: flex; gap: var(--s-4); align-items: center; padding: var(--s-4) 0; border-top: 1px solid var(--hair); }
+
+@media (max-width: 520px) {
+  .days .dn { width: 40px; }
+  .days .link-row .go { display: none; }
+  .weeks summary { grid-template-columns: 1fr 72px 20px; gap: var(--s-3); }
+  .mini .r { grid-template-columns: 40px minmax(0, 1fr) auto; }
+  .mini .go { display: none; }
+}
 </style>
+<script>
+/* Design v2.3 · design.js */
+/* Design · hulpscripts · v2.3 (2026-11-29)
+   Gewoon script, geen module en geen buildstap: plak inline of laad met <script src>.
+   Alles hangt onder window.Design: Design.theme, Design.fmt, Design.icon, Design.icons. */
+(function () {
+  const B = (window.Design = window.Design || {});
+
+  /* ── Thema ───────────────────────────────────────────────
+     Volgt het systeem; de knop wisselt licht ↔ donker en onthoudt dat per app.
+     Design.theme.init('balance') vroeg in <head> aanroepen voorkomt een flits. */
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+    set(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} },
+  };
+  B.theme = {
+    key: 'design-theme',
+    init(app) {
+      if (app) this.key = app + '-theme';
+      const saved = store.get(this.key);
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    },
+    current() {
+      const set = document.documentElement.dataset.theme;
+      if (set) return set;
+      return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    },
+    toggle() {
+      const next = this.current() === 'dark' ? 'light' : 'dark';
+      const sys = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if (next === sys) { delete document.documentElement.dataset.theme; store.set(this.key, null); }
+      else { document.documentElement.dataset.theme = next; store.set(this.key, next); }
+      document.dispatchEvent(new CustomEvent('themechange', { detail: next }));
+      return next;
+    },
+  };
+
+  /* ── Getallen en datums (NL) ─────────────────────────────
+     Minteken staat vóór het euroteken: -€ 17,7k. Percentages met één decimaal. */
+  const nf = (o) => new Intl.NumberFormat('nl-NL', o);
+  const eur0 = nf({ style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  const eur2 = nf({ style: 'currency', currency: 'EUR', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const n0 = nf({ maximumFractionDigits: 0 });
+  const n1 = nf({ minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const nbsp = (s) => s.replace(/ /g, ' ');
+  const sign = (v, plus) => (v < 0 ? '-' : plus && v > 0 ? '+' : '');
+
+  B.fmt = {
+    /* € 551.786 · eur(v, { cents: true }) → € 551.786,41 · { plus: true } → +€ 3.100 */
+    eur(v, { cents = false, plus = false } = {}) {
+      if (v == null || isNaN(v)) return '–';
+      return sign(v, plus) + nbsp((cents ? eur2 : eur0).format(Math.abs(v)));
+    },
+    /* Compact voor grafieken: € 451k · -€ 17,7k · € 1,2 mln */
+    eurCompact(v, { plus = false } = {}) {
+      if (v == null || isNaN(v)) return '–';
+      const a = Math.abs(v);
+      let s;
+      if (a >= 1e6) s = n1.format(a / 1e6) + ' mln';
+      else if (a >= 1e5) s = n0.format(a / 1e3) + 'k';
+      else if (a >= 1e3) s = n1.format(a / 1e3).replace(/,0$/, '') + 'k';
+      else s = n0.format(a);
+      return sign(v, plus) + '€ ' + s;
+    },
+    /* 4,2% · pct(0.042, { ratio: true }) · { plus: true } → +4,2% */
+    pct(v, { ratio = false, plus = false } = {}) {
+      if (v == null || isNaN(v)) return '–';
+      const x = ratio ? v * 100 : v;
+      return sign(x, plus) + n1.format(Math.abs(x)) + '%';
+    },
+    num(v, d = 0) {
+      if (v == null || isNaN(v)) return '–';
+      return sign(v) + nf({ minimumFractionDigits: d, maximumFractionDigits: d }).format(Math.abs(v));
+    },
+    /* Datums: kort "21 nov" · lang "21 november 2026" · maand "oktober 2026" · tijd "09:27" · dag "maandag" */
+    date(d, stijl = 'kort') {
+      d = d instanceof Date ? d : new Date(d);
+      const o = {
+        kort: { day: 'numeric', month: 'short' },
+        lang: { day: 'numeric', month: 'long', year: 'numeric' },
+        maand: { month: 'long', year: 'numeric' },
+        maandKort: { month: 'short', year: '2-digit' },
+        tijd: { hour: '2-digit', minute: '2-digit' },
+        dag: { weekday: 'long' },
+        dagDatum: { weekday: 'long', day: 'numeric', month: 'long' },
+      }[stijl];
+      return new Intl.DateTimeFormat('nl-NL', o).format(d).replace(/\.$/, '').replace('.', '');
+    },
+    /* "zojuist", "5 min geleden", "vandaag 09:27", "gisteren 18:00", "21 nov" */
+    ago(d, now = new Date()) {
+      d = d instanceof Date ? d : new Date(d);
+      const min = Math.round((now - d) / 60000);
+      if (min < 1) return 'zojuist';
+      if (min < 60) return min + ' min geleden';
+      const day = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+      const diff = Math.round((day(now) - day(d)) / 864e5);
+      if (diff === 0) return 'vandaag ' + B.fmt.date(d, 'tijd');
+      if (diff === 1) return 'gisteren ' + B.fmt.date(d, 'tijd');
+      return B.fmt.date(d, 'kort');
+    },
+  };
+
+  /* ── Iconen ──────────────────────────────────────────────
+     24×24, lijn 1.6, ronde uiteinden. Design.icon('search') geeft een <svg>-string.
+     <i data-icon="search"></i> wordt door Design.icons.mount() vervangen. */
+  const dotC = (x, y) => `<circle cx="${x}" cy="${y}" r="1.2" fill="currentColor" stroke="none"/>`;
+  const P = {
+    search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+    x: '<path d="M6 6l12 12M18 6L6 18"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
+    plus: '<path d="M12 5v14M5 12h14"/>',
+    minus: '<path d="M5 12h14"/>',
+    'chevron-down': '<path d="M6 9l6 6 6-6"/>',
+    'chevron-up': '<path d="M6 15l6-6 6 6"/>',
+    'chevron-left': '<path d="M15 6l-6 6 6 6"/>',
+    'chevron-right': '<path d="M9 6l6 6-6 6"/>',
+    'arrow-up': '<path d="M12 19V5M6 11l6-6 6 6"/>',
+    'arrow-down': '<path d="M12 5v14M6 13l6 6 6-6"/>',
+    'arrow-right': '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    'arrow-left': '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    external: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+    link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/>',
+    moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
+    contrast: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/>',
+    refresh: '<path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5M20 20v-4h-4"/>',
+    sliders: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
+    filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
+    info: '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5"/>' + dotC(12, 7.8),
+    alert: '<path d="M12 4.5l8.5 15h-17z"/><path d="M12 10v4"/>' + dotC(12, 16.8),
+    bell: '<path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>',
+    home: '<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/>',
+    chart: '<path d="M4 4v16h16"/><path d="M7.5 15l4-4 3 3 5-6"/>',
+    bars: '<path d="M6 20V11M12 20V5M18 20v-6"/>',
+    list: '<path d="M9 6h11M9 12h11M9 18h11"/>' + dotC(4.5, 6) + dotC(4.5, 12) + dotC(4.5, 18),
+    grid: '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
+    copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',
+    edit: '<path d="M15 5l4 4L8 20H4v-4z"/><path d="M13 7l4 4"/>',
+    trash: '<path d="M4 7h16M9 7V4.5h6V7M6 7l1 13h10l1-13"/>',
+    download: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+    upload: '<path d="M12 16V5M7 10l5-5 5 5M5 20h14"/>',
+    calendar: '<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+    clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+    user: '<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/>',
+    eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
+    lock: '<rect x="5" y="11" width="14" height="9.5" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    pin: '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+    wifi: '<path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M9 16a4.5 4.5 0 0 1 6 0"/>' + dotC(12, 19.3),
+    sparkle: '<path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1-5.1-1.9 5.1-1.9z"/><path d="M19 16v4M17 18h4"/>',
+    more: dotC(5.5, 12) + dotC(12, 12) + dotC(18.5, 12),
+    menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  };
+  B.icon = (name, cls = '') =>
+    `<svg class="ico ${cls}" viewBox="0 0 24 24" aria-hidden="true">${P[name] || ''}</svg>`;
+  B.icons = {
+    names: Object.keys(P),
+    mount(root = document) {
+      root.querySelectorAll('i[data-icon]').forEach((el) => {
+        el.outerHTML = B.icon(el.dataset.icon, el.className);
+      });
+    },
+  };
+})();
+</script>
+<script>Design.theme.init('feed');</script>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <div>
-      <h1>Weekmenu</h1>
-      <p id="stamp"></p>
+<div class="page narrow">
+  <header class="app-header">
+    <span class="brand">Feed</span>
+    <div class="right">
+      <span class="status" id="status"><span class="dot pulse"></span>Laden</span>
+      <button class="icon-btn" id="themeBtn" aria-label="Wissel licht en donker"><i data-icon="contrast"></i></button>
     </div>
   </header>
-
-  <label class="search">
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-    <input id="q" type="search" placeholder="Zoek in alle weken, bv. saté of stamppot" aria-label="Zoek een gerecht">
-  </label>
-  <div class="seg" id="seg" role="group" aria-label="Filter op eiwit"></div>
-
-  <div id="main"><p class="empty">Weekmenu laden…</p></div>
+  <main id="main" aria-busy="true">
+    <div class="week-head" aria-hidden="true">
+      <div class="skel" style="width: 180px; height: 13px"></div>
+      <div class="skel" style="width: 220px; height: 44px; margin-top: 10px"></div>
+    </div>
+    <div aria-hidden="true">
+      <div class="sk-row"><div class="skel" style="width: 40px; height: 40px"></div><div style="flex: 1"><div class="skel" style="width: 70%; height: 16px"></div><div class="skel" style="width: 40%; height: 12px; margin-top: 8px"></div></div></div>
+      <div class="sk-row"><div class="skel" style="width: 40px; height: 40px"></div><div style="flex: 1"><div class="skel" style="width: 60%; height: 16px"></div><div class="skel" style="width: 35%; height: 12px; margin-top: 8px"></div></div></div>
+      <div class="sk-row"><div class="skel" style="width: 40px; height: 40px"></div><div style="flex: 1"><div class="skel" style="width: 75%; height: 16px"></div><div class="skel" style="width: 45%; height: 12px; margin-top: 8px"></div></div></div>
+    </div>
+  </main>
+  <p class="small muted foot">Vijf avondmaaltijden op basis van de AH-bonus, elke zaterdag gemaild.</p>
 </div>
 
 <script>
-// Gedeelde parse-logica voor beide mockups (wordt bij het bouwen inline gezet).
+/* ── Parsing of weekmenu-geschiedenis.md ─────────────────── */
 const DAY_MS = 86400000;
-const TYPES = {
-  kip:    { label: 'Kip' },
-  varken: { label: 'Varken' },
-  rund:   { label: 'Rund' },
-  vega:   { label: 'Vega' },
-  overig: { label: 'Overig' },
-};
+const TYPES = { kip: 'Kip', varken: 'Varken', rund: 'Rund', vega: 'Vega', overig: 'Overig' };
+const FILTERS = ['kip', 'varken', 'rund', 'vega'];
 
+// Protein type comes from the text after "eiwit:", the part in parentheses first.
 function proteinType(eiwit) {
   const paren = (eiwit.match(/\(([^)]*)\)\s*$/) || [])[1];
   const s = (paren || eiwit).toLowerCase();
@@ -168,10 +625,11 @@ function parseHistory(text) {
       if (!m) return null;
       const eiwit = (l.match(/—\s*eiwit:\s*(.+?)(?:\s*—\s*recept:.*)?$/) || [])[1] || '';
       const r = l.match(/—\s*recept:\s*(https:\/\/\S+)/);
-      return { day: m[1], date: m[2], dish: m[3].trim(), eiwit, type: proteinType(eiwit), recept: r ? r[1] : null };
+      return { day: m[1], date: m[2], dish: m[3].trim(), eiwit, product: eiwit.replace(/\s*\([^)]*\)\s*$/, ''), type: proteinType(eiwit), recept: r ? r[1] : null };
     }).filter(Boolean);
     return { weekNum: +weekNum, year: +year, range, verzonden: v ? v.replace('Verzonden:', '').trim().slice(0, 10) : null, dishes };
   }).filter(Boolean);
+  // The file is newest first, but not strictly in order: sort by week.
   weeks.sort((a, b) => (b.year - a.year) || (b.weekNum - a.weekNum));
   return weeks;
 }
@@ -183,6 +641,7 @@ function weekStart(w) {
   return new Date((w.weekNum === 1 && month === 12) ? w.year - 1 : w.year, month - 1, +m[1]);
 }
 
+// Mon–Fri of the menu's own week is "current", the weekend before it "upcoming".
 function weekStatus(w, today) {
   const start = weekStart(w);
   if (!start) return null;
@@ -192,133 +651,145 @@ function weekStatus(w, today) {
   return null;
 }
 
-function todayInfo() {
-  const d = new Date();
-  const today = new Date(d.getFullYear(), d.getMonth(), d.getDate());
-  const key = String(today.getDate()).padStart(2, '0') + '-' + String(today.getMonth() + 1).padStart(2, '0');
-  return { today, key };
-}
-
-function esc(s) {
-  return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-}
-
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const normalize = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 function highlight(text, q) {
   const safe = esc(text);
   if (!q) return safe;
-  const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+  const re = new RegExp('(' + esc(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
   return safe.replace(re, '<mark>$1</mark>');
 }
-
-function normalize(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
-
 const SHORT_DAY = { Maandag: 'Ma', Dinsdag: 'Di', Woensdag: 'Wo', Donderdag: 'Do', Vrijdag: 'Vr', Zaterdag: 'Za', Zondag: 'Zo' };
-const MONTHS = ['jan', 'feb', 'mrt', 'apr', 'mei', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'];
-function fmtDate(iso) {
-  const m = iso && iso.match(/^(\d{4})-(\d{2})-(\d{2})/);
-  return m ? `${+m[3]} ${MONTHS[+m[2] - 1]}` : '';
-}
-
-
-(async function () {
-let text;
-try {
-  const res = await fetch('./weekmenu-geschiedenis.md', { cache: 'no-store' });
-  if (!res.ok) throw new Error('HTTP ' + res.status);
-  text = await res.text();
-} catch (e) {
-  document.getElementById('main').innerHTML = '<p class="empty">Het weekmenu kon niet worden geladen. Vernieuw de pagina om het opnieuw te proberen.</p>';
-  return;
-}
-const weeks = parseHistory(text);
-if (!weeks.length) {
-  document.getElementById('main').innerHTML = '<p class="empty">Er staan nog geen weekmenu\'s in de geschiedenis.</p>';
-  return;
-}
-const { today, key: todayKey } = todayInfo();
-const statuses = weeks.map((w) => weekStatus(w, today));
-let fi = statuses.indexOf('current'); if (fi < 0) fi = statuses.indexOf('upcoming'); if (fi < 0) fi = 0;
-const featured = weeks[fi], fStatus = statuses[fi];
-const latest = weeks.map((w) => w.verzonden).filter(Boolean).sort().pop();
-document.getElementById('stamp').textContent = latest ? `Vijf avondmaaltijden op basis van de AH-bonus · laatste menu ${fmtDate(latest)}` : '';
-
-const arrow = '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8M7.5 3.5 11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const chev = '<svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-
 function fmtRange(w) {
   const s = weekStart(w); if (!s) return w.range;
   const e = new Date(s.getTime() + 4 * DAY_MS);
-  return s.getMonth() === e.getMonth() ? `${s.getDate()} – ${e.getDate()} ${MONTHS[e.getMonth()]}` : `${s.getDate()} ${MONTHS[s.getMonth()]} – ${e.getDate()} ${MONTHS[e.getMonth()]}`;
+  return s.getMonth() === e.getMonth() ? `${s.getDate()} – ${Design.fmt.date(e)}` : `${Design.fmt.date(s)} – ${Design.fmt.date(e)}`;
+}
+const etag = (t) => `<span class="etag" style="--e: var(--e-${t})">${TYPES[t]}</span>`;
+const plural = (n) => `${n} ${n === 1 ? 'gerecht' : 'gerechten'}`;
+
+/* ── Rendering ───────────────────────────────────────────── */
+const $ = (s) => document.querySelector(s);
+const main = $('#main');
+function setStatus(kind, text) { $('#status').innerHTML = `<span class="dot ${kind}"></span>${esc(text)}`; }
+
+let weeks = [], featured = null, filter = 'alle';
+
+function dayRow(d, isToday) {
+  const inner = `
+    <span class="dn">${isToday ? 'Vandaag' : SHORT_DAY[d.day] || d.day}<b>${+d.date.slice(0, 2)}</b></span>
+    <span class="main"><span class="name">${esc(d.dish)}</span>
+      <span class="meta">${etag(d.type)}${d.product ? `<span>${esc(d.product)}</span>` : ''}</span></span>
+    ${d.recept ? `<span class="go"><span>Recept</span>${Design.icon('arrow-right', 'sm')}</span>` : ''}`;
+  const cls = `link-row${isToday ? ' today' : ''}`;
+  return `<li${isToday ? ' aria-current="date"' : ''}>${d.recept
+    ? `<a class="${cls}" href="${esc(d.recept)}" target="_blank" rel="noopener" aria-label="${esc(d.dish)}, recept openen">${inner}</a>`
+    : `<div class="${cls}">${inner}</div>`}</li>`;
 }
 
-function row(d, { isToday = false, q = '', sub = '' } = {}) {
-  return `<li class="row${isToday ? ' today' : ''}"${isToday ? ' aria-current="date"' : ''}>
-    <span class="when">${SHORT_DAY[d.day] || d.day}<b>${+d.date.slice(0, 2)}</b></span>
-    <span class="dish">${isToday ? '<small>Vandaag</small>' : sub ? `<small>${sub}</small>` : ''}${highlight(d.dish, q)}</span>
-    <span class="tag" style="--c:var(--${d.type})">${TYPES[d.type].label}</span>
-    ${d.recept ? `<a class="go" href="${esc(d.recept)}" target="_blank" rel="noopener" aria-label="Recept: ${esc(d.dish)}">${arrow}</a>` : '<span class="go none" aria-hidden="true"></span>'}
-  </li>`;
+function miniRow(d, q) {
+  const inner = `<span class="d">${SHORT_DAY[d.day] || d.day} ${+d.date.slice(0, 2)}</span>
+    <span>${highlight(d.dish, q)}</span>${etag(d.type)}${d.recept ? Design.icon('arrow-right', 'sm go') : ''}`;
+  return `<li>${d.recept ? `<a class="r" href="${esc(d.recept)}" target="_blank" rel="noopener">${inner}</a>` : `<span class="r">${inner}</span>`}</li>`;
 }
 
-function renderDefault() {
+function renderPage(fStatus, todayKey) {
   const label = fStatus === 'current' ? 'Deze week' : fStatus === 'upcoming' ? 'Komende week' : 'Laatste menu';
-  const past = weeks.filter((w) => w !== featured);
-  return `
-    <section class="card" aria-labelledby="ft">
-      <div class="card-head"><h3 id="ft">Week ${featured.weekNum}<span>${fmtRange(featured)}</span></h3><span class="status">${label}</span></div>
-      <ol class="rows">${featured.dishes.map((d) => row(d, { isToday: fStatus === 'current' && d.date === todayKey })).join('')}</ol>
+  main.innerHTML = `
+    <section class="week-head" aria-labelledby="ft">
+      <p class="meta">Week ${featured.weekNum} · ${fmtRange(featured)}</p>
+      <h1 class="display" id="ft">${label}</h1>
     </section>
-    <section class="past" aria-labelledby="pt">
-      <h2 class="section" id="pt">Eerdere weken</h2>
-      <div class="list">${past.map((w, i) => `
-        <div class="wk" id="wk${i}">
-          <button class="wk-head" aria-expanded="false" aria-controls="wkb${i}">
-            <b>Week ${w.weekNum}</b><span class="rng">${fmtRange(w)}</span>
-            <span class="bar" aria-hidden="true">${w.dishes.map((d) => `<i style="--c:var(--${d.type})"></i>`).join('')}</span>${chev}
-          </button>
-          <ol class="rows wk-body" id="wkb${i}">${w.dishes.map((d) => row(d)).join('')}</ol>
-        </div>`).join('')}</div>
-    </section>`;
+    <ul class="list days">${featured.dishes.map((d) => dayRow(d, fStatus === 'current' && d.date === todayKey)).join('')}</ul>
+    <section class="find" aria-label="Zoeken in alle weken">
+      <div class="sh"><h2 id="wt">Eerdere weken</h2><span class="aside" id="wa" aria-live="polite"></span></div>
+      <label class="field"><i data-icon="search"></i><input id="q" type="search" placeholder="Zoek een gerecht, bijv. saté" aria-label="Zoek een gerecht in alle weken" autocomplete="off"></label>
+      <div class="chips" id="chips" role="group" aria-label="Filter op eiwit">
+        ${['alle', ...FILTERS].map((k) => `<button class="chip" data-f="${k}" aria-pressed="${k === filter}">${k === 'alle' ? 'Alle' : `<span class="sw" style="--c: var(--e-${k})"></span>${TYPES[k]}`}</button>`).join('')}
+      </div>
+    </section>
+    <div class="weeks" id="weeks"></div>
+    <div class="empty" id="empty" hidden>${Design.icon('search')}<b>Niets gevonden</b><p id="emptyText"></p></div>`;
+  Design.icons.mount(main);
+  $('#chips').addEventListener('click', (e) => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    filter = b.dataset.f;
+    $('#chips').querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    renderWeeks();
+  });
+  $('#q').addEventListener('input', renderWeeks);
+  renderWeeks();
 }
 
-function renderSearch(q, filter) {
+function renderWeeks() {
+  const q = $('#q').value.trim();
   const nq = normalize(q);
-  const hits = [];
-  weeks.forEach((w) => w.dishes.forEach((d) => {
-    if ((!nq || normalize(d.dish + ' ' + d.eiwit).includes(nq)) && (filter === 'all' || d.type === filter)) hits.push({ w, d });
-  }));
-  const n = hits.length;
-  return `<p class="note" aria-live="polite">${n ? `${n} ${n === 1 ? 'gerecht' : 'gerechten'} gevonden` : ''}</p>
-    <div class="list">${n ? `<ol class="rows">${hits.map(({ w, d }) => row(d, { q, sub: `Week ${w.weekNum} · ${fmtRange(w)}` }).replace('class="row', 'class="row hit')).join('')}</ol>`
-      : `<p class="empty">Niets gevonden${q ? ` voor “${esc(q)}”` : ''}.</p>`}</div>`;
+  const filtering = !!q || filter !== 'alle';
+  // While searching, every week counts, including the one on top.
+  const pool = filtering ? weeks : weeks.filter((w) => w !== featured);
+  let total = 0, first = true;
+  const html = pool.map((w) => {
+    const hits = w.dishes.filter((d) => (filter === 'alle' || d.type === filter) && (!nq || normalize(d.dish + ' ' + d.eiwit).includes(nq)));
+    if (!hits.length) return '';
+    total += hits.length;
+    const open = filtering || first; first = false;
+    return `<details${open ? ' open' : ''}><summary>
+        <span><b>Week ${w.weekNum}</b><small>${fmtRange(w)}${filtering ? ` · ${plural(hits.length)}` : ''}</small></span>
+        <span class="five" aria-hidden="true">${w.dishes.map((d) => `<i style="--e: var(--e-${d.type})"></i>`).join('')}</span>${Design.icon('chevron-down')}
+      </summary><ul class="mini">${(filtering ? hits : w.dishes).map((d) => miniRow(d, q)).join('')}</ul></details>`;
+  }).join('');
+  $('#weeks').innerHTML = html;
+  $('#wt').textContent = filtering ? 'Alle weken' : 'Eerdere weken';
+  $('#wa').textContent = filtering ? (total ? `${plural(total)} gevonden` : '') : `${pool.length} ${pool.length === 1 ? 'week' : 'weken'}`;
+  $('#empty').hidden = !!html;
+  if (!html) {
+    $('#emptyText').textContent = filtering
+      ? `Geen gerecht${q ? ` met “${q}”` : ''}${filter !== 'alle' ? ` met ${TYPES[filter].toLowerCase()}` : ''} in de weekmenu's. Probeer een ander woord of zet het filter op Alle.`
+      : 'Er zijn nog geen eerdere weken.';
+  }
 }
 
-let filter = 'all';
-const seg = document.getElementById('seg');
-seg.innerHTML = [['all', 'Alle'], ['kip', 'Kip'], ['varken', 'Varken'], ['rund', 'Rund'], ['vega', 'Vega']]
-  .map(([k, l]) => `<button data-k="${k}" aria-pressed="${k === filter}">${l}</button>`).join('');
-seg.addEventListener('click', (e) => {
-  const b = e.target.closest('button'); if (!b) return;
-  filter = b.dataset.k;
-  seg.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.k === filter)));
-  render();
-});
-const qEl = document.getElementById('q');
-qEl.addEventListener('input', render);
-
-const main = document.getElementById('main');
-main.addEventListener('click', (e) => {
-  const h = e.target.closest('.wk-head'); if (!h) return;
-  const open = h.parentElement.classList.toggle('open');
-  h.setAttribute('aria-expanded', String(open));
-});
-
-function render() {
-  const q = qEl.value.trim();
-  main.innerHTML = (q || filter !== 'all') ? renderSearch(q, filter) : renderDefault();
+function renderError() {
+  setStatus('bad', 'Laden mislukt');
+  main.removeAttribute('aria-busy');
+  main.innerHTML = `<div class="week-head"><h1 class="display">Weekmenu</h1></div>
+    <div class="notice bad" role="alert">${Design.icon('alert')}<div>
+      <p>Het weekmenu kon niet worden geladen. Controleer je verbinding en probeer het opnieuw.</p>
+      <button class="btn sm" id="retry" style="margin-top: var(--s-3)">Opnieuw proberen</button></div></div>`;
+  $('#retry').addEventListener('click', () => { setStatus('pulse', 'Laden'); load(); });
 }
-render();
-})();
+
+async function load() {
+  let text;
+  try {
+    const res = await fetch('./weekmenu-geschiedenis.md', { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    text = await res.text();
+  } catch (e) {
+    renderError();
+    return;
+  }
+  main.removeAttribute('aria-busy');
+  weeks = parseHistory(text);
+  if (!weeks.length) {
+    setStatus('', 'Nog geen menu');
+    main.innerHTML = `<div class="empty">${Design.icon('calendar')}<b>Nog geen weekmenu</b><p>Het eerste menu verschijnt hier zodra de routine van zaterdag heeft gedraaid.</p></div>`;
+    return;
+  }
+  const d = new Date();
+  const today = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const todayKey = String(today.getDate()).padStart(2, '0') + '-' + String(today.getMonth() + 1).padStart(2, '0');
+  const statuses = weeks.map((w) => weekStatus(w, today));
+  let fi = statuses.indexOf('current'); if (fi < 0) fi = statuses.indexOf('upcoming'); if (fi < 0) fi = 0;
+  featured = weeks[fi];
+  const latest = weeks.map((w) => w.verzonden).filter(Boolean).sort().pop();
+  setStatus('good', latest ? `Menu van ${Design.fmt.date(latest)}` : 'Bijgewerkt');
+  renderPage(statuses[fi], todayKey);
+}
+
+$('#themeBtn').addEventListener('click', () => Design.theme.toggle());
+Design.icons.mount();
+load();
 </script>
 </body>
 </html>
