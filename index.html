@@ -6,403 +6,318 @@
 <title>AH Weekmenu</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Public+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     color-scheme: light;
-    --bg-page: #f2f4ec;
-    --bg-surface: #ffffff;
-    --bg-surface-2: #e8ecdf;
-    --text-primary: #212b1e;
-    --text-secondary: #55604e;
-    --text-muted: #6b7563;
-    --border: rgba(33,43,30,0.13);
-    --border-dash: rgba(33,43,30,0.22);
-    --accent: #3d6b37;
-    --accent-ink: #ffffff;
-    --accent-soft: rgba(61,107,55,0.12);
-    --today: #c1440e;
-    --today-soft: rgba(193,68,14,0.12);
-    --shadow: 0 1px 2px rgba(33,43,30,0.06), 0 10px 26px rgba(33,43,30,0.06);
+    --bg: #f3f4f2;
+    --surface: #ffffff;
+    --ink: #17191c;
+    --ink-2: #50565f;
+    --ink-3: #6b717a;
+    --line: rgba(23,25,28,0.08);
+    --line-2: rgba(23,25,28,0.14);
+    --accent: #23744a;
+    --today: rgba(35,116,74,0.07);
+    --kip: #e9b52c; --varken: #e28fb4; --rund: #e0795c; --vega: #6fbf8b; --overig: #b9bec5;
+    --tint: 22%;
+    --mark: rgba(233,181,44,0.35);
+    --shadow: 0 1px 2px rgba(23,25,28,0.04), 0 6px 20px rgba(23,25,28,0.05);
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       color-scheme: dark;
-      --bg-page: #10140d;
-      --bg-surface: #171d12;
-      --bg-surface-2: #1e2517;
-      --text-primary: #edf1e6;
-      --text-secondary: #b6c0ab;
-      --text-muted: #7c8873;
-      --border: rgba(237,241,230,0.13);
-      --border-dash: rgba(237,241,230,0.22);
-      --accent: #7fbf72;
-      --accent-ink: #0e1a0c;
-      --accent-soft: rgba(127,191,114,0.16);
-      --today: #ef8158;
-      --today-soft: rgba(239,129,88,0.16);
-      --shadow: 0 1px 2px rgba(0,0,0,0.35), 0 10px 26px rgba(0,0,0,0.4);
+      --bg: #101214; --surface: #181b1e; --ink: #eceef0; --ink-2: #b3b8bf; --ink-3: #8f959d;
+      --line: rgba(236,238,240,0.08); --line-2: rgba(236,238,240,0.15);
+      --accent: #6ccf97; --today: rgba(108,207,151,0.08);
+      --tint: 30%; --mark: rgba(233,181,44,0.3);
+      --shadow: 0 1px 2px rgba(0,0,0,0.35), 0 6px 20px rgba(0,0,0,0.3);
     }
   }
-  :root[data-theme="dark"] {
-    color-scheme: dark;
-    --bg-page: #10140d;
-    --bg-surface: #171d12;
-    --bg-surface-2: #1e2517;
-    --text-primary: #edf1e6;
-    --text-secondary: #b6c0ab;
-    --text-muted: #7c8873;
-    --border: rgba(237,241,230,0.13);
-    --border-dash: rgba(237,241,230,0.22);
-    --accent: #7fbf72;
-    --accent-ink: #0e1a0c;
-    --accent-soft: rgba(127,191,114,0.16);
-    --today: #ef8158;
-    --today-soft: rgba(239,129,88,0.16);
-    --shadow: 0 1px 2px rgba(0,0,0,0.35), 0 10px 26px rgba(0,0,0,0.4);
-  }
-
   * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    background: var(--bg-page);
-    color: var(--text-primary);
-    font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  .app {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 40px 20px 72px;
-    display: flex;
-    flex-direction: column;
-    gap: 22px;
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .chevron { transition: transform .18s ease; }
-    .panel { transition: grid-template-rows .22s ease; }
-  }
+  html, body { margin: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: "Onest", system-ui, -apple-system, sans-serif; font-size: 15px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+  ::selection { background: var(--mark); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px 96px; }
 
-  header.top {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 18px;
-  }
-  header.top h1 {
-    font-family: "Bricolage Grotesque", system-ui, sans-serif;
-    font-weight: 700;
-    font-size: 27px;
-    letter-spacing: -0.01em;
-    margin: 0 0 4px;
-    text-wrap: balance;
-  }
-  header.top p {
-    margin: 0;
-    color: var(--text-secondary);
-    font-size: 13.5px;
-  }
-  .sync-badge {
-    font-family: "Space Mono", ui-monospace, monospace;
-    font-size: 11px;
-    letter-spacing: .03em;
-    color: var(--text-muted);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 5px 9px;
-    background: var(--bg-surface);
-    white-space: nowrap;
-  }
+  .top { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; padding: 44px 0 24px; }
+  .top h1 { margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.025em; }
+  .top p { margin: 2px 0 0; color: var(--ink-3); font-size: 14px; }
 
-  .weeks { display: flex; flex-direction: column; gap: 12px; }
+  .search { position: relative; display: block; width: 100%; margin-bottom: 10px; }
+  .search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--ink-3); pointer-events: none; }
+  .search input { width: 100%; font: inherit; font-size: 15px; color: var(--ink); background: var(--surface); border: 1px solid var(--line-2); border-radius: 12px; padding: 12px 14px 12px 40px; }
+  .search input::placeholder { color: var(--ink-3); }
+  .search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
 
-  .week-card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    box-shadow: var(--shadow);
-    overflow: hidden;
-  }
+  .seg { display: inline-flex; gap: 2px; padding: 3px; background: var(--surface); border: 1px solid var(--line-2); border-radius: 10px; margin: 0 0 28px; flex-wrap: wrap; }
+  .seg button { font: inherit; font-size: 13px; font-weight: 600; color: var(--ink-2); background: none; border: none; border-radius: 7px; padding: 6px 12px; cursor: pointer; }
+  .seg button:hover { color: var(--ink); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+  .seg button:focus-visible, .wk-head:focus-visible, .go:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-  .week-head {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 16px 18px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    font-family: inherit;
-    text-align: left;
-    color: inherit;
-  }
-  .week-head:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-  .week-tag {
-    font-family: "Space Mono", ui-monospace, monospace;
-    font-size: 12px;
-    font-weight: 700;
-    color: var(--accent);
-    background: var(--accent-soft);
-    border-radius: 6px;
-    padding: 4px 8px;
-    white-space: nowrap;
-  }
-  .week-info { flex: 1; min-width: 0; }
-  .week-title {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 4px 10px;
-  }
-  .week-range {
-    display: block;
-    font-family: "Bricolage Grotesque", system-ui, sans-serif;
-    font-weight: 600;
-    font-size: 15.5px;
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-  }
-  .week-meta {
-    display: block;
-    font-size: 12px;
-    color: var(--text-muted);
-    margin-top: 2px;
-    font-variant-numeric: tabular-nums;
-  }
-  .current-pill {
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: .04em;
-    color: var(--today);
-    background: var(--today-soft);
-    border-radius: 999px;
-    padding: 3px 9px;
-    white-space: nowrap;
-  }
-  .current-pill.upcoming { color: var(--accent); background: var(--accent-soft); }
-  .chevron {
-    flex-shrink: 0;
-    color: var(--text-muted);
-    transform: rotate(0deg);
-  }
-  .week-card.open .chevron { transform: rotate(180deg); }
+  h2.section { font-size: 13px; font-weight: 600; color: var(--ink-3); margin: 0 0 10px; }
 
-  .panel {
-    display: grid;
-    grid-template-rows: 0fr;
-  }
-  .week-card.open .panel { grid-template-rows: 1fr; }
-  .panel-inner { overflow: hidden; }
+  /* Uitgelichte week */
+  .card { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; }
+  .card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 20px 22px 14px; flex-wrap: wrap; }
+  .card-head h3 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.015em; }
+  .card-head h3 span { font-weight: 500; color: var(--ink-3); font-size: 15px; margin-left: 6px; letter-spacing: 0; }
+  .status { font-size: 13px; font-weight: 600; color: var(--accent); }
 
-  .dish-list {
-    list-style: none;
-    margin: 0;
-    padding: 2px 18px 16px;
-  }
-  .dish-row {
-    display: flex;
-    gap: 14px;
-    align-items: baseline;
-    padding: 9px 0;
-    border-top: 1px dashed var(--border-dash);
-  }
-  .dish-day {
-    font-family: "Space Mono", ui-monospace, monospace;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: .04em;
-    color: var(--text-secondary);
-    width: 78px;
-    flex-shrink: 0;
-    padding-top: 1px;
-  }
-  .dish-day .dish-date { display: block; font-size: 11px; color: var(--text-muted); }
-  .dish-name {
-    font-size: 14.5px;
-    color: var(--text-primary);
-    line-height: 1.4;
-  }
-  .dish-recipe {
-    display: inline-block;
-    margin: 2px 0 -4px;
-    padding: 4px 0;
-    font-size: 12.5px;
-    font-weight: 600;
-    color: var(--accent);
-    text-decoration: underline;
-    text-decoration-color: transparent;
-    text-underline-offset: 3px;
-  }
-  .dish-recipe:hover { text-decoration-color: currentColor; }
-  .dish-recipe:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
-  .dish-row.is-today .dish-day,
-  .dish-row.is-today .dish-date { color: var(--today); font-weight: 700; }
-  .dish-row.is-today .dish-name { font-weight: 600; }
-  ::selection { background: var(--accent-soft); color: var(--text-primary); }
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .row { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto 36px; align-items: center; gap: 14px; padding: 14px 22px; border-top: 1px solid var(--line); }
+  .row.today { background: var(--today); }
+  .when { font-size: 13px; color: var(--ink-3); font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .when b { display: block; font-size: 20px; color: var(--ink); font-weight: 600; letter-spacing: -0.02em; }
+  .row.today .when, .row.today .when b { color: var(--accent); }
+  .dish { font-size: 16px; font-weight: 500; line-height: 1.35; text-wrap: pretty; }
+  .dish small { display: block; font-size: 12.5px; color: var(--accent); font-weight: 600; margin-bottom: 1px; }
+  .tag { font-size: 12px; font-weight: 600; color: var(--ink-2); background: color-mix(in srgb, var(--c) var(--tint), transparent); border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .go { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; color: var(--ink-2); text-decoration: none; border: 1px solid var(--line-2); }
+  .go:hover { color: var(--accent); border-color: var(--accent); }
+  .go.none { border-color: transparent; }
 
-  .empty-note {
-    padding: 40px 20px;
-    text-align: center;
-    color: var(--text-muted);
-    font-size: 13.5px;
-    background: var(--bg-surface);
-    border: 1px dashed var(--border-dash);
-    border-radius: 12px;
+  /* Eerdere weken */
+  .past { margin-top: 40px; }
+  .list { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; }
+  .wk + .wk { border-top: 1px solid var(--line); }
+  .wk-head { width: 100%; display: grid; grid-template-columns: 82px minmax(0, 1fr) 96px 16px; align-items: center; gap: 14px; padding: 15px 22px; background: none; border: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+  .wk-head:hover { background: color-mix(in srgb, var(--ink) 3%, transparent); }
+  .wk-head b { font-weight: 600; font-size: 15px; }
+  .wk-head .rng { color: var(--ink-3); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .bar { display: flex; gap: 2px; height: 8px; border-radius: 4px; overflow: hidden; }
+  .bar i { flex: 1; background: var(--c); }
+  .chev { color: var(--ink-3); transition: transform .2s ease; }
+  .wk.open .chev { transform: rotate(180deg); }
+  .wk-body { display: none; }
+  .wk.open .wk-body { display: block; }
+  .wk-body .row { padding-top: 11px; padding-bottom: 11px; }
+  .wk-body .dish { font-size: 15px; }
+  .wk-body .when b { font-size: 17px; }
+
+  /* Zoekresultaten */
+  .hit .when b { font-size: 15px; }
+  .hit .dish small { color: var(--ink-3); font-weight: 500; }
+  mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1px; }
+  .note { color: var(--ink-3); font-size: 13px; margin: 0 0 10px; }
+  .empty { padding: 36px 22px; color: var(--ink-3); text-align: center; }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 0 16px 72px; }
+    .top { padding: 28px 0 18px; }
+    .top h1 { font-size: 25px; }
+    .card-head { padding: 16px 16px 12px; }
+    .row { grid-template-columns: 44px minmax(0, 1fr) 32px; gap: 12px; padding: 13px 16px; }
+    .row .tag { grid-column: 2; grid-row: 2; justify-self: start; margin-top: -4px; }
+    .row .go { grid-column: 3; grid-row: 1 / span 2; width: 32px; height: 32px; }
+    .wk-head { grid-template-columns: 64px minmax(0, 1fr) 56px 16px; padding: 14px 16px; gap: 10px; }
+    .seg button { padding: 6px 10px; }
   }
 </style>
 </head>
 <body>
-<div class="app">
+<div class="wrap">
   <header class="top">
     <div>
-      <h1>AH Weekmenu</h1>
-      <p>Automatisch gegenereerde weekmenu's op basis van AH-aanbiedingen</p>
+      <h1>Weekmenu</h1>
+      <p id="stamp"></p>
     </div>
-    <span class="sync-badge" id="sync-badge">LADEN…</span>
   </header>
 
-  <section class="weeks" id="weeks"></section>
+  <label class="search">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <input id="q" type="search" placeholder="Zoek in alle weken, bv. saté of stamppot" aria-label="Zoek een gerecht">
+  </label>
+  <div class="seg" id="seg" role="group" aria-label="Filter op eiwit"></div>
+
+  <div id="main"><p class="empty">Weekmenu laden…</p></div>
 </div>
 
 <script>
-(function () {
-  const MONTHS_ABBR = { '01':'jan','02':'feb','03':'mrt','04':'apr','05':'mei','06':'jun','07':'jul','08':'aug','09':'sep','10':'okt','11':'nov','12':'dec' };
+// Gedeelde parse-logica voor beide mockups (wordt bij het bouwen inline gezet).
+const DAY_MS = 86400000;
+const TYPES = {
+  kip:    { label: 'Kip' },
+  varken: { label: 'Varken' },
+  rund:   { label: 'Rund' },
+  vega:   { label: 'Vega' },
+  overig: { label: 'Overig' },
+};
 
-  function parseHistory(text) {
-    const blocks = text.split(/\n(?=## )/).filter((b) => b.trim().startsWith('## '));
-    const weeks = blocks.map((block) => {
-      const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
-      const head = lines[0].match(/^##\s*Week\s*(\d+)\s*\((\d+)\)\s*—\s*(.+)$/);
-      if (!head) return null;
-      const [, weekNum, year, range] = head;
-      const verzondenLine = lines.find((l) => l.startsWith('Verzonden:'));
-      const verzonden = verzondenLine ? verzondenLine.replace('Verzonden:', '').trim() : null;
-      const dishes = lines
-        .filter((l) => l.startsWith('- '))
-        .map((l) => {
-          const m = l.match(/^- (\S+)\s+(\d{2}-\d{2}):\s*(.+?)(?:\s*—\s*(?:eiwit|recept):.*)?$/);
-          if (!m) return null;
-          const [, day, date, dish] = m;
-          const r = l.match(/—\s*recept:\s*(https:\/\/\S+)/);
-          return { day, date, dish: dish.trim(), recept: r ? r[1] : null };
-        })
-        .filter(Boolean);
-      return { weekNum: Number(weekNum), year: Number(year), range, verzonden, dishes };
+function proteinType(eiwit) {
+  const paren = (eiwit.match(/\(([^)]*)\)\s*$/) || [])[1];
+  const s = (paren || eiwit).toLowerCase();
+  if (/vegetar|vegan|falafel|kikkererwt/.test(s)) return 'vega';
+  if (/kalkoen|lam|eend|hert|konijn|kalf/.test(s)) return 'overig';
+  const hits = [['kip', /kip/], ['varken', /varken|worst|spek|karbonade/], ['rund', /rund|gehakt|biefstuk|burger/]]
+    .map(([t, re]) => [t, s.search(re)]).filter(([, i]) => i >= 0).sort((a, b) => a[1] - b[1]);
+  return hits.length ? hits[0][0] : 'overig';
+}
+
+function parseHistory(text) {
+  const blocks = text.split(/\n(?=## )/).filter((b) => b.trim().startsWith('## '));
+  const weeks = blocks.map((block) => {
+    const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
+    const head = lines[0].match(/^##\s*Week\s*(\d+)\s*\((\d+)\)\s*—\s*(.+)$/);
+    if (!head) return null;
+    const [, weekNum, year, range] = head;
+    const v = lines.find((l) => l.startsWith('Verzonden:'));
+    const dishes = lines.filter((l) => l.startsWith('- ')).map((l) => {
+      const m = l.match(/^- (\S+)\s+(\d{2}-\d{2}):\s*(.+?)(?:\s*—\s*(?:eiwit|recept):.*)?$/);
+      if (!m) return null;
+      const eiwit = (l.match(/—\s*eiwit:\s*(.+?)(?:\s*—\s*recept:.*)?$/) || [])[1] || '';
+      const r = l.match(/—\s*recept:\s*(https:\/\/\S+)/);
+      return { day: m[1], date: m[2], dish: m[3].trim(), eiwit, type: proteinType(eiwit), recept: r ? r[1] : null };
     }).filter(Boolean);
-    weeks.sort((a, b) => (b.year - a.year) || (b.weekNum - a.weekNum));
-    return weeks;
-  }
+    return { weekNum: +weekNum, year: +year, range, verzonden: v ? v.replace('Verzonden:', '').trim().slice(0, 10) : null, dishes };
+  }).filter(Boolean);
+  weeks.sort((a, b) => (b.year - a.year) || (b.weekNum - a.weekNum));
+  return weeks;
+}
 
-  function fmtVerzonden(iso) {
-    if (!iso) return '';
-    const m = iso.match(/^(\d{4})-(\d{2})-(\d{2})/);
-    if (!m) return iso;
-    return `${m[3]} ${MONTHS_ABBR[m[2]] || m[2]} ${m[1]}`;
-  }
+function weekStart(w) {
+  const m = w.range.match(/^(\d{2})-(\d{2})/);
+  if (!m) return null;
+  const month = +m[2];
+  return new Date((w.weekNum === 1 && month === 12) ? w.year - 1 : w.year, month - 1, +m[1]);
+}
 
-  const DAY_MS = 86400000;
+function weekStatus(w, today) {
+  const start = weekStart(w);
+  if (!start) return null;
+  const diff = Math.round((today - start) / DAY_MS);
+  if (diff >= 0 && diff <= 4) return 'current';
+  if (diff < 0 && diff >= -2) return 'upcoming';
+  return null;
+}
 
-  function startOfDay(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+function todayInfo() {
+  const d = new Date();
+  const today = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const key = String(today.getDate()).padStart(2, '0') + '-' + String(today.getMonth() + 1).padStart(2, '0');
+  return { today, key };
+}
 
-  // Maandag van de week, afgeleid uit "DD-MM t/m DD-MM" + jaar uit de kop.
-  function weekStart(w) {
-    const m = w.range.match(/^(\d{2})-(\d{2})/);
-    if (!m) return null;
-    const month = Number(m[2]);
-    const year = (w.weekNum === 1 && month === 12) ? w.year - 1 : w.year;
-    return new Date(year, month - 1, Number(m[1]));
-  }
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
 
-  // 'current' = vandaag valt in ma t/m vr van die week; 'upcoming' = begint binnen 2 dagen (za/zo).
-  function weekStatus(w, today) {
-    const start = weekStart(w);
-    if (!start) return null;
-    const diff = Math.round((today - start) / DAY_MS);
-    if (diff >= 0 && diff <= 4) return 'current';
-    if (diff < 0 && diff >= -2) return 'upcoming';
-    return null;
-  }
+function highlight(text, q) {
+  const safe = esc(text);
+  if (!q) return safe;
+  const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+  return safe.replace(re, '<mark>$1</mark>');
+}
 
-  function render(weeks) {
-    const container = document.getElementById('weeks');
-    if (weeks.length === 0) {
-      container.innerHTML = '<div class="empty-note">Nog geen weekmenu\'s gevonden in weekmenu-geschiedenis.md.</div>';
-      return;
-    }
-    const today = startOfDay(new Date());
-    const todayKey = String(today.getDate()).padStart(2, '0') + '-' + String(today.getMonth() + 1).padStart(2, '0');
-    const statuses = weeks.map((w) => weekStatus(w, today));
-    let openIndex = statuses.findIndex((s) => s === 'current');
-    if (openIndex < 0) openIndex = statuses.findIndex((s) => s === 'upcoming');
-    if (openIndex < 0) openIndex = 0;
-    container.innerHTML = weeks.map((w, i) => {
-      const status = statuses[i];
-      const isOpen = i === openIndex;
-      const pill = status === 'current'
-        ? '<span class="current-pill">Deze week</span>'
-        : status === 'upcoming' ? '<span class="current-pill upcoming">Komende week</span>' : '';
-      const dishRows = w.dishes.map((d) => {
-        const isToday = status === 'current' && d.date === todayKey;
-        return `
-        <li class="dish-row${isToday ? ' is-today' : ''}"${isToday ? ' aria-current="date"' : ''}>
-          <span class="dish-day">${isToday ? 'Vandaag' : d.day}<span class="dish-date">${d.date}</span></span>
-          <span class="dish-name">${escapeHtml(d.dish)}${d.recept ? `<br><a class="dish-recipe" href="${escapeHtml(d.recept)}" target="_blank" rel="noopener">Bekijk recept →</a>` : ''}</span>
-        </li>`;
-      }).join('');
-      return `
-        <article class="week-card${isOpen ? ' open' : ''}" data-index="${i}">
-          <button class="week-head" aria-expanded="${isOpen ? 'true' : 'false'}">
-            <span class="week-tag">Week ${w.weekNum}</span>
-            <span class="week-info">
-              <span class="week-title"><span class="week-range">${escapeHtml(w.range)}</span>${pill}</span>
-              <span class="week-meta">${w.verzonden ? 'Verzonden ' + fmtVerzonden(w.verzonden) : ''}</span>
-            </span>
-            <svg class="chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+function normalize(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+
+const SHORT_DAY = { Maandag: 'Ma', Dinsdag: 'Di', Woensdag: 'Wo', Donderdag: 'Do', Vrijdag: 'Vr', Zaterdag: 'Za', Zondag: 'Zo' };
+const MONTHS = ['jan', 'feb', 'mrt', 'apr', 'mei', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'];
+function fmtDate(iso) {
+  const m = iso && iso.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  return m ? `${+m[3]} ${MONTHS[+m[2] - 1]}` : '';
+}
+
+
+(async function () {
+let text;
+try {
+  const res = await fetch('./weekmenu-geschiedenis.md', { cache: 'no-store' });
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  text = await res.text();
+} catch (e) {
+  document.getElementById('main').innerHTML = '<p class="empty">Het weekmenu kon niet worden geladen. Vernieuw de pagina om het opnieuw te proberen.</p>';
+  return;
+}
+const weeks = parseHistory(text);
+if (!weeks.length) {
+  document.getElementById('main').innerHTML = '<p class="empty">Er staan nog geen weekmenu\'s in de geschiedenis.</p>';
+  return;
+}
+const { today, key: todayKey } = todayInfo();
+const statuses = weeks.map((w) => weekStatus(w, today));
+let fi = statuses.indexOf('current'); if (fi < 0) fi = statuses.indexOf('upcoming'); if (fi < 0) fi = 0;
+const featured = weeks[fi], fStatus = statuses[fi];
+const latest = weeks.map((w) => w.verzonden).filter(Boolean).sort().pop();
+document.getElementById('stamp').textContent = latest ? `Vijf avondmaaltijden op basis van de AH-bonus · laatste menu ${fmtDate(latest)}` : '';
+
+const arrow = '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7h8M7.5 3.5 11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const chev = '<svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+function fmtRange(w) {
+  const s = weekStart(w); if (!s) return w.range;
+  const e = new Date(s.getTime() + 4 * DAY_MS);
+  return s.getMonth() === e.getMonth() ? `${s.getDate()} – ${e.getDate()} ${MONTHS[e.getMonth()]}` : `${s.getDate()} ${MONTHS[s.getMonth()]} – ${e.getDate()} ${MONTHS[e.getMonth()]}`;
+}
+
+function row(d, { isToday = false, q = '', sub = '' } = {}) {
+  return `<li class="row${isToday ? ' today' : ''}"${isToday ? ' aria-current="date"' : ''}>
+    <span class="when">${SHORT_DAY[d.day] || d.day}<b>${+d.date.slice(0, 2)}</b></span>
+    <span class="dish">${isToday ? '<small>Vandaag</small>' : sub ? `<small>${sub}</small>` : ''}${highlight(d.dish, q)}</span>
+    <span class="tag" style="--c:var(--${d.type})">${TYPES[d.type].label}</span>
+    ${d.recept ? `<a class="go" href="${esc(d.recept)}" target="_blank" rel="noopener" aria-label="Recept: ${esc(d.dish)}">${arrow}</a>` : '<span class="go none" aria-hidden="true"></span>'}
+  </li>`;
+}
+
+function renderDefault() {
+  const label = fStatus === 'current' ? 'Deze week' : fStatus === 'upcoming' ? 'Komende week' : 'Laatste menu';
+  const past = weeks.filter((w) => w !== featured);
+  return `
+    <section class="card" aria-labelledby="ft">
+      <div class="card-head"><h3 id="ft">Week ${featured.weekNum}<span>${fmtRange(featured)}</span></h3><span class="status">${label}</span></div>
+      <ol class="rows">${featured.dishes.map((d) => row(d, { isToday: fStatus === 'current' && d.date === todayKey })).join('')}</ol>
+    </section>
+    <section class="past" aria-labelledby="pt">
+      <h2 class="section" id="pt">Eerdere weken</h2>
+      <div class="list">${past.map((w, i) => `
+        <div class="wk" id="wk${i}">
+          <button class="wk-head" aria-expanded="false" aria-controls="wkb${i}">
+            <b>Week ${w.weekNum}</b><span class="rng">${fmtRange(w)}</span>
+            <span class="bar" aria-hidden="true">${w.dishes.map((d) => `<i style="--c:var(--${d.type})"></i>`).join('')}</span>${chev}
           </button>
-          <div class="panel"><div class="panel-inner">
-            <ul class="dish-list">${dishRows}</ul>
-          </div></div>
-        </article>`;
-    }).join('');
+          <ol class="rows wk-body" id="wkb${i}">${w.dishes.map((d) => row(d)).join('')}</ol>
+        </div>`).join('')}</div>
+    </section>`;
+}
 
-    container.querySelectorAll('.week-head').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const card = btn.closest('.week-card');
-        const open = card.classList.toggle('open');
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-    });
-  }
+function renderSearch(q, filter) {
+  const nq = normalize(q);
+  const hits = [];
+  weeks.forEach((w) => w.dishes.forEach((d) => {
+    if ((!nq || normalize(d.dish + ' ' + d.eiwit).includes(nq)) && (filter === 'all' || d.type === filter)) hits.push({ w, d });
+  }));
+  const n = hits.length;
+  return `<p class="note" aria-live="polite">${n ? `${n} ${n === 1 ? 'gerecht' : 'gerechten'} gevonden` : ''}</p>
+    <div class="list">${n ? `<ol class="rows">${hits.map(({ w, d }) => row(d, { q, sub: `Week ${w.weekNum} · ${fmtRange(w)}` }).replace('class="row', 'class="row hit')).join('')}</ol>`
+      : `<p class="empty">Niets gevonden${q ? ` voor “${esc(q)}”` : ''}.</p>`}</div>`;
+}
 
-  function escapeHtml(s) {
-    return s.replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-  }
+let filter = 'all';
+const seg = document.getElementById('seg');
+seg.innerHTML = [['all', 'Alle'], ['kip', 'Kip'], ['varken', 'Varken'], ['rund', 'Rund'], ['vega', 'Vega']]
+  .map(([k, l]) => `<button data-k="${k}" aria-pressed="${k === filter}">${l}</button>`).join('');
+seg.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  filter = b.dataset.k;
+  seg.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.k === filter)));
+  render();
+});
+const qEl = document.getElementById('q');
+qEl.addEventListener('input', render);
 
-  async function load() {
-    const badge = document.getElementById('sync-badge');
-    try {
-      const res = await fetch('./weekmenu-geschiedenis.md', { cache: 'no-store' });
-      if (!res.ok) throw new Error('fetch failed: ' + res.status);
-      const text = await res.text();
-      const weeks = parseHistory(text);
-      render(weeks);
-      const latest = weeks.map((w) => (w.verzonden || '').slice(0, 10)).filter(Boolean).sort().pop();
-      badge.textContent = latest ? 'LAATSTE MENU · ' + fmtVerzonden(latest).toUpperCase() : '';
-      badge.hidden = !latest;
-    } catch (e) {
-      badge.textContent = 'LADEN MISLUKT';
-      document.getElementById('weeks').innerHTML = '<div class="empty-note">Kon weekmenu-geschiedenis.md niet laden.</div>';
-    }
-  }
+const main = document.getElementById('main');
+main.addEventListener('click', (e) => {
+  const h = e.target.closest('.wk-head'); if (!h) return;
+  const open = h.parentElement.classList.toggle('open');
+  h.setAttribute('aria-expanded', String(open));
+});
 
-  load();
+function render() {
+  const q = qEl.value.trim();
+  main.innerHTML = (q || filter !== 'all') ? renderSearch(q, filter) : renderDefault();
+}
+render();
 })();
 </script>
 </body>
