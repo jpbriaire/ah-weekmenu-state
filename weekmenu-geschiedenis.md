@@ -1,5 +1,14 @@
 # Weekmenu-geschiedenis
 
+## Week 50 (2026) — 07-12 t/m 11-12
+Verzonden: 2026-12-05
+
+- Maandag 07-12: Kip kerrie met rijst en sperziebonen — eiwit: AH Scharrel kipfilet 2 stuks (kip) — recept: https://www.ah.nl/allerhande/recept/R-R1199972/kip-kerrie-met-rijst-en-sperziebonen
+- Dinsdag 08-12: Italiaanse gehaktballen in tomatensaus met stokbrood — eiwit: AH Gemengd gehakt half-om-half (rund/varken) — recept: https://www.ah.nl/allerhande/recept/R-R845636/gehaktballetjes-in-tomatensaus
+- Woensdag 09-12: Snelle spaghetti carbonara met spekreepjes — eiwit: AH Bacon reepjes (varken) — recept: https://www.ah.nl/allerhande/recept/R-R524766/snelle-spaghetti-carbonara
+- Donderdag 10-12: Kip teriyaki met wokgroente en stokbrood — eiwit: AH Kipfilethaasjes (kip) — recept: https://www.ah.nl/allerhande/recept/R-R921572/kip-teriyaki-met-groenten
+- Vrijdag 11-12: Chili sin carne met vegagehakt en stokbrood — eiwit: Vegetarische Slager Vegan rul gehackt XL (vegetarisch) — recept: https://www.ah.nl/allerhande/recept/R-R882648/chili-sin-carne-met-vegagehakt
+
 ## Week 49 (2026) — 30-11 t/m 04-12
 Verzonden: 2026-11-29 (handmatige nieuwe versie; vervangt de run van 2026-11-28 met eend/hert)
 
