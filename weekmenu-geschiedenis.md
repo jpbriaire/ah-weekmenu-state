@@ -3,7 +3,7 @@
 <!-- Gegenereerd uit weken/*.json door scripts/update_history.py. Niet met de hand bewerken. -->
 
 ## Week 50 (2026) — 07-12 t/m 11-12
-Verzonden: 2026-12-05 (nieuwe versie zonder 3x stokbrood, niet opnieuw gemaild)
+Verzonden: 2026-12-05 (nieuwe versie zonder 3x stokbrood, op 05-12 in de nieuwe AH-opmaak opnieuw gemaild)
 
 - Maandag 07-12: Kip kerrie met rijst en sperziebonen — eiwit: AH Scharrel kipfilet 2 stuks (kip) — recept: https://www.ah.nl/allerhande/recept/R-R1199972/kip-kerrie-met-rijst-en-sperziebonen
 - Dinsdag 08-12: Wraps met tomaat, gehakt en kidneybonen — eiwit: AH Gemengd gehakt (rund/varken) — recept: https://www.ah.nl/allerhande/recept/R-R1194846/wraps-met-tomaat-en-gehakt
