@@ -48,8 +48,8 @@ Kies 5 gerechten volgens `REGELS.md`. Schrijf `work/menu.json` in exact dit form
         {"titel": "AH Scharrel kipfilet 2 stuks", "webshopId": 533083, "deal": "voor €3,99", "prijs": 3.99, "aantal": 2}
       ],
       "boodschappen": [
-        {"item": "AH Scharrel kipfilet 2 stuks", "hoeveelheid": "2 bakjes (600 g)", "afdeling": "Vlees en vega", "bonus": true},
-        {"item": "Rijst", "hoeveelheid": "300 g", "afdeling": "Pasta, rijst en wereldkeuken"}
+        {"item": "Kipfilet", "hoeveelheid": "2 bakjes", "afdeling": "Vlees en vega", "bonus": true, "webshopId": 533083},
+        {"item": "Rijst", "hoeveelheid": "300 g", "afdeling": "Pasta, rijst en wereldkeuken", "zoekterm": "AH witte rijst"}
       ]
     }
   ],
@@ -60,9 +60,12 @@ Kies 5 gerechten volgens `REGELS.md`. Schrijf `work/menu.json` in exact dit form
 - `eiwit_type`: kip, varken, rund, gehakt, worst, vega of kalkoen.
 - `bijgerecht_type`: rijst, pasta, aardappel, noedels, couscous, brood, wrap of geen.
 - `bonus`: 1-3 producten per dag met `webshopId` uit stap 1; `prijs` = huidige prijs per stuk.
-- `boodschappen`: alle ingrediënten voor 4 personen. `afdeling` is één van: Vlees en vega, Groente en fruit,
-  Zuivel en eieren, Pasta, rijst en wereldkeuken, Brood, Houdbaar en sauzen, Kruiden en overig. Gebruik voor
-  hetzelfde product op meerdere dagen exact dezelfde `item`-naam, dan worden ze samengevoegd.
+- `boodschappen`: alle ingrediënten voor 4 personen. Houd het kort: `item` = korte naam ("Kipfilet", niet de
+  volledige producttitel), `hoeveelheid` = kort ("2 bakjes", "300 g", "1 pot"), geen uitleg. `afdeling` is één van:
+  Vlees en vega, Groente en fruit, Zuivel en eieren, Pasta, rijst en wereldkeuken, Brood, Houdbaar en sauzen,
+  Kruiden en overig. Bonusproducten: `"bonus": true` en het `webshopId` uit stap 1. Overige items: optioneel een
+  `zoekterm` (bv. "AH kookroom") voor stap 4b. Gebruik voor hetzelfde product op meerdere dagen dezelfde naam of
+  hetzelfde webshopId, dan worden ze samengevoegd.
 - `tips`: praktisch voor het gezin (extra kopen en invriezen, bewaren, restjes, vervangers). Nooit uitleg over wat je
   vermeden of niet gekozen hebt.
 
@@ -78,6 +81,15 @@ python3 scripts/check_menu.py
 ```
 Bij exitcode 1: pas `work/menu.json` aan op de genoemde fouten en draai opnieuw (zo vaak als nodig). Neem
 waarschuwingen serieus. Verstuur nooit een menu dat niet door de controle komt.
+
+## Stap 4b — Productlinks voor de boodschappenlijst
+```
+python3 scripts/link_products.py
+```
+Zoekt voor elk item zonder `webshopId` het AH-product op (zodat het in de mail een link wordt die in de Appie-app
+opent). Loop de uitvoer na: staat er een verkeerd product (bv. een plantaardige of biologische variant, of iets
+heel anders), zet dan bij dat item een betere `zoekterm`, verwijder het `webshopId` en draai opnieuw. Items zonder
+match krijgen vanzelf een zoeklink.
 
 ## Stap 5 — Mail maken
 ```

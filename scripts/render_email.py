@@ -11,6 +11,7 @@ import html
 import json
 import re
 import sys
+import urllib.parse
 from collections import OrderedDict
 
 from lib import SITE_URL, WORK, ddmm
@@ -42,19 +43,25 @@ def tijdregel(d):
     return " · ".join(delen)
 
 
+def zoek_url(item):
+    return "https://www.ah.nl/zoeken?query=" + urllib.parse.quote(item)
+
+
 def boodschappenlijst(menu):
-    """Voegt de boodschappen van alle dagen samen, per afdeling."""
-    per_afd = OrderedDict((a, OrderedDict()) for a in AFDELINGEN)
+    """Alle boodschappen van de week samengevoegd (op product, anders op naam), gesorteerd op afdeling."""
+    regels = OrderedDict()
     for d in menu["dagen"]:
         for b in d.get("boodschappen", []):
-            afd = b.get("afdeling") if b.get("afdeling") in per_afd else "Kruiden en overig"
-            sleutel = b["item"].strip().lower()
-            regel = per_afd[afd].setdefault(sleutel, {"item": b["item"].strip(), "hoeveelheden": [],
-                                                       "bonus": False})
+            sleutel = f"wi{b['webshopId']}" if b.get("webshopId") else b["item"].strip().lower()
+            r = regels.setdefault(sleutel, {"item": b["item"].strip(), "hoeveelheden": [], "bonus": False,
+                                            "afdeling": b.get("afdeling") if b.get("afdeling") in AFDELINGEN
+                                            else "Kruiden en overig",
+                                            "url": product_url(b["webshopId"]) if b.get("webshopId")
+                                            else zoek_url(b.get("zoekterm") or b["item"])})
             if b.get("hoeveelheid"):
-                regel["hoeveelheden"].append(b["hoeveelheid"])
-            regel["bonus"] = regel["bonus"] or bool(b.get("bonus"))
-    return [(a, list(items.values())) for a, items in per_afd.items() if items]
+                r["hoeveelheden"].append(b["hoeveelheid"])
+            r["bonus"] = r["bonus"] or bool(b.get("bonus"))
+    return sorted(regels.values(), key=lambda r: AFDELINGEN.index(r["afdeling"]))
 
 
 def bonus_totaal(menu):
@@ -108,27 +115,38 @@ def main():
         h.append(f'    <a href="{e(d["recept_url"])}" style="{KNOP}">&#128214; Bekijk recept</a>')
         h.append('  </td></tr>')
 
-    # Boodschappenlijst
-    h.append(f'  <tr><td bgcolor="#f4f8fc" style="{KAART}">')
-    h.append(f'    <div style="font-size:15px;font-weight:700;color:{BLAUW};margin-bottom:4px">&#128722; Boodschappenlijst</div>')
-    h.append('    <div style="font-size:12px;color:#666666;margin-bottom:10px">Voor 4 personen, ma t/m vr. '
-             '&#9733; = in de bonus.' + (f' Bonusproducten samen ca. {eur(totaal)}.' if totaal else '') + '</div>')
-    for afd, items in lijst:
-        h.append(f'    <div style="font-size:13px;font-weight:700;color:#1a1a1a;margin:10px 0 4px 0">{e(afd)}</div>')
-        for it in items:
-            hv = " + ".join(it["hoeveelheden"])
-            ster = "&#9733; " if it["bonus"] else ""
-            h.append(f'    <div style="font-size:14px;color:#333333;padding:2px 0;line-height:1.4">'
-                     f'&#9744; {ster}{e(it["item"])}' + (f' <span style="color:#888888">({e(hv)})</span>' if hv else "")
-                     + '</div>')
-    h.append('  </td></tr>')
-
     # Tips
-    h.append('  <tr><td bgcolor="#fff8e6" style="border:0.5px solid #ffc107;border-top:none;'
-             'border-radius:0 0 12px 12px;padding:22px 24px">')
+    h.append(f'  <tr><td bgcolor="#fff8e6" style="{KAART}">')
     h.append('    <div style="font-size:15px;font-weight:700;color:#7a5700;margin-bottom:12px">&#128161; Tips deze week</div>')
     for t in menu.get("tips", []):
         h.append(f'    <div style="font-size:14px;color:#5a4000;padding:5px 0;line-height:1.5">&bull; {e(t)}</div>')
+    h.append('  </td></tr>')
+
+    # Boodschappenlijst: compact in twee kolommen, elk product is een link naar ah.nl (opent in de Appie-app)
+    h.append(f'  <tr><td bgcolor="#f4f8fc" style="border:0.5px solid #e0e0e0;border-top:none;'
+             f'border-radius:0 0 12px 12px;padding:22px 24px">')
+    h.append(f'    <div style="font-size:15px;font-weight:700;color:{BLAUW};margin-bottom:4px">&#128722; Boodschappenlijst</div>')
+    h.append('    <div style="font-size:12px;color:#666666;margin-bottom:12px;line-height:1.5">Tik op een product om het '
+             'in de Appie-app te openen en op je lijstje te zetten. &#9733; = bonus.'
+             + (f' Bonusproducten samen ca. {eur(totaal)}.' if totaal else '') + '</div>')
+    h.append('    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">')
+    helft = (len(lijst) + 1) // 2
+    kolommen = [lijst[:helft], lijst[helft:]]
+    for i in range(helft):
+        h.append('      <tr>')
+        for kol in kolommen:
+            if i < len(kol):
+                it = kol[i]
+                hv = " + ".join(it["hoeveelheden"])
+                ster = "&#9733; " if it["bonus"] else ""
+                h.append(f'        <td width="50%" valign="top" style="font-size:13px;line-height:1.35;padding:3px 8px 3px 0">'
+                         f'{ster}<a href="{e(it["url"])}" style="color:{BLAUW};text-decoration:none;font-weight:700">'
+                         f'{e(it["item"])}</a>'
+                         + (f' <span style="font-size:12px;color:#888888">{e(hv)}</span>' if hv else '') + '</td>')
+            else:
+                h.append('        <td width="50%"></td>')
+        h.append('      </tr>')
+    h.append('    </table>')
     h.append('  </td></tr>')
     h.append('  <tr><td style="font-size:12px;color:#aaa;text-align:center;padding-top:14px;line-height:1.6">'
              f'Alle weekmenu\'s terugkijken: <a href="{SITE_URL}" style="color:#888888">{SITE_URL}</a><br>'
@@ -148,15 +166,13 @@ def main():
             t.append(f"Bonus: {b['titel']} — {b['deal']} — {product_url(b['webshopId'])}")
         t.append(f"Recept: {d['recept_url']}")
         t.append("")
-    t.append("BOODSCHAPPENLIJST (4 personen, * = bonus)" + (f" — bonusproducten ca. {eur(totaal)}" if totaal else ""))
-    for afd, items in lijst:
-        t.append(f"{afd}:")
-        for it in items:
-            hv = " + ".join(it["hoeveelheden"])
-            t.append(f"  [ ] {'*' if it['bonus'] else ''}{it['item']}" + (f" ({hv})" if hv else ""))
-    t.append("")
     t.append("TIPS")
     t += [f"• {x}" for x in menu.get("tips", [])]
+    t.append("")
+    t.append("BOODSCHAPPENLIJST (* = bonus)" + (f" — bonusproducten ca. {eur(totaal)}" if totaal else ""))
+    for it in lijst:
+        hv = " + ".join(it["hoeveelheden"])
+        t.append(f"[ ] {'*' if it['bonus'] else ''}{it['item']}" + (f" ({hv})" if hv else "") + f" — {it['url']}")
     t += ["", f"Alle weekmenu's: {SITE_URL}"]
     txt_out = "\n".join(t) + "\n"
 

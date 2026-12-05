@@ -41,37 +41,47 @@
       ],
       "boodschappen": [
         {
-          "item": "AH Scharrel kipfilet 2 stuks",
+          "item": "Kipfilet",
           "hoeveelheid": "2 bakjes (600 g)",
           "afdeling": "Vlees en vega",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 533083
         },
         {
-          "item": "Honig Basis voor kip kerrie",
+          "item": "Honig kip kerrie mix",
           "hoeveelheid": "1 zakje",
           "afdeling": "Pasta, rijst en wereldkeuken",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 37914
         },
         {
-          "item": "Hak Sperziebonen",
+          "item": "Sperziebonen (pot)",
           "hoeveelheid": "2 potten",
           "afdeling": "Houdbaar en sauzen",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 201909
         },
         {
           "item": "Rijst",
           "hoeveelheid": "300 g",
-          "afdeling": "Pasta, rijst en wereldkeuken"
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "zoekterm": "AH witte rijst",
+          "webshopId": 421641,
+          "product_titel": "AH Witte rijst"
         },
         {
           "item": "Kookroom",
           "hoeveelheid": "250 ml",
-          "afdeling": "Zuivel en eieren"
+          "afdeling": "Zuivel en eieren",
+          "webshopId": 509631,
+          "product_titel": "AH Kookroom"
         },
         {
           "item": "Ui",
           "hoeveelheid": "1",
-          "afdeling": "Groente en fruit"
+          "afdeling": "Groente en fruit",
+          "webshopId": 525847,
+          "product_titel": "AH Gele uien"
         }
       ]
     },
@@ -105,51 +115,70 @@
       ],
       "boodschappen": [
         {
-          "item": "AH Gemengd gehakt",
+          "item": "Gemengd gehakt",
           "hoeveelheid": "500 g",
           "afdeling": "Vlees en vega",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 561333,
+          "product_titel": "AH Gemengd gehakt"
         },
         {
-          "item": "Hak Kidneybonen",
+          "item": "Kidneybonen (pot)",
           "hoeveelheid": "1 pot",
           "afdeling": "Houdbaar en sauzen",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 569511
         },
         {
           "item": "Tortillawraps",
           "hoeveelheid": "8 stuks",
-          "afdeling": "Brood"
+          "afdeling": "Brood",
+          "webshopId": 136836,
+          "product_titel": "AH Tortilla naturel wraps medium 8 stuks"
         },
         {
           "item": "Mais",
           "hoeveelheid": "1 blik",
-          "afdeling": "Houdbaar en sauzen"
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "AH maiskorrels",
+          "webshopId": 800,
+          "product_titel": "AH Maiskorrels fris en knapperig"
         },
         {
           "item": "Tomaten",
           "hoeveelheid": "4",
-          "afdeling": "Groente en fruit"
+          "afdeling": "Groente en fruit",
+          "webshopId": 4088,
+          "product_titel": "AH Tomaten"
         },
         {
           "item": "IJsbergsla",
           "hoeveelheid": "1 krop",
-          "afdeling": "Groente en fruit"
+          "afdeling": "Groente en fruit",
+          "webshopId": 129684,
+          "product_titel": "AH IJsbergsla"
         },
         {
           "item": "Geraspte kaas",
           "hoeveelheid": "150 g",
-          "afdeling": "Zuivel en eieren"
+          "afdeling": "Zuivel en eieren",
+          "webshopId": 162601,
+          "product_titel": "AH Pasta geraspte kaas"
         },
         {
           "item": "Crème fraîche",
           "hoeveelheid": "125 ml",
-          "afdeling": "Zuivel en eieren"
+          "afdeling": "Zuivel en eieren",
+          "webshopId": 3868,
+          "product_titel": "AH Creme fraiche 30% vet"
         },
         {
           "item": "Tacokruiden",
           "hoeveelheid": "1 zakje",
-          "afdeling": "Kruiden en overig"
+          "afdeling": "Kruiden en overig",
+          "zoekterm": "taco kruidenmix",
+          "webshopId": 417551,
+          "product_titel": "Santa Maria Kruidenmix taco"
         }
       ]
     },
@@ -182,36 +211,48 @@
       ],
       "boodschappen": [
         {
-          "item": "AH Bacon reepjes",
+          "item": "Bacon reepjes",
           "hoeveelheid": "2 bakjes (300 g)",
           "afdeling": "Vlees en vega",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 183170
         },
         {
-          "item": "Grand' Italia Spaghetti",
+          "item": "Spaghetti",
           "hoeveelheid": "400 g",
           "afdeling": "Pasta, rijst en wereldkeuken",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 2090
         },
         {
           "item": "Eieren",
           "hoeveelheid": "4",
-          "afdeling": "Zuivel en eieren"
+          "afdeling": "Zuivel en eieren",
+          "zoekterm": "AH scharreleieren 10",
+          "webshopId": 1530,
+          "product_titel": "AH Verse scharreleieren M L"
         },
         {
           "item": "Geraspte Parmezaanse kaas",
           "hoeveelheid": "75 g",
-          "afdeling": "Zuivel en eieren"
+          "afdeling": "Zuivel en eieren",
+          "zoekterm": "parmigiano reggiano geraspt",
+          "webshopId": 212481,
+          "product_titel": "AH Parmigiano reggiano"
         },
         {
           "item": "Cherrytomaten",
           "hoeveelheid": "250 g",
-          "afdeling": "Groente en fruit"
+          "afdeling": "Groente en fruit",
+          "webshopId": 4137,
+          "product_titel": "AH Cherrytomaten"
         },
         {
           "item": "Komkommer",
           "hoeveelheid": "1",
-          "afdeling": "Groente en fruit"
+          "afdeling": "Groente en fruit",
+          "webshopId": 54074,
+          "product_titel": "AH Komkommer"
         }
       ]
     },
@@ -244,31 +285,41 @@
       ],
       "boodschappen": [
         {
-          "item": "Vegetarische Slager Vegan Zweedsche gehacktballetjes",
+          "item": "Vega gehaktballetjes",
           "hoeveelheid": "2 bakjes",
           "afdeling": "Vlees en vega",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 563882
         },
         {
-          "item": "AH Tomatensoep verspakket",
-          "hoeveelheid": "1 (6 pers)",
+          "item": "Tomatensoep verspakket",
+          "hoeveelheid": "1 stuk",
           "afdeling": "Groente en fruit",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 198386
         },
         {
           "item": "Stokbrood",
           "hoeveelheid": "1",
-          "afdeling": "Brood"
+          "afdeling": "Brood",
+          "zoekterm": "AH stokbrood wit",
+          "webshopId": 590572,
+          "product_titel": "AH Stokbrood wit"
         },
         {
           "item": "Kruidenboter",
           "hoeveelheid": "1 kuipje",
-          "afdeling": "Zuivel en eieren"
+          "afdeling": "Zuivel en eieren",
+          "webshopId": 560663,
+          "product_titel": "AH Kruidenboter"
         },
         {
           "item": "Groentebouillontablet",
           "hoeveelheid": "1",
-          "afdeling": "Houdbaar en sauzen"
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "groentebouillon tabletten",
+          "webshopId": 196664,
+          "product_titel": "Zonnatura Groentebouillon tabletten"
         }
       ]
     },
@@ -301,31 +352,39 @@
       ],
       "boodschappen": [
         {
-          "item": "AH Kipfilethaasjes",
+          "item": "Kipfilethaasjes",
           "hoeveelheid": "2 bakjes (600 g)",
           "afdeling": "Vlees en vega",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 533081
         },
         {
-          "item": "Go-Tan Original wok teriyaki",
-          "hoeveelheid": "1 fles (in plaats van de saus uit het recept)",
+          "item": "Teriyakisaus",
+          "hoeveelheid": "1 fles",
           "afdeling": "Pasta, rijst en wereldkeuken",
-          "bonus": true
+          "bonus": true,
+          "webshopId": 386519
         },
         {
           "item": "Woknoedels",
           "hoeveelheid": "400 g",
-          "afdeling": "Pasta, rijst en wereldkeuken"
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "webshopId": 505269,
+          "product_titel": "AH Woknoedels"
         },
         {
           "item": "Wokgroente (oosters)",
           "hoeveelheid": "2 zakken (800 g)",
-          "afdeling": "Groente en fruit"
+          "afdeling": "Groente en fruit",
+          "webshopId": 588946,
+          "product_titel": "AH Wokgroente oosters"
         },
         {
           "item": "Ui",
           "hoeveelheid": "1",
-          "afdeling": "Groente en fruit"
+          "afdeling": "Groente en fruit",
+          "webshopId": 525847,
+          "product_titel": "AH Gele uien"
         }
       ]
     }
