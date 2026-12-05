@@ -19,9 +19,10 @@ from lib import SITE_URL, WORK, ddmm
 AFDELINGEN = ["Vlees en vega", "Groente en fruit", "Zuivel en eieren", "Pasta, rijst en wereldkeuken",
               "Brood", "Houdbaar en sauzen", "Kruiden en overig"]
 
-# Design 2.5, app Feed (zelfde als de site): neutraal, violet accent, eiwitkleuren als op de site.
+# Opbouw en rust uit Design 2.5 (Feed), kleur uit de AH-huisstijl: blauwe kop, knoppen en links, bonus bij de gerechten lichtblauw, in de boodschappenlijst met oranje rand.
 BG, SURFACE, INK, INK2, INK3, HAIR = "#f4f4f2", "#ffffff", "#141518", "#55575b", "#6c6d70", "#ebebea"
-ACCENT, WARN_BG, WARN_INK = "#6a4fd6", "#fbf0cc", "#5c4400"
+AH_BLAUW, AH_LICHTBLAUW = "#0055a8", "#00ade6"
+ACCENT, WARN_BG, WARN_INK = AH_BLAUW, "#fbf0cc", "#5c4400"
 FONT = "Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
 EIWIT_KLEUR = {"kip": "#eda100", "kalkoen": "#eda100", "varken": "#bd4579", "worst": "#bd4579",
                "rund": "#eb6834", "gehakt": "#eb6834", "vega": "#1baf7a"}
@@ -29,7 +30,7 @@ EIWIT_NAAM = {"kip": "kip", "kalkoen": "kalkoen", "varken": "varken", "worst": "
               "gehakt": "gehakt", "vega": "vega"}
 MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober",
            "november", "december"]
-KAART = f"border-radius:16px;padding:22px 22px"
+KAART = "border-radius:16px;padding:22px 20px"
 
 
 def e(s):
@@ -84,6 +85,7 @@ def combineer(hoeveelheden):
 def boodschappenlijst(menu):
     """Alle boodschappen van de week samengevoegd (op product, anders op naam), gesorteerd op afdeling."""
     regels = OrderedDict()
+    deals = {b["webshopId"]: b.get("deal", "") for d in menu["dagen"] for b in d.get("bonus", [])}
     for d in menu["dagen"]:
         for b in d.get("boodschappen", []):
             sleutel = f"wi{b['webshopId']}" if b.get("webshopId") else b["item"].strip().lower()
@@ -95,6 +97,8 @@ def boodschappenlijst(menu):
             if b.get("hoeveelheid"):
                 r["hoeveelheden"].append(b["hoeveelheid"])
             r["bonus"] = r["bonus"] or bool(b.get("bonus"))
+            if b.get("bonus") and deals.get(b.get("webshopId")):
+                r["deal"] = deals[b["webshopId"]]
     for r in regels.values():
         r["hoeveelheid"] = combineer(r["hoeveelheden"])
     return sorted(regels.values(), key=lambda r: AFDELINGEN.index(r["afdeling"]))
@@ -111,6 +115,18 @@ def bonus_totaal(menu):
 
 def eur(x):
     return f"€{x:.2f}".replace(".", ",")
+
+
+BONUS_BG = "#e3f4fc"
+
+
+def bonus_pill(url, inhoud, kleur=INK, gewicht=400):
+    """Pill met lichtblauwe achtergrond. Gmail haalt CSS-achtergronden weg, dus een mini-tabel met bgcolor;
+    align=left laat de pills naast elkaar doorlopen; zet ze in een eigen tabelcel."""
+    return (f'<table role="presentation" align="left" cellpadding="0" cellspacing="0" border="0" '
+            f'style="margin:0 6px 8px 0"><tr><td bgcolor="{BONUS_BG}" style="border-radius:14px;padding:5px 11px;'
+            f'font-size:13px;line-height:1.35"><a href="{url}" style="color:{kleur};font-weight:{gewicht};'
+            f'text-decoration:none">{inhoud}</a></td></tr></table>')
 
 
 def tussenruimte(h, px=12):
@@ -132,108 +148,101 @@ def main():
     h.append(f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" '
              f'style="width:100%;max-width:600px;font-family:{FONT};color:{INK}">')
 
-    # Kop: merk, week, periode, samenvatting en de verdeling van de week als balk (zoals op de site)
-    h.append(f'  <tr><td bgcolor="{SURFACE}" style="{KAART}">')
-    h.append(f'    <div style="font-size:11px;font-weight:600;letter-spacing:.16em;color:{ACCENT};margin-bottom:14px">'
-             f'FEED &middot; WEEKMENU</div>')
-    h.append(f'    <div style="font-size:30px;font-weight:500;letter-spacing:-.03em;line-height:1.1;color:{INK}">'
-             f'Week {menu["week"]}</div>')
-    h.append(f'    <div style="font-size:16px;color:{INK2};margin-top:4px">{e(periode(menu))}</div>')
-    if menu.get("kop_opmerking"):
-        h.append(f'    <div style="font-size:13px;color:{INK3};margin-top:8px">{e(menu["kop_opmerking"])}</div>')
-    h.append('    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" '
-             'style="margin-top:20px;table-layout:fixed"><tr>')
-    for i, d in enumerate(dagen):
-        kleur = EIWIT_KLEUR.get(d.get("eiwit_type"), "#d3d1c7")
-        rand = "border-left:3px solid #ffffff;" if i else ""
-        h.append(f'      <td height="8" bgcolor="{kleur}" style="{rand}font-size:0;line-height:0">&nbsp;</td>')
-    h.append('    </tr><tr>')
-    for d in dagen:
-        h.append(f'      <td valign="top" style="font-size:11px;line-height:1.4;color:{INK3};padding-top:6px">'
-                 f'{e(d["dag"][:2].lower())}<br><span style="color:{INK2}">'
-                 f'{e(EIWIT_NAAM.get(d.get("eiwit_type"), ""))}</span></td>')
+    # Kop in AH-blauw met een lichtblauwe streep, zoals de AH-huisstijl
+    sub = periode(menu)
+    h.append(f'  <tr><td bgcolor="{AH_BLAUW}" style="border-radius:16px 16px 0 0;padding:14px 20px">')
+    h.append('    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>')
+    h.append('      <td valign="bottom"><div style="font-size:10px;font-weight:600;letter-spacing:.16em;color:#bfe3f7">'
+             f'AH WEEKMENU</div><div style="font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.2;'
+             f'color:#ffffff">Week {menu["week"]}</div></td>')
+    h.append(f'      <td valign="bottom" align="right" style="font-size:14px;color:#dcebf8;padding-bottom:2px;'
+             f'white-space:nowrap">{sub}</td>')
     h.append('    </tr></table>')
-    if totaal and not zonder_bonus:
-        h.append(f'    <div style="font-size:13px;color:{INK2};margin-top:14px">Bonusproducten deze week samen '
-                 f'ca. {eur(totaal)}. Boodschappenlijst staat onderaan.</div>')
+    if menu.get("kop_opmerking"):
+        h.append(f'    <div style="font-size:13px;color:#dcebf8;margin-top:6px">{e(menu["kop_opmerking"])}</div>')
+    h.append('  </td></tr>')
+    h.append(f'  <tr><td height="4" bgcolor="{AH_LICHTBLAUW}" style="font-size:0;line-height:0">&nbsp;</td></tr>')
+    if zonder_bonus:
+        h.append(f'  <tr><td bgcolor="{WARN_BG}" style="padding:12px 20px;font-size:14px;color:{WARN_INK};line-height:1.5">'
+                 'AH was vanochtend niet bereikbaar, dus dit menu is zonder bonusaanbiedingen samengesteld.</td></tr>')
+
+    # De vijf dagen in één kaart, gescheiden door haarlijnen: gerecht links, recept rechts.
+    # De bonus per dag staat in de boodschappenlijst (met de deal), zodat de dagen kort blijven.
+    h.append(f'  <tr><td bgcolor="{SURFACE}" style="border-radius:0 0 16px 16px;padding:4px 20px">')
+    h.append('    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">')
+    for i, d in enumerate(dagen):
+        rand = f"border-top:1px solid {HAIR};" if i else ""
+        h.append(f'      <tr><td valign="top" style="{rand}padding:20px 0 14px">')
+        h.append(f'        <div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:{INK3};margin-bottom:5px">'
+                 f'{e(d["dag"].upper())} {ddmm(d["datum"])}</div>')
+        h.append('        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>'
+                 f'<td valign="top" style="font-size:18px;font-weight:500;letter-spacing:-.01em;line-height:1.3;'
+                 f'color:{INK}">{e(d["gerecht"])}</td>'
+                 f'<td valign="top" align="right" style="padding-left:12px;width:1%">'
+                 f'<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>'
+                 f'<td bgcolor="{AH_BLAUW}" style="border-radius:999px">'
+                 f'<a href="{e(d["recept_url"])}" style="display:inline-block;padding:7px 14px;font-size:13px;'
+                 f'font-weight:600;color:#ffffff;text-decoration:none;white-space:nowrap">Recept &rsaquo;</a>'
+                 f'</td></tr></table></td></tr></table>')
+        h.append(f'        <div style="font-size:13px;color:{INK2};margin-top:4px;margin-bottom:12px">{e(meta(d))}</div>')
+        if d.get("bonus"):  # pills in een eigen cel, zodat ze binnen de dag blijven (Gmail haalt clear="all" weg)
+            pills = "".join(bonus_pill(product_url(b["webshopId"]), f'{e(b["titel"])} <span style="color:{AH_BLAUW};'
+                                       f'font-weight:600;white-space:nowrap">{e(b["deal"])}</span>') for b in d["bonus"])
+            h.append('        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">'
+                     f'<tr><td>{pills}</td></tr></table>')
+        h.append('      </td></tr>')
+    h.append('    </table>')
     h.append('  </td></tr>')
 
-    if zonder_bonus:
-        tussenruimte(h)
-        h.append(f'  <tr><td bgcolor="{WARN_BG}" style="border-radius:10px;padding:14px 18px;font-size:14px;'
-                 f'color:{WARN_INK};line-height:1.5">AH was vanochtend niet bereikbaar, dus dit menu is zonder '
-                 f'bonusaanbiedingen samengesteld.</td></tr>')
-
-    # Dagen
-    for d in dagen:
-        tussenruimte(h)
-        kleur = EIWIT_KLEUR.get(d.get("eiwit_type"), "#d3d1c7")
-        h.append(f'  <tr><td bgcolor="{SURFACE}" style="{KAART}">')
-        h.append(f'    <div style="font-size:12px;font-weight:500;letter-spacing:.08em;color:{INK3};margin-bottom:6px">'
-                 f'<span style="color:{kleur};font-size:13px">&#9679;</span>&nbsp; '
-                 f'{e(d["dag"].upper())} {ddmm(d["datum"])}</div>')
-        h.append(f'    <div style="font-size:20px;font-weight:500;letter-spacing:-.015em;line-height:1.3;color:{INK}">'
-                 f'{e(d["gerecht"])}</div>')
-        h.append(f'    <div style="font-size:13px;color:{INK2};margin-top:4px">{e(meta(d))}</div>')
-        if d.get("bonus"):
-            h.append(f'    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" '
-                     f'style="margin-top:14px">')
-            for b in d["bonus"]:
-                h.append(f'      <tr><td style="border-top:1px solid {HAIR};padding:8px 0;font-size:13px;line-height:1.4">'
-                         f'<a href="{product_url(b["webshopId"])}" style="color:{INK2};text-decoration:none">'
-                         f'{e(b["titel"])}</a></td>'
-                         f'<td align="right" valign="top" style="border-top:1px solid {HAIR};padding:8px 0 8px 12px;'
-                         f'font-size:13px;line-height:1.4;font-weight:500;color:{ACCENT};white-space:nowrap">'
-                         f'{e(b["deal"])}</td></tr>')
-            h.append('    </table>')
-        h.append(f'    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px">'
-                 f'<tr><td bgcolor="{ACCENT}" style="border-radius:999px">'
-                 f'<a href="{e(d["recept_url"])}" style="display:inline-block;padding:10px 20px;font-size:14px;'
-                 f'font-weight:500;color:#ffffff;text-decoration:none">Bekijk recept &rarr;</a></td></tr></table>')
-        h.append('  </td></tr>')
-
-    # Tips
+    # Tips: gele kaart, elke tip een eigen rij met een genummerd rondje; deel vóór een dubbele punt vet
     if menu.get("tips"):
         tussenruimte(h)
-        h.append(f'  <tr><td bgcolor="{SURFACE}" style="{KAART}">')
-        h.append(f'    <div style="font-size:18px;font-weight:500;letter-spacing:-.015em;color:{INK};margin-bottom:6px">Tips</div>')
-        for i, tip in enumerate(menu["tips"]):
-            rand = f"border-top:1px solid {HAIR};" if i else ""
-            h.append(f'    <div style="{rand}font-size:14px;color:{INK2};padding:10px 0;line-height:1.5">{e(tip)}</div>')
+        h.append(f'  <tr><td bgcolor="#fff6dc" style="{KAART}">')
+        h.append('    <div style="font-size:16px;font-weight:600;color:#6b4d00;margin-bottom:10px">&#128161; Tips deze week</div>')
+        h.append('    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">')
+        for n, tip in enumerate(menu["tips"], 1):
+            kop, _, rest = tip.partition(": ")
+            tekst = (f'<b style="font-weight:600;color:#3d2c00">{e(kop)}:</b> {e(rest)}'
+                     if rest and len(kop) <= 70 else e(tip))
+            rand = "border-top:1px solid #f3e2b0;" if n > 1 else ""
+            h.append(f'      <tr><td width="26" valign="top" style="{rand}padding:12px 12px 12px 0">'
+                     f'<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>'
+                     f'<td width="24" height="24" align="center" bgcolor="#ffe08a" style="border-radius:12px;'
+                     f'font-size:12px;font-weight:700;color:#6b4d00;line-height:24px">{n}</td></tr></table></td>'
+                     f'<td valign="top" style="{rand}padding:13px 0 12px;font-size:14px;line-height:1.55;'
+                     f'color:#4d3800">{tekst}</td></tr>')
+        h.append('    </table>')
         h.append('  </td></tr>')
 
-    # Boodschappenlijst: één kolom per afdeling, naam links (link naar het product, opent in de Appie-app),
-    # hoeveelheid rechts. Rijen van ~40px, zodat je ze op de telefoon makkelijk aantikt.
+    # Boodschappenlijst: per afdeling één doorlopend blok (naam + hoeveelheid, gescheiden door een stip).
+    # Kort te scannen, elk product is een link die in de Appie-app opent. Bonus in oranje.
     tussenruimte(h)
     h.append(f'  <tr><td bgcolor="{SURFACE}" style="{KAART}">')
-    h.append(f'    <div style="font-size:18px;font-weight:500;letter-spacing:-.015em;color:{INK}">Boodschappenlijst</div>')
-    h.append(f'    <div style="font-size:13px;color:{INK3};margin-top:4px;line-height:1.5">{len(lijst)} producten voor de '
-             f'hele week. Tik op een product om het in de Appie-app op je lijstje te zetten.</div>')
-    # Eerst wat in de bonus is (dat wil je niet vergeten), daarna de rest per afdeling.
+    h.append(f'    <div style="font-size:16px;font-weight:600;color:{INK}">&#128722; Boodschappenlijst</div>')
+    h.append(f'    <div style="font-size:12px;color:{INK3};margin-top:2px;line-height:1.45">Tik op een product om het in de '
+             f'Appie-app op je lijstje te zetten. <span style="color:#c45500;font-weight:500">Oranje rand</span> = bonus.</div>')
     groepen = OrderedDict()
     for it in lijst:
-        groepen.setdefault("In de bonus" if it["bonus"] else it["afdeling"], []).append(it)
-    if "In de bonus" in groepen:
-        groepen.move_to_end("In de bonus", last=False)
+        groepen.setdefault(it["afdeling"], []).append(it)
     for naam, items in groepen.items():
-        kleur = ACCENT if naam == "In de bonus" else INK3
-        h.append(f'    <div style="font-size:11px;font-weight:500;letter-spacing:.08em;color:{kleur};'
-                 f'margin:22px 0 2px">{e(naam.upper())} &nbsp;<span style="color:{INK3};font-weight:400">'
-                 f'{len(items)}</span></div>')
-        h.append('    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">')
+        delen = []
         for it in items:
-            h.append(f'      <tr><td style="border-top:1px solid {HAIR};padding:10px 0;font-size:15px;line-height:1.35">'
-                     f'<a href="{e(it["url"])}" style="color:{INK};text-decoration:none">{e(it["item"])}</a></td>'
-                     f'<td align="right" style="border-top:1px solid {HAIR};padding:10px 0 10px 12px;font-size:13px;'
-                     f'line-height:1.35;color:{INK3};white-space:nowrap">{e(it["hoeveelheid"])}</td>'
-                     f'<td width="18" align="right" style="border-top:1px solid {HAIR};padding:10px 0 10px 6px;'
-                     f'font-size:15px;line-height:1.35"><a href="{e(it["url"])}" style="color:{ACCENT};'
-                     f'text-decoration:none">&rsaquo;</a></td></tr>')
-        h.append('    </table>')
+            kort = re.sub(r"\s*\(.*?\)", "", it["hoeveelheid"])  # "2 bakjes (600 g)" -> "2 bakjes"
+            hv = f' <span style="color:{INK3};font-size:12px">{e(kort)}</span>' if kort else ""
+            rand = "1.5px solid #ff7900" if it["bonus"] else "1.5px solid #dcdcd8"  # oranje rand = bonus
+            delen.append(f'<table role="presentation" align="left" cellpadding="0" cellspacing="0" border="0" '
+                         f'style="margin:0 6px 8px 0"><tr><td style="border:{rand};border-radius:14px;'
+                         f'padding:4px 10px;font-size:13px;line-height:1.35"><a href="{e(it["url"])}" '
+                         f'style="color:{INK};text-decoration:none">{e(it["item"])}{hv}</a></td></tr></table>')
+        h.append(f'    <div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:{INK3};'
+                 f'margin:20px 0 9px">{e(naam.upper())}</div>')
+        # In een eigen tabelcel: Gmail haalt clear="all" weg, een cel houdt de zwevende pills toch bij elkaar
+        h.append('    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td>'
+                 + ''.join(delen) + '</td></tr></table>')
     h.append('  </td></tr>')
 
-    h.append(f'  <tr><td style="font-size:12px;color:{INK3};text-align:center;padding-top:18px;line-height:1.7">'
-             f'<a href="{SITE_URL}" style="color:{ACCENT};text-decoration:none;font-weight:500">Alle weekmenu\'s op de site &rarr;</a><br>'
+    h.append(f'  <tr><td style="font-size:12px;color:{INK3};text-align:center;padding-top:16px;line-height:1.7">'
+             f'<a href="{SITE_URL}" style="color:{AH_BLAUW};text-decoration:none;font-weight:600">Alle weekmenu\'s op de site &rsaquo;</a><br>'
              'Automatisch gemaakt op basis van de AH-bonus, elke zaterdag.</td></tr>')
     h.append('</table>')
     h.append('</td></tr></table>')

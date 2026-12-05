@@ -66,7 +66,8 @@ Kies 5 gerechten volgens `REGELS.md`. Schrijf `work/menu.json` in exact dit form
   Kruiden en overig. Bonusproducten: `"bonus": true` en het `webshopId` uit stap 1. Overige items: optioneel een
   `zoekterm` (bv. "AH kookroom") voor stap 4b. Gebruik voor hetzelfde product op meerdere dagen dezelfde naam of
   hetzelfde webshopId, dan worden ze samengevoegd.
-- `tips`: praktisch voor het gezin (extra kopen en invriezen, bewaren, restjes, vervangers). Nooit uitleg over wat je
+- `tips`: in de vorm `Korte kop: uitleg` (de kop wordt vet in de mail), bv. "Gehakt is bijna halve prijs: neem een
+  extra pak mee en vries het in." Praktisch voor het gezin (extra kopen en invriezen, bewaren, restjes, vervangers). Nooit uitleg over wat je
   vermeden of niet gekozen hebt.
 
 ## Stap 3 — Recepten zoeken
