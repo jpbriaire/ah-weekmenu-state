@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 46,
+  "van": "2026-11-09",
+  "tot": "2026-11-13",
+  "verzonden": "2026-11-07",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-11-09",
+      "gerecht": "Ovenschotel met gehakt, bloemkoolrijst en aardappelpuree",
+      "eiwit_type": "rund",
+      "eiwit_product": "AH Gemengd gehakt",
+      "eiwit_label": "rund/varken half-om-half"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-11-10",
+      "gerecht": "Pita kip met knoflooksaus en ingelegde rode ui",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Franse scharrelkip dijfilet",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-11-11",
+      "gerecht": "Vegetarische kip kerrie met rijst en sperziebonen",
+      "eiwit_type": "vega",
+      "eiwit_product": "Valess Vegetarische chick'n filet",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-11-12",
+      "gerecht": "Gegrilde varkenshaas met romige mosterdsaus en broccoli",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH Varkenshaas",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-11-13",
+      "gerecht": "Sweet chili kip met pinda-wokgroenten en stokbrood",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Gegrilde halve kip sweet chili",
+      "eiwit_label": "kip"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "jaar": 2026,
+  "week": 49,
+  "van": "2026-11-30",
+  "tot": "2026-12-04",
+  "verzonden": "2026-11-29",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-11-30",
+      "gerecht": "Kipshoarma met pita, knoflooksaus en paprika",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel kip shoarma",
+      "eiwit_label": "kip",
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1194510/kipshoarma-met-pita-en-paprika"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-12-01",
+      "gerecht": "Klassieke hutspot met rookworst",
+      "eiwit_type": "varken",
+      "eiwit_product": "Unox Rookworst Gelders",
+      "eiwit_label": "varken",
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1192924/hutspot"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-12-02",
+      "gerecht": "Quiche spinazie-geitenkaas met tomatensalade en stokbrood",
+      "eiwit_type": "vega",
+      "eiwit_product": "AH Quiche spinazie geitenkaas",
+      "eiwit_label": "vegetarisch",
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R810630/spinazietaart-met-geitenkaas"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-12-03",
+      "gerecht": "Spaghetti bolognese met verse spaghetti",
+      "eiwit_type": "rund",
+      "eiwit_product": "AH Rundergehakt",
+      "eiwit_label": "rund",
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1190390/snelle-spaghetti-bolognese"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-12-04",
+      "gerecht": "Kiprolletjes met pesto en spek, Italiaanse groente en ciabatta",
+      "eiwit_type": "kip",
+      "eiwit_product": "kipfilet + AH Gerookt ontbijtspek",
+      "eiwit_label": "kip",
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R351652/kiprolletjes-met-italiaanse-wokmix"
+    }
+  ],
+  "opmerking": "handmatige nieuwe versie; vervangt de run van 2026-11-28 met eend/hert"
+}

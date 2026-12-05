@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 38,
+  "van": "2026-09-14",
+  "tot": "2026-09-18",
+  "verzonden": "2026-09-12",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-09-14",
+      "gerecht": "Griekse keftedes met tzatziki, tomaten-komkommersalade en pitabroodjes",
+      "eiwit_type": "rund",
+      "eiwit_product": "rundergehakt",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-09-15",
+      "gerecht": "Varkenshaas met zwarte-knoflookjus, krieltjes en sperziebonen",
+      "eiwit_type": "varken",
+      "eiwit_product": "varkenshaas",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-09-16",
+      "gerecht": "Kip piri piri met komkommersalade en stokbrood",
+      "eiwit_type": "kip",
+      "eiwit_product": "scharrelkip",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-09-17",
+      "gerecht": "Marokkaanse groentestoofpot met kikkererwten en couscous",
+      "eiwit_type": "vega",
+      "eiwit_product": "kikkererwten",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-09-18",
+      "gerecht": "Varkensribeye met ovengegrilde groente en frisse salade",
+      "eiwit_type": "varken",
+      "eiwit_product": "varkensribeye",
+      "eiwit_label": "varken"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 48,
+  "van": "2026-11-23",
+  "tot": "2026-11-27",
+  "verzonden": "2026-11-21",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-11-23",
+      "gerecht": "Geroosterde Italiaanse kip met groenten van de bakplaat",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel kipfilet",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-11-24",
+      "gerecht": "Classic American cheeseburger met coleslaw en tomatensalade",
+      "eiwit_type": "rund",
+      "eiwit_product": "AH Runderhamburger",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-11-25",
+      "gerecht": "Pasta met burrata, tomaat en paprika",
+      "eiwit_type": "vega",
+      "eiwit_product": "Zanetti Burrata",
+      "eiwit_label": "vegetarisch/kaas"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-11-26",
+      "gerecht": "Filetlapjes met uiensaus, sperziebonen en stokbrood",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH Filetlapjes à la minute",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-11-27",
+      "gerecht": "Spaanse kippenstoof met paprika en chorizo",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Kipfilethaasjes + AH Chorizo blokjes",
+      "eiwit_label": "kip/varken"
+    }
+  ]
+}

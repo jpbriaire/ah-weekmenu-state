@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 39,
+  "van": "2026-09-21",
+  "tot": "2026-09-25",
+  "verzonden": "2026-09-19",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-09-21",
+      "gerecht": "Steak de boeuf met gebakken aardappeltjes en sperziebonen",
+      "eiwit_type": "rund",
+      "eiwit_product": "biefstuk/steak de boeuf",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-09-22",
+      "gerecht": "Citroenkip uit de oven met broccoli en stokbrood",
+      "eiwit_type": "kip",
+      "eiwit_product": "kipfilet",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-09-23",
+      "gerecht": "Filetlapjes met uienjus, aardappel-selderijpuree en witlof",
+      "eiwit_type": "varken",
+      "eiwit_product": "filetlapjes",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-09-24",
+      "gerecht": "Quiche spinazie-geitenkaas met tomatensalade en stokbrood",
+      "eiwit_type": "vega",
+      "eiwit_product": "ei/geitenkaas",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-09-25",
+      "gerecht": "Kipsaté met pindasaus, kroepoek en atjar",
+      "eiwit_type": "kip",
+      "eiwit_product": "kipfilethaasjes",
+      "eiwit_label": "kip"
+    }
+  ]
+}

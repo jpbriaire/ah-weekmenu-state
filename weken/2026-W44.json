@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 44,
+  "van": "2026-10-26",
+  "tot": "2026-10-30",
+  "verzonden": "2026-10-24",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-10-26",
+      "gerecht": "Varkensschnitzel met citroen, sperziebonen en stokbrood",
+      "eiwit_type": "varken",
+      "eiwit_product": "varkensschnitzel",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-10-27",
+      "gerecht": "Sticky chicken bowl met jasmijnrijst en broccoli",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel sticky chicken Korean BBQ stijl",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-10-28",
+      "gerecht": "Pita vegetarische shoarma met knoflooksaus en tomaat-komkommersalade",
+      "eiwit_type": "vega",
+      "eiwit_product": "Redefine Meat Shoarma",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-10-29",
+      "gerecht": "Pasta met gehaktballetjes in romige tomaat-mascarponesaus",
+      "eiwit_type": "rund",
+      "eiwit_product": "AH Gehaktballetjes Hollands",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-10-30",
+      "gerecht": "Spareribs uit Singapore met komkommersalade en stokbrood",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH Krabbetjes",
+      "eiwit_label": "varken"
+    }
+  ]
+}

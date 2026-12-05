@@ -1,0 +1,342 @@
+{
+  "jaar": 2026,
+  "week": 50,
+  "van": "2026-12-07",
+  "tot": "2026-12-11",
+  "bron": "bonus",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-12-07",
+      "gerecht": "Kip kerrie met rijst en sperziebonen",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel kipfilet 2 stuks",
+      "eiwit_kosten": 7.98,
+      "bijgerecht": "rijst",
+      "bijgerecht_type": "rijst",
+      "tijd_min": 20,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1199972/kip-kerrie-met-rijst-en-sperziebonen",
+      "bonus": [
+        {
+          "titel": "AH Scharrel kipfilet 2 stuks",
+          "webshopId": 533083,
+          "deal": "voor €3,99",
+          "prijs": 3.99,
+          "aantal": 2
+        },
+        {
+          "titel": "Honig Basis voor kip kerrie",
+          "webshopId": 37914,
+          "deal": "1+1 gratis",
+          "prijs": 1.99,
+          "aantal": 1
+        },
+        {
+          "titel": "Hak Sperziebonen",
+          "webshopId": 201909,
+          "deal": "2+2 gratis",
+          "prijs": 1.95,
+          "aantal": 2
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "AH Scharrel kipfilet 2 stuks",
+          "hoeveelheid": "2 bakjes (600 g)",
+          "afdeling": "Vlees en vega",
+          "bonus": true
+        },
+        {
+          "item": "Honig Basis voor kip kerrie",
+          "hoeveelheid": "1 zakje",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "bonus": true
+        },
+        {
+          "item": "Hak Sperziebonen",
+          "hoeveelheid": "2 potten",
+          "afdeling": "Houdbaar en sauzen",
+          "bonus": true
+        },
+        {
+          "item": "Rijst",
+          "hoeveelheid": "300 g",
+          "afdeling": "Pasta, rijst en wereldkeuken"
+        },
+        {
+          "item": "Kookroom",
+          "hoeveelheid": "250 ml",
+          "afdeling": "Zuivel en eieren"
+        },
+        {
+          "item": "Ui",
+          "hoeveelheid": "1",
+          "afdeling": "Groente en fruit"
+        }
+      ]
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-12-08",
+      "gerecht": "Wraps met tomaat, gehakt en kidneybonen",
+      "eiwit_type": "gehakt",
+      "eiwit_product": "AH Gemengd gehakt",
+      "eiwit_label": "rund/varken",
+      "eiwit_kosten": 2.29,
+      "bijgerecht": "tortillawraps",
+      "bijgerecht_type": "wrap",
+      "tijd_min": 15,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1194846/wraps-met-tomaat-en-gehakt",
+      "bonus": [
+        {
+          "titel": "AH Gemengd gehakt 500 g",
+          "webshopId": 561333,
+          "deal": "voor €2,29",
+          "prijs": 2.29,
+          "aantal": 1
+        },
+        {
+          "titel": "Hak Kidneybonen",
+          "webshopId": 569511,
+          "deal": "2+2 gratis",
+          "prijs": 1.35,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "AH Gemengd gehakt",
+          "hoeveelheid": "500 g",
+          "afdeling": "Vlees en vega",
+          "bonus": true
+        },
+        {
+          "item": "Hak Kidneybonen",
+          "hoeveelheid": "1 pot",
+          "afdeling": "Houdbaar en sauzen",
+          "bonus": true
+        },
+        {
+          "item": "Tortillawraps",
+          "hoeveelheid": "8 stuks",
+          "afdeling": "Brood"
+        },
+        {
+          "item": "Mais",
+          "hoeveelheid": "1 blik",
+          "afdeling": "Houdbaar en sauzen"
+        },
+        {
+          "item": "Tomaten",
+          "hoeveelheid": "4",
+          "afdeling": "Groente en fruit"
+        },
+        {
+          "item": "IJsbergsla",
+          "hoeveelheid": "1 krop",
+          "afdeling": "Groente en fruit"
+        },
+        {
+          "item": "Geraspte kaas",
+          "hoeveelheid": "150 g",
+          "afdeling": "Zuivel en eieren"
+        },
+        {
+          "item": "Crème fraîche",
+          "hoeveelheid": "125 ml",
+          "afdeling": "Zuivel en eieren"
+        },
+        {
+          "item": "Tacokruiden",
+          "hoeveelheid": "1 zakje",
+          "afdeling": "Kruiden en overig"
+        }
+      ]
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-12-09",
+      "gerecht": "Snelle spaghetti carbonara met spekreepjes en tomatensalade",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH Bacon reepjes",
+      "eiwit_kosten": 6.78,
+      "bijgerecht": "spaghetti",
+      "bijgerecht_type": "pasta",
+      "tijd_min": 15,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R524766/snelle-spaghetti-carbonara",
+      "bonus": [
+        {
+          "titel": "AH Bacon reepjes",
+          "webshopId": 183170,
+          "deal": "voor €3,39",
+          "prijs": 3.39,
+          "aantal": 2
+        },
+        {
+          "titel": "Grand' Italia Spaghetti",
+          "webshopId": 2090,
+          "deal": "2e halve prijs",
+          "prijs": 1.59,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "AH Bacon reepjes",
+          "hoeveelheid": "2 bakjes (300 g)",
+          "afdeling": "Vlees en vega",
+          "bonus": true
+        },
+        {
+          "item": "Grand' Italia Spaghetti",
+          "hoeveelheid": "400 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "bonus": true
+        },
+        {
+          "item": "Eieren",
+          "hoeveelheid": "4",
+          "afdeling": "Zuivel en eieren"
+        },
+        {
+          "item": "Geraspte Parmezaanse kaas",
+          "hoeveelheid": "75 g",
+          "afdeling": "Zuivel en eieren"
+        },
+        {
+          "item": "Cherrytomaten",
+          "hoeveelheid": "250 g",
+          "afdeling": "Groente en fruit"
+        },
+        {
+          "item": "Komkommer",
+          "hoeveelheid": "1",
+          "afdeling": "Groente en fruit"
+        }
+      ]
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-12-10",
+      "gerecht": "Tomatensoep met vegaballetjes en stokbrood",
+      "eiwit_type": "vega",
+      "eiwit_product": "Vegetarische Slager Vegan Zweedsche gehacktballetjes",
+      "eiwit_kosten": 4.18,
+      "bijgerecht": "stokbrood",
+      "bijgerecht_type": "brood",
+      "tijd_min": 30,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R697326/tomatensoep-met-balletjes",
+      "bonus": [
+        {
+          "titel": "Vegetarische Slager Vegan Zweedsche gehacktballetjes",
+          "webshopId": 563882,
+          "deal": "50% korting",
+          "prijs": 2.09,
+          "aantal": 2
+        },
+        {
+          "titel": "AH Tomatensoep verspakket",
+          "webshopId": 198386,
+          "deal": "€1 korting",
+          "prijs": 3.49,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Vegetarische Slager Vegan Zweedsche gehacktballetjes",
+          "hoeveelheid": "2 bakjes",
+          "afdeling": "Vlees en vega",
+          "bonus": true
+        },
+        {
+          "item": "AH Tomatensoep verspakket",
+          "hoeveelheid": "1 (6 pers)",
+          "afdeling": "Groente en fruit",
+          "bonus": true
+        },
+        {
+          "item": "Stokbrood",
+          "hoeveelheid": "1",
+          "afdeling": "Brood"
+        },
+        {
+          "item": "Kruidenboter",
+          "hoeveelheid": "1 kuipje",
+          "afdeling": "Zuivel en eieren"
+        },
+        {
+          "item": "Groentebouillontablet",
+          "hoeveelheid": "1",
+          "afdeling": "Houdbaar en sauzen"
+        }
+      ]
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-12-11",
+      "gerecht": "Woknoedels met teriyaki, kip en wokgroente",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Kipfilethaasjes",
+      "eiwit_kosten": 7.98,
+      "bijgerecht": "woknoedels",
+      "bijgerecht_type": "noedels",
+      "tijd_min": 15,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1202507/woknoedels-met-teriyaki-en-kip-van-conimex-advertentie",
+      "bonus": [
+        {
+          "titel": "AH Kipfilethaasjes",
+          "webshopId": 533081,
+          "deal": "voor €3,99",
+          "prijs": 3.99,
+          "aantal": 2
+        },
+        {
+          "titel": "Go-Tan Original wok teriyaki",
+          "webshopId": 386519,
+          "deal": "1+1 gratis",
+          "prijs": 2.69,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "AH Kipfilethaasjes",
+          "hoeveelheid": "2 bakjes (600 g)",
+          "afdeling": "Vlees en vega",
+          "bonus": true
+        },
+        {
+          "item": "Go-Tan Original wok teriyaki",
+          "hoeveelheid": "1 fles (in plaats van de saus uit het recept)",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "bonus": true
+        },
+        {
+          "item": "Woknoedels",
+          "hoeveelheid": "400 g",
+          "afdeling": "Pasta, rijst en wereldkeuken"
+        },
+        {
+          "item": "Wokgroente (oosters)",
+          "hoeveelheid": "2 zakken (800 g)",
+          "afdeling": "Groente en fruit"
+        },
+        {
+          "item": "Ui",
+          "hoeveelheid": "1",
+          "afdeling": "Groente en fruit"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "Het gemengd gehakt is bijna halve prijs (€2,29 voor 500 g): neem een extra pak mee en vries het in voor een snelle maaltijd later.",
+    "Kipfilet en kipfilethaasjes zijn allebei in de bonus. Koop de haasjes voor vrijdag gewoon mee op zaterdag en vries ze in, ontdooien kan donderdagavond in de koelkast.",
+    "Het tomatensoeppakket is voor 6 personen: kook alles en vries de rest in voor een lunch.",
+    "Hak-groente is 2+2 gratis: sla een paar potten sperziebonen of kidneybonen in voor de voorraadkast.",
+    "Bewaar de tweede fles teriyaki (1+1 gratis) voor een snelle roerbak met kipdij of gehaktballetjes."
+  ],
+  "verzonden": "2026-12-05",
+  "opmerking": "nieuwe versie zonder 3x stokbrood, niet opnieuw gemaild"
+}

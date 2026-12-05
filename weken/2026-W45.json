@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 45,
+  "van": "2026-11-02",
+  "tot": "2026-11-06",
+  "verzonden": "2026-10-31",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-11-02",
+      "gerecht": "Steak au poivre met friet en tomaat-courgettetian",
+      "eiwit_type": "rund",
+      "eiwit_product": "AH Biefstuk 2 stuks",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-11-03",
+      "gerecht": "Pittige chicken wings met coleslaw en stokbrood",
+      "eiwit_type": "kip",
+      "eiwit_product": "Cucina Spicy chicken wings",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-11-04",
+      "gerecht": "Gouda kaasschnitzel met mediterrane aardappeltjes en snijbonen",
+      "eiwit_type": "vega",
+      "eiwit_product": "Vivera Vegetarische Gouda kaasschnitzel",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-11-05",
+      "gerecht": "Krokante boomstamburger-sandwich met kaas en tomaat-komkommersalade",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH Krokante Boomstamburger",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-11-06",
+      "gerecht": "Fruitige kipcurry met naanbrood",
+      "eiwit_type": "kip",
+      "eiwit_product": "Cucina Kipblokjes Indiase curry",
+      "eiwit_label": "kip"
+    }
+  ]
+}

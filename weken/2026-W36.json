@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 36,
+  "van": "2026-08-31",
+  "tot": "2026-09-04",
+  "verzonden": "2026-08-29",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-08-31",
+      "gerecht": "Kipshoarma met pita en paprika",
+      "eiwit_type": "kip",
+      "eiwit_product": "kipdijfilet",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-09-01",
+      "gerecht": "Varkensschnitzel met puree, tomaten-oreganosaus en sperziebonen",
+      "eiwit_type": "varken",
+      "eiwit_product": "varkensschnitzel",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-09-02",
+      "gerecht": "Taco's met biefstuk en mango-komkommersalsa",
+      "eiwit_type": "rund",
+      "eiwit_product": "rundbiefstuk",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-09-03",
+      "gerecht": "Vegetarische burger met friet",
+      "eiwit_type": "vega",
+      "eiwit_product": "Redefine Meat burger",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-09-04",
+      "gerecht": "Broodje kipburger met snelle salade",
+      "eiwit_type": "kip",
+      "eiwit_product": "kipburger",
+      "eiwit_label": "kip"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 37,
+  "van": "2026-09-07",
+  "tot": "2026-09-11",
+  "verzonden": "2026-09-05",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-09-07",
+      "gerecht": "Mexicaanse wraps met kip, kidneybonen en paprika",
+      "eiwit_type": "kip",
+      "eiwit_product": "kipdijfilet reepjes",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-09-08",
+      "gerecht": "Schouderkarbonade met appel en tijmjus",
+      "eiwit_type": "varken",
+      "eiwit_product": "schouderkarbonade",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-09-09",
+      "gerecht": "Gouda schnitzel van Valess met rodekool en aardappelpuree",
+      "eiwit_type": "vega",
+      "eiwit_product": "Valess Gouda schnitzel",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-09-10",
+      "gerecht": "Italiaanse gehaktballetjes in tomatensaus met broccoli en stokbrood",
+      "eiwit_type": "gehakt",
+      "eiwit_product": "gemengd gehakt rund/varken",
+      "eiwit_label": ""
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-09-11",
+      "gerecht": "Goedgevulde paprika's met kipgehakt en rijst",
+      "eiwit_type": "kip",
+      "eiwit_product": "kipgehakt",
+      "eiwit_label": "kip"
+    }
+  ]
+}

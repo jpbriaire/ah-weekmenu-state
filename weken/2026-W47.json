@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 47,
+  "van": "2026-11-16",
+  "tot": "2026-11-20",
+  "verzonden": "2026-11-14",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-11-16",
+      "gerecht": "Gehaktbal in jus met rodekool en puree",
+      "eiwit_type": "rund",
+      "eiwit_product": "AH Mager rundergehakt",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-11-17",
+      "gerecht": "Kipdrumsticks uit de oven met bloemkool en kruidenboter",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel kipkluifjes gemarineerd",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-11-18",
+      "gerecht": "Karbonade met appel uit de oven",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH Schouderkarbonade",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-11-19",
+      "gerecht": "Linzenschotel met spek, runderrookworst en kool",
+      "eiwit_type": "rund",
+      "eiwit_product": "AH Runderrookworst",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-11-20",
+      "gerecht": "Saté babi met pindasaus, atjar en kroepoek",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH Roerbakvlees Indische stijl / varkenshaasreepjes",
+      "eiwit_label": "varken"
+    }
+  ]
+}

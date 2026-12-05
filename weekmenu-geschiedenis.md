@@ -1,13 +1,15 @@
 # Weekmenu-geschiedenis
 
+<!-- Gegenereerd uit weken/*.json door scripts/update_history.py. Niet met de hand bewerken. -->
+
 ## Week 50 (2026) — 07-12 t/m 11-12
-Verzonden: 2026-12-05
+Verzonden: 2026-12-05 (nieuwe versie zonder 3x stokbrood, niet opnieuw gemaild)
 
 - Maandag 07-12: Kip kerrie met rijst en sperziebonen — eiwit: AH Scharrel kipfilet 2 stuks (kip) — recept: https://www.ah.nl/allerhande/recept/R-R1199972/kip-kerrie-met-rijst-en-sperziebonen
-- Dinsdag 08-12: Italiaanse gehaktballen in tomatensaus met stokbrood — eiwit: AH Gemengd gehakt half-om-half (rund/varken) — recept: https://www.ah.nl/allerhande/recept/R-R845636/gehaktballetjes-in-tomatensaus
-- Woensdag 09-12: Snelle spaghetti carbonara met spekreepjes — eiwit: AH Bacon reepjes (varken) — recept: https://www.ah.nl/allerhande/recept/R-R524766/snelle-spaghetti-carbonara
-- Donderdag 10-12: Kip teriyaki met wokgroente en stokbrood — eiwit: AH Kipfilethaasjes (kip) — recept: https://www.ah.nl/allerhande/recept/R-R921572/kip-teriyaki-met-groenten
-- Vrijdag 11-12: Chili sin carne met vegagehakt en stokbrood — eiwit: Vegetarische Slager Vegan rul gehackt XL (vegetarisch) — recept: https://www.ah.nl/allerhande/recept/R-R882648/chili-sin-carne-met-vegagehakt
+- Dinsdag 08-12: Wraps met tomaat, gehakt en kidneybonen — eiwit: AH Gemengd gehakt (rund/varken) — recept: https://www.ah.nl/allerhande/recept/R-R1194846/wraps-met-tomaat-en-gehakt
+- Woensdag 09-12: Snelle spaghetti carbonara met spekreepjes en tomatensalade — eiwit: AH Bacon reepjes (varken) — recept: https://www.ah.nl/allerhande/recept/R-R524766/snelle-spaghetti-carbonara
+- Donderdag 10-12: Tomatensoep met vegaballetjes en stokbrood — eiwit: Vegetarische Slager Vegan Zweedsche gehacktballetjes (vegetarisch) — recept: https://www.ah.nl/allerhande/recept/R-R697326/tomatensoep-met-balletjes
+- Vrijdag 11-12: Woknoedels met teriyaki, kip en wokgroente — eiwit: AH Kipfilethaasjes (kip) — recept: https://www.ah.nl/allerhande/recept/R-R1202507/woknoedels-met-teriyaki-en-kip-van-conimex-advertentie
 
 ## Week 49 (2026) — 30-11 t/m 04-12
 Verzonden: 2026-11-29 (handmatige nieuwe versie; vervangt de run van 2026-11-28 met eend/hert)
@@ -72,41 +74,14 @@ Verzonden: 2026-10-10
 - Donderdag 15-10: Vegetarische taco's met kruimgehakt, mais en zwarte bonenpuree — eiwit: Vivera plantaardig kruimgehakt (vegetarisch)
 - Vrijdag 16-10: Iberico ribfingers met sojaglaze, jasmijnrijst en komkommersalade — eiwit: iberico ribfingers (varken)
 
-## Week 36 (2026) — 31-08 t/m 04-09
-Verzonden: 2026-08-29
+## Week 41 (2026) — 05-10 t/m 09-10
+Verzonden: 2026-10-03
 
-- Maandag 31-08: Kipshoarma met pita en paprika — eiwit: kipdijfilet (kip)
-- Dinsdag 01-09: Varkensschnitzel met puree, tomaten-oreganosaus en sperziebonen — eiwit: varkensschnitzel (varken)
-- Woensdag 02-09: Taco's met biefstuk en mango-komkommersalsa — eiwit: rundbiefstuk (rund)
-- Donderdag 03-09: Vegetarische burger met friet — eiwit: Redefine Meat burger (vegetarisch)
-- Vrijdag 04-09: Broodje kipburger met snelle salade — eiwit: kipburger (kip)
-
-## Week 37 (2026) — 07-09 t/m 11-09
-Verzonden: 2026-09-05
-
-- Maandag 07-09: Mexicaanse wraps met kip, kidneybonen en paprika — eiwit: kipdijfilet reepjes (kip)
-- Dinsdag 08-09: Schouderkarbonade met appel en tijmjus — eiwit: schouderkarbonade (varken)
-- Woensdag 09-09: Gouda schnitzel van Valess met rodekool en aardappelpuree — eiwit: Valess Gouda schnitzel (vegetarisch)
-- Donderdag 10-09: Italiaanse gehaktballetjes in tomatensaus met broccoli en stokbrood — eiwit: gemengd gehakt rund/varken
-- Vrijdag 11-09: Goedgevulde paprika's met kipgehakt en rijst — eiwit: kipgehakt (kip)
-
-## Week 38 (2026) — 14-09 t/m 18-09
-Verzonden: 2026-09-12
-
-- Maandag 14-09: Griekse keftedes met tzatziki, tomaten-komkommersalade en pitabroodjes — eiwit: rundergehakt (rund)
-- Dinsdag 15-09: Varkenshaas met zwarte-knoflookjus, krieltjes en sperziebonen — eiwit: varkenshaas (varken)
-- Woensdag 16-09: Kip piri piri met komkommersalade en stokbrood — eiwit: scharrelkip (kip)
-- Donderdag 17-09: Marokkaanse groentestoofpot met kikkererwten en couscous — eiwit: kikkererwten (vegetarisch)
-- Vrijdag 18-09: Varkensribeye met ovengegrilde groente en frisse salade — eiwit: varkensribeye (varken)
-
-## Week 39 (2026) — 21-09 t/m 25-09
-Verzonden: 2026-09-19
-
-- Maandag 21-09: Steak de boeuf met gebakken aardappeltjes en sperziebonen — eiwit: biefstuk/steak de boeuf (rund)
-- Dinsdag 22-09: Citroenkip uit de oven met broccoli en stokbrood — eiwit: kipfilet (kip)
-- Woensdag 23-09: Filetlapjes met uienjus, aardappel-selderijpuree en witlof — eiwit: filetlapjes (varken)
-- Donderdag 24-09: Quiche spinazie-geitenkaas met tomatensalade en stokbrood — eiwit: ei/geitenkaas (vegetarisch)
-- Vrijdag 25-09: Kipsaté met pindasaus, kroepoek en atjar — eiwit: kipfilethaasjes (kip)
+- Maandag 05-10: Pittige nasi goreng met varkensvlees — eiwit: nasi bami vlees (varken)
+- Dinsdag 06-10: Zweedse balletjes (vegan) met bietensalade en cranberrycompote — eiwit: Vegetarische Slager vegan Zweedsche gehacktballetjes (vegetarisch)
+- Woensdag 07-10: Noedels met kalkoen, Aziatische groente en pindadressing — eiwit: kalkoenfilet blokjes (kalkoen)
+- Donderdag 08-10: Gehaktcurry met naanbrood — eiwit: rundergehakt (rund)
+- Vrijdag 09-10: Eendenborst met sinaasappelsaus — eiwit: eendenborstfilet (eend)
 
 ## Week 40 (2026) — 28-09 t/m 02-10
 Verzonden: 2026-09-26
@@ -117,11 +92,38 @@ Verzonden: 2026-09-26
 - Donderdag 01-10: Klassieke boerenkoolstamppot met rookworst — eiwit: rookworst (varken)
 - Vrijdag 02-10: Real American Hamburger met frisse salade — eiwit: runderhamburger (rund)
 
-## Week 41 (2026) — 05-10 t/m 09-10
-Verzonden: 2026-10-03
+## Week 39 (2026) — 21-09 t/m 25-09
+Verzonden: 2026-09-19
 
-- Maandag 05-10: Pittige nasi goreng met varkensvlees — eiwit: nasi bami vlees (varken)
-- Dinsdag 06-10: Zweedse balletjes (vegan) met bietensalade en cranberrycompote — eiwit: Vegetarische Slager vegan Zweedsche gehacktballetjes (vegetarisch)
-- Woensdag 07-10: Noedels met kalkoen, Aziatische groente en pindadressing — eiwit: kalkoenfilet blokjes (kalkoen)
-- Donderdag 08-10: Gehaktcurry met naanbrood — eiwit: rundergehakt (rund)
-- Vrijdag 09-10: Eendenborst met sinaasappelsaus — eiwit: eendenborstfilet (eend)
+- Maandag 21-09: Steak de boeuf met gebakken aardappeltjes en sperziebonen — eiwit: biefstuk/steak de boeuf (rund)
+- Dinsdag 22-09: Citroenkip uit de oven met broccoli en stokbrood — eiwit: kipfilet (kip)
+- Woensdag 23-09: Filetlapjes met uienjus, aardappel-selderijpuree en witlof — eiwit: filetlapjes (varken)
+- Donderdag 24-09: Quiche spinazie-geitenkaas met tomatensalade en stokbrood — eiwit: ei/geitenkaas (vegetarisch)
+- Vrijdag 25-09: Kipsaté met pindasaus, kroepoek en atjar — eiwit: kipfilethaasjes (kip)
+
+## Week 38 (2026) — 14-09 t/m 18-09
+Verzonden: 2026-09-12
+
+- Maandag 14-09: Griekse keftedes met tzatziki, tomaten-komkommersalade en pitabroodjes — eiwit: rundergehakt (rund)
+- Dinsdag 15-09: Varkenshaas met zwarte-knoflookjus, krieltjes en sperziebonen — eiwit: varkenshaas (varken)
+- Woensdag 16-09: Kip piri piri met komkommersalade en stokbrood — eiwit: scharrelkip (kip)
+- Donderdag 17-09: Marokkaanse groentestoofpot met kikkererwten en couscous — eiwit: kikkererwten (vegetarisch)
+- Vrijdag 18-09: Varkensribeye met ovengegrilde groente en frisse salade — eiwit: varkensribeye (varken)
+
+## Week 37 (2026) — 07-09 t/m 11-09
+Verzonden: 2026-09-05
+
+- Maandag 07-09: Mexicaanse wraps met kip, kidneybonen en paprika — eiwit: kipdijfilet reepjes (kip)
+- Dinsdag 08-09: Schouderkarbonade met appel en tijmjus — eiwit: schouderkarbonade (varken)
+- Woensdag 09-09: Gouda schnitzel van Valess met rodekool en aardappelpuree — eiwit: Valess Gouda schnitzel (vegetarisch)
+- Donderdag 10-09: Italiaanse gehaktballetjes in tomatensaus met broccoli en stokbrood — eiwit: gemengd gehakt rund/varken
+- Vrijdag 11-09: Goedgevulde paprika's met kipgehakt en rijst — eiwit: kipgehakt (kip)
+
+## Week 36 (2026) — 31-08 t/m 04-09
+Verzonden: 2026-08-29
+
+- Maandag 31-08: Kipshoarma met pita en paprika — eiwit: kipdijfilet (kip)
+- Dinsdag 01-09: Varkensschnitzel met puree, tomaten-oreganosaus en sperziebonen — eiwit: varkensschnitzel (varken)
+- Woensdag 02-09: Taco's met biefstuk en mango-komkommersalsa — eiwit: rundbiefstuk (rund)
+- Donderdag 03-09: Vegetarische burger met friet — eiwit: Redefine Meat burger (vegetarisch)
+- Vrijdag 04-09: Broodje kipburger met snelle salade — eiwit: kipburger (kip)

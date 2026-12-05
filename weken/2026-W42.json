@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 42,
+  "van": "2026-10-12",
+  "tot": "2026-10-16",
+  "verzonden": "2026-10-10",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-10-12",
+      "gerecht": "Runderpicanha met chimichurri, rijst en frisse koolsalade",
+      "eiwit_type": "rund",
+      "eiwit_product": "runderpicanha",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-10-13",
+      "gerecht": "Lamshaasjes met mosterd-rozemarijnkorst, geroosterde groenten en stokbrood",
+      "eiwit_type": "overig",
+      "eiwit_product": "lamshaasjes",
+      "eiwit_label": "lam"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-10-14",
+      "gerecht": "Kipdöner uit de oven met knoflooksaus, gegrilde groente en pitabroodjes",
+      "eiwit_type": "kip",
+      "eiwit_product": "kipdijfilet döner",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-10-15",
+      "gerecht": "Vegetarische taco's met kruimgehakt, mais en zwarte bonenpuree",
+      "eiwit_type": "vega",
+      "eiwit_product": "Vivera plantaardig kruimgehakt",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-10-16",
+      "gerecht": "Iberico ribfingers met sojaglaze, jasmijnrijst en komkommersalade",
+      "eiwit_type": "varken",
+      "eiwit_product": "iberico ribfingers",
+      "eiwit_label": "varken"
+    }
+  ]
+}

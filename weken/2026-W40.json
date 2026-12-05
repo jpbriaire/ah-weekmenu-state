@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 40,
+  "van": "2026-09-28",
+  "tot": "2026-10-02",
+  "verzonden": "2026-09-26",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-09-28",
+      "gerecht": "Provençaalse kip met groene groenten en krieltjes",
+      "eiwit_type": "kip",
+      "eiwit_product": "scharrelkip",
+      "eiwit_label": "kip"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-09-29",
+      "gerecht": "Chili con carne (zonder pakje) met stokbrood",
+      "eiwit_type": "gehakt",
+      "eiwit_product": "gemengd gehakt rund/varken",
+      "eiwit_label": ""
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-09-30",
+      "gerecht": "Falafelwrap met hummus, tomaat en komkommer",
+      "eiwit_type": "vega",
+      "eiwit_product": "falafel/kikkererwt",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-10-01",
+      "gerecht": "Klassieke boerenkoolstamppot met rookworst",
+      "eiwit_type": "varken",
+      "eiwit_product": "rookworst",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-10-02",
+      "gerecht": "Real American Hamburger met frisse salade",
+      "eiwit_type": "rund",
+      "eiwit_product": "runderhamburger",
+      "eiwit_label": "rund"
+    }
+  ]
+}

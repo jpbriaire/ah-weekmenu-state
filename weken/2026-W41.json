@@ -1,0 +1,50 @@
+{
+  "jaar": 2026,
+  "week": 41,
+  "van": "2026-10-05",
+  "tot": "2026-10-09",
+  "verzonden": "2026-10-03",
+  "bron": "migratie",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-10-05",
+      "gerecht": "Pittige nasi goreng met varkensvlees",
+      "eiwit_type": "varken",
+      "eiwit_product": "nasi bami vlees",
+      "eiwit_label": "varken"
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-10-06",
+      "gerecht": "Zweedse balletjes (vegan) met bietensalade en cranberrycompote",
+      "eiwit_type": "vega",
+      "eiwit_product": "Vegetarische Slager vegan Zweedsche gehacktballetjes",
+      "eiwit_label": "vegetarisch"
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-10-07",
+      "gerecht": "Noedels met kalkoen, Aziatische groente en pindadressing",
+      "eiwit_type": "kalkoen",
+      "eiwit_product": "kalkoenfilet blokjes",
+      "eiwit_label": "kalkoen"
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-10-08",
+      "gerecht": "Gehaktcurry met naanbrood",
+      "eiwit_type": "rund",
+      "eiwit_product": "rundergehakt",
+      "eiwit_label": "rund"
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-10-09",
+      "gerecht": "Eendenborst met sinaasappelsaus",
+      "eiwit_type": "overig",
+      "eiwit_product": "eendenborstfilet",
+      "eiwit_label": "eend"
+    }
+  ]
+}
