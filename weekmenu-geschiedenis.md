@@ -2,6 +2,15 @@
 
 <!-- Gegenereerd uit weken/*.json door scripts/update_history.py. Niet met de hand bewerken. -->
 
+## Week 51 (2026) — 14-12 t/m 18-12
+Verzonden: 2026-12-12
+
+- Maandag 14-12: Snelle couscous met kippenbout — eiwit: AH Scharrel kippenbouten (kip) — recept: https://www.ah.nl/allerhande/recept/R-R231650/snelle-couscous-met-kippenbout
+- Dinsdag 15-12: Erwtensoep met gebakken rookworst — eiwit: AH Rookworst (worst) — recept: https://www.ah.nl/allerhande/recept/R-R1197973/erwtensoep-met-gebakken-rookworst
+- Woensdag 16-12: Chili con carne met rijst — eiwit: AH Rundergehakt (rund/varken) — recept: https://www.ah.nl/allerhande/recept/R-R1199959/chili-con-carne-met-rijst
+- Donderdag 17-12: Wraps met vega shoarma, rodekool en knoflooksaus — eiwit: Redefine Meat Shoarma (vega-vervanging voor de kip-shoarma uit het originele recept) — recept: https://www.ah.nl/allerhande/recept/R-R1197264/wraps-met-vegan-kip-shoarma-rodekool-en-knoflooksaus
+- Vrijdag 18-12: Varkenshaas met snelle zuurkool — eiwit: AH Varkenshaas (varken) — recept: https://www.ah.nl/allerhande/recept/R-R138622/varkenshaas-met-snelle-zuurkool
+
 ## Week 50 (2026) — 07-12 t/m 11-12
 Verzonden: 2026-12-05 (nieuwe versie zonder 3x stokbrood, op 05-12 in de nieuwe AH-opmaak opnieuw gemaild)
 

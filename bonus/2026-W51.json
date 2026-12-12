@@ -1,0 +1,5097 @@
+{
+  "week": "2026-W51",
+  "aantal": 509,
+  "fouten": [],
+  "producten": [
+    {
+      "title": "AH Rundergehakt",
+      "webshopId": 4011,
+      "bonusMechanism": "VOOR 4.49",
+      "priceBeforeBonus": 5.31,
+      "currentPrice": 4.49,
+      "salesUnitSize": "500 g",
+      "subCategory": "Rundergehakt",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Biologisch Spekreepjes gerookt",
+      "webshopId": 130257,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Spek en bacon reepjes en -blokjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Spekreepjes gerookt",
+      "webshopId": 130250,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Spek en bacon reepjes en -blokjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Mager spekblokjes",
+      "webshopId": 130255,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 4.59,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Spek en bacon reepjes en -blokjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Biologisch Rookworst",
+      "webshopId": 465748,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 3.39,
+      "salesUnitSize": "250 g",
+      "subCategory": "Rookworst",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Pancetta blokjes",
+      "webshopId": 563343,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "100 g",
+      "subCategory": "Hamreepjes en blokjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel kippenpoten 2 stuks",
+      "webshopId": 165537,
+      "bonusMechanism": "10% korting",
+      "priceBeforeBonus": 4.69,
+      "currentPrice": 4.22,
+      "salesUnitSize": "ca. 660 g",
+      "subCategory": "Kippenpoten, drumsticks",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Terra Plantaardige spekjes",
+      "webshopId": 519526,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 1.89,
+      "currentPrice": null,
+      "salesUnitSize": "175 g",
+      "subCategory": "Vegetarische spekjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Kipgehakt naturel",
+      "webshopId": 589120,
+      "bonusMechanism": "VOOR 3.99",
+      "priceBeforeBonus": 6.49,
+      "currentPrice": 3.99,
+      "salesUnitSize": "500 g",
+      "subCategory": "Gehakt (kip)",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Varkenshaas",
+      "webshopId": 232208,
+      "bonusMechanism": "100 GRAM VOOR 0.99",
+      "priceBeforeBonus": 6.49,
+      "currentPrice": 0.99,
+      "salesUnitSize": "ca. 480 g",
+      "subCategory": "Varkenshaas",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Hamblokjes",
+      "webshopId": 130251,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Hamreepjes en blokjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Guanciale reepjes",
+      "webshopId": 563342,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "100 g",
+      "subCategory": "Spek en bacon reepjes en -blokjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel kipkluifjes gemarineerd",
+      "webshopId": 531884,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 3.89,
+      "currentPrice": 2.89,
+      "salesUnitSize": "500 g",
+      "subCategory": "Kipkluifjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Hamreepjes",
+      "webshopId": 130254,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Hamreepjes en blokjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Franse scharrelkipfilet",
+      "webshopId": 67621,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.94,
+      "salesUnitSize": "ca. 345 g",
+      "subCategory": "Luxe kip en gevogelte vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel kipborrelhapjes gemarineerd",
+      "webshopId": 531882,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.25,
+      "currentPrice": 5.25,
+      "salesUnitSize": "900 g",
+      "subCategory": "Kipvleugels",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Rookworst",
+      "webshopId": 160782,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 2.54,
+      "salesUnitSize": "250 g",
+      "subCategory": "Rookworst",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel kippenbouten",
+      "webshopId": 531855,
+      "bonusMechanism": "10% korting",
+      "priceBeforeBonus": 8.99,
+      "currentPrice": 8.09,
+      "salesUnitSize": "ca. 1500 g",
+      "subCategory": "Kippenpoten, drumsticks",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Franse scharrelkip dijfilet",
+      "webshopId": 217231,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 5.99,
+      "currentPrice": 5.09,
+      "salesUnitSize": "ca. 360 g",
+      "subCategory": "Luxe kip en gevogelte vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Franse scharrelkip kipfilethaasjes",
+      "webshopId": 291239,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 5.99,
+      "currentPrice": 5.09,
+      "salesUnitSize": "ca. 265 g",
+      "subCategory": "Luxe kip en gevogelte vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Chorizo blokjes",
+      "webshopId": 621426,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "100 g",
+      "subCategory": "Hamreepjes en blokjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Runderrookworst",
+      "webshopId": 397576,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 4.49,
+      "currentPrice": 3.82,
+      "salesUnitSize": "250 g",
+      "subCategory": "Rookworst",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel kipkluifjes",
+      "webshopId": 531883,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 2.99,
+      "salesUnitSize": "500 g",
+      "subCategory": "Kipkluifjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel kipborrelhapjes",
+      "webshopId": 531881,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.2,
+      "currentPrice": 5.2,
+      "salesUnitSize": "900 g",
+      "subCategory": "Kipvleugels",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Ovenschotel beenham honing mosterd",
+      "webshopId": 418196,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 8.99,
+      "currentPrice": 7.64,
+      "salesUnitSize": "ca. 600 g",
+      "subCategory": "Ovenschotel vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Unox Kipragout",
+      "webshopId": 123855,
+      "bonusMechanism": "2 voor 3.49",
+      "priceBeforeBonus": 2.65,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Ragout",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Ovenschotel beenham naturel",
+      "webshopId": 418194,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 7.99,
+      "currentPrice": 6.79,
+      "salesUnitSize": "ca. 550 g",
+      "subCategory": "Ovenschotel vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Rookworst XXL",
+      "webshopId": 562389,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 4.49,
+      "currentPrice": 3.82,
+      "salesUnitSize": "350 g",
+      "subCategory": "Rookworst",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel kippenvleugels",
+      "webshopId": 531859,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 3.65,
+      "currentPrice": 2.65,
+      "salesUnitSize": "ca. 530 g",
+      "subCategory": "Kipvleugels",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Redefine Meat Beef mince",
+      "webshopId": 567842,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Vegetarisch gehakt",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Redefine Meat Premium burgers",
+      "webshopId": 567844,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 4.55,
+      "currentPrice": null,
+      "salesUnitSize": "240 g",
+      "subCategory": "Vegetarische burgers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Unox Ragout champignon",
+      "webshopId": 123804,
+      "bonusMechanism": "2 voor 3.49",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Ragout",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Franse scharrelkip",
+      "webshopId": 375557,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 13.49,
+      "currentPrice": 11.47,
+      "salesUnitSize": "ca. 1290 g",
+      "subCategory": "Luxe kip en gevogelte vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Unox Kalf ragout",
+      "webshopId": 123803,
+      "bonusMechanism": "2 voor 3.49",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Ragout",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Redefine Meat Pulled beef",
+      "webshopId": 567846,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Vegetarische steak",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Redefine Meat Flank steak",
+      "webshopId": 578055,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 8.99,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Vegetarische steak",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel chickenwings pikant",
+      "webshopId": 619344,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": 2.59,
+      "salesUnitSize": "500 g",
+      "subCategory": "Kipvleugels",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Redefine Meat Lamb kofta mix",
+      "webshopId": 567845,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 4.55,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Vegetarisch gehakt",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Unox Rundvlees ragout",
+      "webshopId": 143001,
+      "bonusMechanism": "2 voor 3.49",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Ragout",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Redefine Meat Shoarma",
+      "webshopId": 606477,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Vegetarische shoarma, gyros, kebab",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Kadir's Worstenbroodjes",
+      "webshopId": 623693,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.19,
+      "currentPrice": 2.39,
+      "salesUnitSize": "2 stuks",
+      "subCategory": "Halal rund",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Kadir's Frikandelbroodje",
+      "webshopId": 623694,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.89,
+      "currentPrice": 1.42,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Halal rund",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "Omar Biefstuk naturel",
+      "webshopId": 533528,
+      "bonusMechanism": "100 GRAM VOOR 3.49",
+      "priceBeforeBonus": 8.99,
+      "currentPrice": 3.49,
+      "salesUnitSize": "ca. 250 g",
+      "subCategory": "Halal rund",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Snoepgroente tomaat",
+      "webshopId": 471641,
+      "bonusMechanism": "2 voor 3.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Snoepgroente",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Avocado",
+      "webshopId": 169797,
+      "bonusMechanism": "3 voor 2.99",
+      "priceBeforeBonus": 1.49,
+      "currentPrice": null,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Avocado",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Roerbakgroente Italiaans",
+      "webshopId": 41080,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Roerbakgroente",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Biologisch Flespompoen",
+      "webshopId": 426004,
+      "bonusMechanism": "30% korting",
+      "priceBeforeBonus": 2.98,
+      "currentPrice": 2.09,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Pompoen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Roerbakgroente Italiaans fijngesneden",
+      "webshopId": 418283,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Roerbakgroente",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Roerbakgroente Mexicaans",
+      "webshopId": 185765,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Roerbakgroente",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Roerbakgroente Italiaans champignons",
+      "webshopId": 133277,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Roerbakgroente",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket nasi",
+      "webshopId": 495901,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2-3 pers|15 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Luxe roerbak Provençaals",
+      "webshopId": 99028,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Roerbakgroente",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Roerbakgroente Hollands",
+      "webshopId": 41084,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Roerbakgroente",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Crispy maïs",
+      "webshopId": 104064,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Mais conserven",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket bami",
+      "webshopId": 525237,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2-3 pers|20 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Luxe roerbak Italiaans cavolo nero",
+      "webshopId": 525248,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Roerbakgroente",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket gehaktschotel",
+      "webshopId": 628907,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.89,
+      "currentPrice": 5.89,
+      "salesUnitSize": "2-3 pers|15 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Zwarte bonen",
+      "webshopId": 171796,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Zwarte bonen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Franse sperzieboontjes zeer fijn",
+      "webshopId": 226361,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Sperziebonen (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket pita gyros",
+      "webshopId": 525240,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.49,
+      "currentPrice": 5.49,
+      "salesUnitSize": "2 pers | 15 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket gado gado",
+      "webshopId": 530961,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2-3 pers|16 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket pompoen risotto",
+      "webshopId": 505383,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.89,
+      "currentPrice": 5.89,
+      "salesUnitSize": "2-3 pers|30 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Crispy mais bio",
+      "webshopId": 182994,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Mais conserven",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket chicken tortilla's",
+      "webshopId": 600641,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 7.59,
+      "currentPrice": 6.59,
+      "salesUnitSize": "4 pers | 20 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Jonge velderwtjes",
+      "webshopId": 162737,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Tuinerwten, velderwten (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Broccoliroosjes",
+      "webshopId": 162734,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.35,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Broccoli (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket lasagne",
+      "webshopId": 570550,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 7.59,
+      "currentPrice": 6.59,
+      "salesUnitSize": "4 pers | 30 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Mexico melange",
+      "webshopId": 226362,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Groentemix (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket kip madras",
+      "webshopId": 552938,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2-3 pers|20 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Kikkererwten",
+      "webshopId": 104081,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "310 g",
+      "subCategory": "Kikkererwten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket tex-mex burrito's",
+      "webshopId": 574721,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2-3 pers|35 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket Koreaanse bowl kip",
+      "webshopId": 564214,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2-3 pers | 35 m",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket snelle stamppot",
+      "webshopId": 579957,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.89,
+      "currentPrice": 5.89,
+      "salesUnitSize": "2 pers | 20 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket mac'n cheese pompoen",
+      "webshopId": 510587,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.89,
+      "currentPrice": 5.89,
+      "salesUnitSize": "2-3 pers|20 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Rode kidneybonen",
+      "webshopId": 190839,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 1.75,
+      "currentPrice": null,
+      "salesUnitSize": "310 g",
+      "subCategory": "Kidney bonen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Gegrilde groenten mix",
+      "webshopId": 226480,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 3.19,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Groentemix (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Bloemkoolroosjes",
+      "webshopId": 162735,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Bloemkool (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket yakisoba",
+      "webshopId": 587318,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2-3 pers|25 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Edamame boontjes",
+      "webshopId": 434477,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Edamame bonen (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Tuinerwtjes",
+      "webshopId": 162733,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Tuinerwten, velderwten (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket beef teriyaki",
+      "webshopId": 517588,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2-3 pers|12 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket traybake gnocchi",
+      "webshopId": 525235,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 7.59,
+      "currentPrice": 6.59,
+      "salesUnitSize": "4 pers | 10 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket shakshuka",
+      "webshopId": 495906,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2-3 pers|25 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Bloemkool rijst",
+      "webshopId": 453747,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Bloemkool (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Franse sperzieboontjes zeer fijn",
+      "webshopId": 115032,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Sperziebonen (conserven)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Linzen bio",
+      "webshopId": 468583,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "310 g",
+      "subCategory": "Linzen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Rode kidneybonen bio",
+      "webshopId": 374221,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.89,
+      "currentPrice": null,
+      "salesUnitSize": "310 g",
+      "subCategory": "Kidney bonen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Kikkererwten bio",
+      "webshopId": 374222,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "310 g",
+      "subCategory": "Kikkererwten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Erwtjes en worteltjes",
+      "webshopId": 226363,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Doperwten/wortelen (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Santa Maria Mexican style chili bonen",
+      "webshopId": 449683,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 1.94,
+      "salesUnitSize": "410 g",
+      "subCategory": "Chilibonen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Mexicana mix",
+      "webshopId": 39188,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Groentemix conserven",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Chilibonen in saus",
+      "webshopId": 171759,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Chilibonen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Tuinboontjes",
+      "webshopId": 509501,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Tuinbonen (diepvries)",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Linzen",
+      "webshopId": 104082,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "310 g",
+      "subCategory": "Linzen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Bonenmix",
+      "webshopId": 235728,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "310 g",
+      "subCategory": "Groentemix conserven",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Doperwtjes",
+      "webshopId": 190837,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "320 g",
+      "subCategory": "Doperwten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket nacho bowl Mex stijl",
+      "webshopId": 627041,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 7.59,
+      "currentPrice": 6.59,
+      "salesUnitSize": "4 pers | 25 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Reuzenbonen",
+      "webshopId": 190838,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "255 g",
+      "subCategory": "Cannellini bonen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Doperwtjes & worteltjes",
+      "webshopId": 195557,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "305 g",
+      "subCategory": "Groentemix conserven",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden Nasi Verspakket",
+      "webshopId": 590396,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 12.48,
+      "currentPrice": 11.48,
+      "salesUnitSize": "2-3 pers | 14 m",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Macedoine de legumes",
+      "webshopId": 124466,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Groentemix conserven",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden Griekse Pita Gyros Verspakket",
+      "webshopId": 544206,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 11.98,
+      "currentPrice": 10.98,
+      "salesUnitSize": "2 pers | 20 min",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Cannellini bonen",
+      "webshopId": 195559,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "310 g",
+      "subCategory": "Cannellini bonen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden Japanse Teriyaki Verspakket",
+      "webshopId": 540184,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 15.68,
+      "currentPrice": 14.68,
+      "salesUnitSize": "2-3 pers | 13 m",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Bonduelle Maïs salsa",
+      "webshopId": 135876,
+      "bonusMechanism": "2 voor 2.99",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Mais conserven",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden Verspakket Gehaktschotel",
+      "webshopId": 629348,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 15.02,
+      "currentPrice": 14.02,
+      "salesUnitSize": "2-3 pers | 45 m",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden Mac 'n Cheese Verspakket",
+      "webshopId": 568931,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 14.16,
+      "currentPrice": 13.16,
+      "salesUnitSize": "2-3 pers|20 min",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden Indiase Kip Madras Verspakket",
+      "webshopId": 555107,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 13.77,
+      "currentPrice": 12.77,
+      "salesUnitSize": "2-3 pers | 25 m",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden verspakket Koreaanse bibimbap",
+      "webshopId": 517594,
+      "bonusMechanism": "1 euro korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "2 pers | 25 min",
+      "subCategory": "Gesneden verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden Bami Verspakket",
+      "webshopId": 573894,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 12.57,
+      "currentPrice": 11.57,
+      "salesUnitSize": "2-3 pers | 20 m",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Vega Gesneden Mac 'n Cheese Verspakket",
+      "webshopId": 568930,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 11.06,
+      "currentPrice": 10.06,
+      "salesUnitSize": "2-3 pers | 20 m",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Vega Japanse Teriyaki Verspakket",
+      "webshopId": 589495,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 8.98,
+      "currentPrice": 7.98,
+      "salesUnitSize": "2-3 pers | 13 m",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Gesneden Koreaanse Bibimbap Verspakket",
+      "webshopId": 631262,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 13.73,
+      "currentPrice": 12.73,
+      "salesUnitSize": "4 pers | 25 min",
+      "subCategory": "Complete verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Vastkokende aardappelen",
+      "webshopId": 96050,
+      "bonusMechanism": "2e GRATIS",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "3 kg",
+      "subCategory": "Vastkokende aardappelen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Biologisch Flespompoen",
+      "webshopId": 231202,
+      "bonusMechanism": "30% KORTING",
+      "priceBeforeBonus": 2.98,
+      "currentPrice": 2.09,
+      "salesUnitSize": "1 kilogram",
+      "subCategory": "Pompoen",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Groene pesto",
+      "webshopId": 217297,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "90 g",
+      "subCategory": "Pesto (vers)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla wraps original 8x medium",
+      "webshopId": 417523,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.65,
+      "currentPrice": 1.72,
+      "salesUnitSize": "320 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Kruidenmix taco",
+      "webshopId": 417551,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 0.99,
+      "currentPrice": 0.64,
+      "salesUnitSize": "28 g",
+      "subCategory": "Mexicaanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla wraps met volkorentarwe 8x med",
+      "webshopId": 425972,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.75,
+      "currentPrice": 1.79,
+      "salesUnitSize": "320 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla wraps original 6x large",
+      "webshopId": 417518,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": 1.75,
+      "salesUnitSize": "371 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Pestospread",
+      "webshopId": 217296,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "80 g",
+      "subCategory": "Pesto (vers)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Taco schelpen",
+      "webshopId": 417521,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": 1.42,
+      "salesUnitSize": "135 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Extra thin tortilla whole wheat medium",
+      "webshopId": 611883,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 1.94,
+      "salesUnitSize": "240 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Kaas pesto dip",
+      "webshopId": 474798,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "90 g",
+      "subCategory": "Pesto (vers)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix macaroni",
+      "webshopId": 164101,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.75,
+      "currentPrice": null,
+      "salesUnitSize": "61 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten lasagnette napoletana",
+      "webshopId": 162594,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": null,
+      "salesUnitSize": "226 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Kruidenmix fajita",
+      "webshopId": 417519,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 1.09,
+      "currentPrice": 0.71,
+      "salesUnitSize": "28 g",
+      "subCategory": "Mexicaanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla wraps met volkorentarwe 6x larg",
+      "webshopId": 496270,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.14,
+      "salesUnitSize": "371 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix spaghetti bolognese",
+      "webshopId": 164100,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.75,
+      "currentPrice": null,
+      "salesUnitSize": "65 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Knoflook olijven",
+      "webshopId": 605180,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "130 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Mini taco tubs",
+      "webshopId": 506365,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 1.94,
+      "salesUnitSize": "86 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Groene olijven met knoflook",
+      "webshopId": 217336,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.39,
+      "currentPrice": null,
+      "salesUnitSize": "260 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerecht Mexicaanse burritos",
+      "webshopId": 440971,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "342 g",
+      "subCategory": "Mexicaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Indiase kip tandoori",
+      "webshopId": 221766,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.65,
+      "currentPrice": null,
+      "salesUnitSize": "297 g",
+      "subCategory": "Indiase maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Calvé Pindasaus mild",
+      "webshopId": 60158,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.55,
+      "currentPrice": null,
+      "salesUnitSize": "350 g",
+      "subCategory": "Satésaus",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Indiase kip tandoori XL",
+      "webshopId": 228063,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.49,
+      "currentPrice": null,
+      "salesUnitSize": "478 g",
+      "subCategory": "Indiase maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Kruidenmix burrito",
+      "webshopId": 417520,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 0.99,
+      "currentPrice": 0.64,
+      "salesUnitSize": "28 g",
+      "subCategory": "Mexicaanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Kruidenmix taco no salt or sugar",
+      "webshopId": 506246,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 1.09,
+      "currentPrice": 0.71,
+      "salesUnitSize": "25 g",
+      "subCategory": "Mexicaanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Griekse kofta",
+      "webshopId": 121619,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.79,
+      "currentPrice": null,
+      "salesUnitSize": "321 g",
+      "subCategory": "Spaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Nacho chips original",
+      "webshopId": 437574,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": 1.49,
+      "salesUnitSize": "185 g",
+      "subCategory": "Tortilla chips (naturel)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Nacho chips original",
+      "webshopId": 519194,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 2.59,
+      "salesUnitSize": "475 g",
+      "subCategory": "Tortilla chips (naturel)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Tapenade zongedroogde tomaat",
+      "webshopId": 217294,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "110 g",
+      "subCategory": "Tapenade, bruschetta",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Mexicaanse burritos",
+      "webshopId": 221765,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "223 g",
+      "subCategory": "Mexicaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Zuid-Afrikaanse bobotie",
+      "webshopId": 221761,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Indiase maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Extra thin tortilla wheat medium",
+      "webshopId": 611882,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": 1.75,
+      "salesUnitSize": "244 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Chunky wrap salsa mild",
+      "webshopId": 417517,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": 1.55,
+      "salesUnitSize": "230 g",
+      "subCategory": "Mexicaanse sauzen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Trio tapenade",
+      "webshopId": 408870,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "180 g",
+      "subCategory": "Tapenade, bruschetta",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Kruidenmix chili con carne",
+      "webshopId": 437580,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 1.09,
+      "currentPrice": 0.71,
+      "salesUnitSize": "28 g",
+      "subCategory": "Mexicaanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix chili con carne",
+      "webshopId": 164105,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.75,
+      "currentPrice": null,
+      "salesUnitSize": "42 g",
+      "subCategory": "Mexicaanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Excellent Biologische kalamata olijven met pit",
+      "webshopId": 605277,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": null,
+      "salesUnitSize": "110 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Basilicum olijven",
+      "webshopId": 605149,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "130 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten lasagne bolognese XL",
+      "webshopId": 228062,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "365 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Thaise kip siam",
+      "webshopId": 46300,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.45,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Thaise maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Witte kaas olijven",
+      "webshopId": 605181,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "130 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla chips salted",
+      "webshopId": 437704,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": 1.29,
+      "salesUnitSize": "185 g",
+      "subCategory": "Tortilla chips (naturel)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Glutenvrij Wraps",
+      "webshopId": 587888,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "180 g",
+      "subCategory": "Glutenvrije wraps",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla wraps corn & wheat 8x medium",
+      "webshopId": 437570,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.19,
+      "currentPrice": 2.07,
+      "salesUnitSize": "336 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla wraps organic bio 8x medium",
+      "webshopId": 401080,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": 2.27,
+      "salesUnitSize": "320 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla wraps original 8x small",
+      "webshopId": 417525,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": 1.55,
+      "salesUnitSize": "200 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Excellent Nocellara rozemarijn peper olijven",
+      "webshopId": 605278,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "110 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix nasi",
+      "webshopId": 37951,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": null,
+      "salesUnitSize": "44 g",
+      "subCategory": "Indonesische maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Groene olijven met basilicum",
+      "webshopId": 217337,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.39,
+      "currentPrice": null,
+      "salesUnitSize": "260 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Glutenvrij Fusilli",
+      "webshopId": 407958,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 1.39,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Glutenvrije pasta",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Excellent Mediterrane olijfmix met knoflook",
+      "webshopId": 605185,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "130 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix macaroni carbonara",
+      "webshopId": 164103,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.39,
+      "currentPrice": null,
+      "salesUnitSize": "64 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix bami",
+      "webshopId": 164102,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.75,
+      "currentPrice": null,
+      "salesUnitSize": "35 g",
+      "subCategory": "Indonesische maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Dip salsa medium",
+      "webshopId": 437576,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": 1.62,
+      "salesUnitSize": "250 g",
+      "subCategory": "Tomatendip",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Mammoet olijven",
+      "webshopId": 605183,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "110 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Italiaanse risotto",
+      "webshopId": 151718,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.69,
+      "currentPrice": null,
+      "salesUnitSize": "264 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix ovenpasta ham-kaas",
+      "webshopId": 169267,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.89,
+      "currentPrice": null,
+      "salesUnitSize": "60 g",
+      "subCategory": "Hollandse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Taco sauce mild",
+      "webshopId": 437578,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": 1.55,
+      "salesUnitSize": "230 g",
+      "subCategory": "Tomatendip",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Foodtrips nacho ovenschotel",
+      "webshopId": 475330,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.79,
+      "currentPrice": null,
+      "salesUnitSize": "190 g",
+      "subCategory": "Mexicaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Kruidenmix fajita no salt or sugar",
+      "webshopId": 506247,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 1.09,
+      "currentPrice": 0.71,
+      "salesUnitSize": "25 g",
+      "subCategory": "Mexicaanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Tapenade formaggio",
+      "webshopId": 217363,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "110 g",
+      "subCategory": "Tapenade, bruschetta",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Surinaamse roti",
+      "webshopId": 112772,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.69,
+      "currentPrice": null,
+      "salesUnitSize": "233 g",
+      "subCategory": "Surinaamse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Indiase kip madras",
+      "webshopId": 191452,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.39,
+      "currentPrice": null,
+      "salesUnitSize": "325 g",
+      "subCategory": "Indiase maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerecht Mexicaanse taco's family",
+      "webshopId": 486802,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.99,
+      "currentPrice": null,
+      "salesUnitSize": "245 g",
+      "subCategory": "Mexicaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten lasagne bolognese",
+      "webshopId": 237866,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.45,
+      "currentPrice": null,
+      "salesUnitSize": "191 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Glutenvrij Spaghetti",
+      "webshopId": 408452,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 1.39,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Glutenvrije pasta",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Glutenvrij Macaroni",
+      "webshopId": 494121,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 1.39,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Glutenvrije pasta",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix boerenomelet",
+      "webshopId": 170298,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "24 g",
+      "subCategory": "Hollandse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Chunky wrap salsa medium",
+      "webshopId": 449695,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": 1.55,
+      "salesUnitSize": "230 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Indiase kip madras xl",
+      "webshopId": 487024,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.99,
+      "currentPrice": null,
+      "salesUnitSize": "529 g",
+      "subCategory": "Indiase maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Spaghetteria carbonara",
+      "webshopId": 232612,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "154 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Spaghetteria al pesto",
+      "webshopId": 232605,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "155 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Tapenade mediterraans",
+      "webshopId": 217307,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "110 g",
+      "subCategory": "Tapenade, bruschetta",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Turkse dürüm",
+      "webshopId": 151739,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "201 g",
+      "subCategory": "Midden-Oosterse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Good potatoes spek & ui",
+      "webshopId": 606911,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "51 g",
+      "subCategory": "Hollandse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix spaghetti bolognese",
+      "webshopId": 500471,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "90 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Good potatoes broccoli en kaas",
+      "webshopId": 606900,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "50 g",
+      "subCategory": "Hollandse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Italiaanse risotto XL",
+      "webshopId": 486803,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.99,
+      "currentPrice": null,
+      "salesUnitSize": "430 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Tratorria kipfilet Toscana",
+      "webshopId": 430835,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "261 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Zoete olijven",
+      "webshopId": 605182,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "130 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Chinese kantonese kip",
+      "webshopId": 169255,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.99,
+      "currentPrice": null,
+      "salesUnitSize": "251 g",
+      "subCategory": "Chinese maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix macaroni",
+      "webshopId": 500472,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "85 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla wraps garlic&herbs 8x medium",
+      "webshopId": 425974,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 1.94,
+      "salesUnitSize": "320 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix ovenpasta tomaat mozzarella",
+      "webshopId": 188409,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "64 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Tortilla chips salted",
+      "webshopId": 449697,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 2.59,
+      "salesUnitSize": "475 g",
+      "subCategory": "Tortilla chips (met smaakje)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Glutenvrij Biologisch boekweit penne volkoren",
+      "webshopId": 587621,
+      "bonusMechanism": "2e Halve Prijs",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Glutenvrije pasta",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Croky Tortilla paprika",
+      "webshopId": 613260,
+      "bonusMechanism": "VOOR 1.49",
+      "priceBeforeBonus": 1.79,
+      "currentPrice": 1.49,
+      "salesUnitSize": "160 g",
+      "subCategory": "Tortilla chips (met smaakje)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Trattoria kipfilet romana",
+      "webshopId": 430916,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix lasagne bolognese",
+      "webshopId": 594772,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "67 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Mexicaanse taco's",
+      "webshopId": 39308,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.49,
+      "currentPrice": null,
+      "salesUnitSize": "136 g",
+      "subCategory": "Mexicaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Dip tex mex style",
+      "webshopId": 437716,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": 2.33,
+      "salesUnitSize": "250 g",
+      "subCategory": "Guacamoledip",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Calvé Salademix Italiaanse kruiden 3-pack",
+      "webshopId": 433694,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": null,
+      "salesUnitSize": "3 X 8 g",
+      "subCategory": "Italiaanse kruiden",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Taco sauce medium",
+      "webshopId": 437575,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": 1.62,
+      "salesUnitSize": "230 g",
+      "subCategory": "Tomatendip",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix tagliatelle",
+      "webshopId": 173552,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.85,
+      "currentPrice": null,
+      "salesUnitSize": "62 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Chunky wrap salsa hot",
+      "webshopId": 449686,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": 1.68,
+      "salesUnitSize": "230 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Kadir's Bapao kip",
+      "webshopId": 516751,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": 1.27,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Halal snacks (vers)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Excellent Bella di Cerignola olijven",
+      "webshopId": 605186,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "110 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Portugese kip piri piri",
+      "webshopId": 221750,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.69,
+      "currentPrice": null,
+      "salesUnitSize": "260 g",
+      "subCategory": "Spaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Spaanse paella",
+      "webshopId": 221762,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "261 g",
+      "subCategory": "Spaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Kruidenmix enchilada",
+      "webshopId": 417522,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 1.09,
+      "currentPrice": 0.71,
+      "salesUnitSize": "28 g",
+      "subCategory": "Mexicaanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Foodtrips poke bowl",
+      "webshopId": 500469,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.79,
+      "currentPrice": null,
+      "salesUnitSize": "216 g",
+      "subCategory": "Japanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Green jalapeno hot",
+      "webshopId": 450177,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 1.94,
+      "salesUnitSize": "215 g",
+      "subCategory": "Mexicaanse sauzen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Dip Nacho cheese style",
+      "webshopId": 449685,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": 2.27,
+      "salesUnitSize": "250 g",
+      "subCategory": "Kaasdip",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix broccoli ovenschotel",
+      "webshopId": 484126,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.85,
+      "currentPrice": null,
+      "salesUnitSize": "60 g",
+      "subCategory": "Hollandse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix Hollandse hachee",
+      "webshopId": 164106,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "59 g",
+      "subCategory": "Hollandse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Mexicaanse enchiladas xl",
+      "webshopId": 151738,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.99,
+      "currentPrice": null,
+      "salesUnitSize": "329 g",
+      "subCategory": "Mexicaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Kadir's Bapao spicy kip",
+      "webshopId": 604722,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": 1.27,
+      "salesUnitSize": "120 g",
+      "subCategory": "Halal snacks (vers)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix Hollandse gehaktschotel",
+      "webshopId": 199180,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "57 g",
+      "subCategory": "Hollandse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Kadir's Bapao rund",
+      "webshopId": 516755,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": 1.27,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Halal snacks (vers)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Wereldgerechten Indonesische bami",
+      "webshopId": 369528,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.69,
+      "currentPrice": null,
+      "salesUnitSize": "267 g",
+      "subCategory": "Indonesische maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Tratorria lasagne tradizionale",
+      "webshopId": 430723,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Griekse stijl olijven",
+      "webshopId": 605191,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "130 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Kadir's Bapao kip saté",
+      "webshopId": 593401,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": 1.27,
+      "salesUnitSize": "120 g",
+      "subCategory": "Halal snacks (vers)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix kip teriyaki",
+      "webshopId": 594771,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "65 g",
+      "subCategory": "Japanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Samyang Tangle garlic oil pasta",
+      "webshopId": 623823,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "100 g",
+      "subCategory": "Koreaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix mac & cheese",
+      "webshopId": 594774,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "64 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Hot Pepper Sauce",
+      "webshopId": 450135,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": 1.1,
+      "salesUnitSize": "94 g",
+      "subCategory": "Mexicaanse sauzen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Samyang Tangle creamy mushroom flavour pasta",
+      "webshopId": 623822,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "105 g",
+      "subCategory": "Koreaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Garlic salsa medium",
+      "webshopId": 449693,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": 1.62,
+      "salesUnitSize": "230 g",
+      "subCategory": "Tomatendip",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Foodtrips orzo",
+      "webshopId": 553383,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "271 g",
+      "subCategory": "Orzo, riso",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix kip madras",
+      "webshopId": 594812,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "80 g",
+      "subCategory": "Indiase maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Spaghetteria pomodoro mozzarella",
+      "webshopId": 574290,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "163 g",
+      "subCategory": "Italiaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Chipotle paste",
+      "webshopId": 591877,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 1.94,
+      "salesUnitSize": "100 g",
+      "subCategory": "Mexicaanse sauzen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Good potatoes ui & croutons",
+      "webshopId": 606899,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "48 g",
+      "subCategory": "Hollandse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Samyang Tangle creamy bulgogi flavour pasta",
+      "webshopId": 623821,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "105 g",
+      "subCategory": "Koreaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Croky Tortilla nacho cheese",
+      "webshopId": 613261,
+      "bonusMechanism": "VOOR 1.49",
+      "priceBeforeBonus": 1.79,
+      "currentPrice": 1.49,
+      "salesUnitSize": "160 g",
+      "subCategory": "Tortilla chips (met smaakje)",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Samyang Buldak spicy topokki rijstcake",
+      "webshopId": 577277,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "185 g",
+      "subCategory": "Koreaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Giant tortilla chips nacho cheese",
+      "webshopId": 611723,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": 1.42,
+      "salesUnitSize": "160 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Basil garlic Italian style",
+      "webshopId": 589879,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.14,
+      "salesUnitSize": "41 g",
+      "subCategory": "Italiaanse kruiden",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Foodtrips taquitos",
+      "webshopId": 553382,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.25,
+      "currentPrice": null,
+      "salesUnitSize": "226 g",
+      "subCategory": "Mexicaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Wasabi sesame Japanese style",
+      "webshopId": 589880,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.14,
+      "salesUnitSize": "44 g",
+      "subCategory": "Japanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix tikka masala",
+      "webshopId": 594775,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "60 g",
+      "subCategory": "Indiase maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Giant tortilla chips salsa",
+      "webshopId": 611722,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": 1.42,
+      "salesUnitSize": "160 g",
+      "subCategory": "Taco, tortilla, wrap, burrito",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Knorr Maaltijdmix enchiladas",
+      "webshopId": 594773,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "33 g",
+      "subCategory": "Mexicaanse maaltijdpakketten, mixen",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Dip nacho cheese style jalapeno",
+      "webshopId": 628360,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": 2.27,
+      "salesUnitSize": "250 g",
+      "subCategory": "Kaasdip",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Santa Maria Umami Japanese style",
+      "webshopId": 589883,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.14,
+      "salesUnitSize": "42 g",
+      "subCategory": "Japanse kruidenmix",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Harissa olijven",
+      "webshopId": 627590,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "130 g",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Chocomel 0% suiker toegevoegd",
+      "webshopId": 67828,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Vol",
+      "webshopId": 2465,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Halfvol",
+      "webshopId": 2466,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.75,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Magere milde kwark naturel",
+      "webshopId": 387970,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Magere kwark",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Magere milde kwark met vleugje vanille",
+      "webshopId": 387974,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Kwark met smaak",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Choco met echte slagroom original",
+      "webshopId": 474625,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.59,
+      "currentPrice": 1.19,
+      "salesUnitSize": "180 g",
+      "subCategory": "Chocolademousse, pudding",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Dubbelvla chocolade vanille smaak",
+      "webshopId": 1502,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Dubbelvla, vlaflip",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Blue Band Halvarine palmolievrij voordeelpak",
+      "webshopId": 3826,
+      "bonusMechanism": "VOOR 1.49",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": 1.49,
+      "salesUnitSize": "500 g",
+      "subCategory": "Halvarine",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Volle kwark spaanse sinaasappel",
+      "webshopId": 187533,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 2.24,
+      "salesUnitSize": "500 g",
+      "subCategory": "Kwark met smaak",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Fristi Rood fruitsmaak",
+      "webshopId": 3017,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Drinkyoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Volle milde kwark",
+      "webshopId": 407975,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Volle kwark",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Magere milde kwark aardbei",
+      "webshopId": 474981,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Magere kwark",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Vlaflip vanille",
+      "webshopId": 129668,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Dubbelvla, vlaflip",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Roomyoghurt perzik maracuja",
+      "webshopId": 63842,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": 1.94,
+      "salesUnitSize": "500 g",
+      "subCategory": "Vruchten yoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Zacht en luchtig framboos smaak",
+      "webshopId": 192847,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Fruitvla",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Hoekje choco balls naturel yoghurt",
+      "webshopId": 384052,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.49,
+      "currentPrice": 1.12,
+      "salesUnitSize": "150 g",
+      "subCategory": "Luxe toetjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Volle kwark aardbei",
+      "webshopId": 419867,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 2.24,
+      "salesUnitSize": "500 g",
+      "subCategory": "Kwark met smaak",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Volle kwark vanille",
+      "webshopId": 33721,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 2.24,
+      "salesUnitSize": "500 g",
+      "subCategory": "Kwark met smaak",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Fristi Rood fruitsmaak 0% suiker toegevoegd",
+      "webshopId": 66027,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Drinkyoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Müller Mullermilk banaan smaak",
+      "webshopId": 520217,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": 1.49,
+      "salesUnitSize": "378 ml",
+      "subCategory": "Drinkyoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Vla vanille smaak",
+      "webshopId": 134982,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Vanillevla",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Choco met echte slagroom wit-vanille",
+      "webshopId": 474626,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.59,
+      "currentPrice": 1.19,
+      "salesUnitSize": "180 g",
+      "subCategory": "Chocolademousse, pudding",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Lurpak Smeerbaar ongezouten",
+      "webshopId": 172761,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.95,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Ongezouten roomboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Vol voordeelpak",
+      "webshopId": 209792,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": null,
+      "salesUnitSize": "1,5 l",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Vla slagroom vanille smaak",
+      "webshopId": 68022,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Vanillevla",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Choco met echte slagroom karamel",
+      "webshopId": 493085,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.59,
+      "currentPrice": 1.19,
+      "salesUnitSize": "180 g",
+      "subCategory": "Luxe toetjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Hoekje choco cookie vanille yoghurt",
+      "webshopId": 437389,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.49,
+      "currentPrice": 1.12,
+      "salesUnitSize": "150 g",
+      "subCategory": "Luxe toetjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Plant-based",
+      "webshopId": 538249,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Magere milde kwark kokos",
+      "webshopId": 387972,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Kwark met smaak",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Roomyoghurt aardbei",
+      "webshopId": 63843,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": 1.94,
+      "salesUnitSize": "500 g",
+      "subCategory": "Vruchten yoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Chocolade mousse",
+      "webshopId": 238023,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": 1.27,
+      "salesUnitSize": "2 x 70 g",
+      "subCategory": "Chocolademousse, pudding",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Roomyoghurt Spaanse sinaasappel",
+      "webshopId": 130176,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": 1.94,
+      "salesUnitSize": "500 g",
+      "subCategory": "Vruchten yoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Yoghurt mousse aardbei",
+      "webshopId": 595149,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.79,
+      "currentPrice": 1.34,
+      "salesUnitSize": "2 x 95 g",
+      "subCategory": "Luxe toetjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Volle kwark citroen",
+      "webshopId": 33720,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 2.24,
+      "salesUnitSize": "500 g",
+      "subCategory": "Kwark met smaak",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Zacht & luchtig vanille smaak",
+      "webshopId": 212584,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Vanillevla",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Yoghurt mousse perzik maracuja",
+      "webshopId": 595150,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.79,
+      "currentPrice": 1.34,
+      "salesUnitSize": "2 x 95 g",
+      "subCategory": "Luxe toetjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Cappuccino ijskoffie",
+      "webshopId": 365872,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.05,
+      "currentPrice": null,
+      "salesUnitSize": "220 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Caramel macchiato ijskoffie",
+      "webshopId": 195024,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.05,
+      "currentPrice": null,
+      "salesUnitSize": "220 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Zacht en luchtig chocolade hazelnoot vla",
+      "webshopId": 187554,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Fruitvla",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Müller Mullermilk aardbeismaak",
+      "webshopId": 493087,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": 1.49,
+      "salesUnitSize": "380 ml",
+      "subCategory": "Drinkyoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Vol 6-pack",
+      "webshopId": 136248,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 4.19,
+      "currentPrice": null,
+      "salesUnitSize": "6 x 200 ml",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Müller Müllermilk milkshake vanille",
+      "webshopId": 550194,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": 1.57,
+      "salesUnitSize": "382 ml",
+      "subCategory": "Drinkyoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Hoekje Venetië pistache yoghurt",
+      "webshopId": 407963,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.49,
+      "currentPrice": 1.12,
+      "salesUnitSize": "150 g",
+      "subCategory": "Luxe toetjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Zacht en luchtig banaansmaak",
+      "webshopId": 185462,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Fruitvla",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Lurpak Smeerbaar ongezouten",
+      "webshopId": 451444,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.89,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Ongezouten roomboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Hoekje kers naturel yoghurt",
+      "webshopId": 384051,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.49,
+      "currentPrice": 1.12,
+      "salesUnitSize": "150 g",
+      "subCategory": "Luxe toetjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "AH Kruidenboter met knoflook",
+      "webshopId": 217306,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "95 g",
+      "subCategory": "Kruidenboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Caffè latte no added sugar ijskoffie",
+      "webshopId": 223367,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.05,
+      "currentPrice": null,
+      "salesUnitSize": "220 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Protein",
+      "webshopId": 585881,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "High protein drinks",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof 0% vet yoghurt perzik-maracuja",
+      "webshopId": 177502,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.75,
+      "currentPrice": 1.31,
+      "salesUnitSize": "500 g",
+      "subCategory": "Vruchten yoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Lactosevrij",
+      "webshopId": 503094,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.75,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Lactosevrije drinkyoghurt en chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Lurpak Smeerbaar gezouten",
+      "webshopId": 172762,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Gezouten roomboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Müller Müllermilk milkshake aardbeismaak",
+      "webshopId": 550193,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": 1.57,
+      "salesUnitSize": "384 ml",
+      "subCategory": "Drinkyoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Protein",
+      "webshopId": 628956,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "High protein drinks",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel 0% suiker toegevoegd 6-pack",
+      "webshopId": 136245,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 4.19,
+      "currentPrice": null,
+      "salesUnitSize": "6 x 200 ml",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Roomyoghurt walnoot Griekse honing",
+      "webshopId": 141799,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": 1.94,
+      "salesUnitSize": "500 g",
+      "subCategory": "Vruchten yoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Halfvol 6-pack",
+      "webshopId": 136247,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 4.19,
+      "currentPrice": null,
+      "salesUnitSize": "6 x 200 ml",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Müller Müllermilk protein chocolade",
+      "webshopId": 606052,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": 1.72,
+      "salesUnitSize": "400 g",
+      "subCategory": "High protein drinks",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Johma 100% plantaardige kip-kerriesalade",
+      "webshopId": 515257,
+      "bonusMechanism": "2 voor 3.99",
+      "priceBeforeBonus": 3.19,
+      "currentPrice": null,
+      "salesUnitSize": "175 g",
+      "subCategory": "Plantaardige spreads",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Chocomel dark",
+      "webshopId": 188228,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.75,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Müller Müllermilk protein banaan",
+      "webshopId": 606078,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": 1.72,
+      "salesUnitSize": "400 g",
+      "subCategory": "High protein drinks",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Fristi Rood fruitsmaak 6-pack",
+      "webshopId": 130263,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 4.09,
+      "currentPrice": null,
+      "salesUnitSize": "6 x 200 ml",
+      "subCategory": "Yoghurt drinkpakjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Vol",
+      "webshopId": 580486,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 1.75,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Holiday edition white chocolate mocha",
+      "webshopId": 493102,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.05,
+      "currentPrice": null,
+      "salesUnitSize": "220 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Lurpak Smeerbaar gezouten",
+      "webshopId": 548041,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.99,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Gezouten roomboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Johma 100% plantaardige kip-sambasalade",
+      "webshopId": 515256,
+      "bonusMechanism": "2 voor 3.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "175 g",
+      "subCategory": "Plantaardige spreads",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Müller Müllermilk limited edition",
+      "webshopId": 606053,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": 1.49,
+      "salesUnitSize": "382 ml",
+      "subCategory": "Drinkyoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Vol 6-pack",
+      "webshopId": 487534,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 8.29,
+      "currentPrice": null,
+      "salesUnitSize": "6 x 0,25 l",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Almhof Plantaardig chocolade mousse",
+      "webshopId": 533095,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": 2.09,
+      "salesUnitSize": "200 g",
+      "subCategory": "Chocolademousse, pudding",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Voordeelpak 0% suiker toegevoegd",
+      "webshopId": 599707,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 3.69,
+      "currentPrice": null,
+      "salesUnitSize": "1,5 l",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Fristi Rood fruit 0% suiker toegevoegd 6-pack",
+      "webshopId": 130262,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 4.19,
+      "currentPrice": null,
+      "salesUnitSize": "6 x 200 ml",
+      "subCategory": "Yoghurt drinkpakjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Lurpak Roomboter ongezouten",
+      "webshopId": 548039,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.89,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Ongezouten roomboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel 0% suiker toegevoegd",
+      "webshopId": 487062,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Oat caramel macchiato ijskoffie",
+      "webshopId": 588117,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "220 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Heks'nkaas Vegan",
+      "webshopId": 498317,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.65,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Plantaardige plakken, stukken en rasp",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel 0% suiker toegevoegd",
+      "webshopId": 319574,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 1.75,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Caffè latte no added sugar ijskoffie",
+      "webshopId": 553400,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Protein drink caffe latte coffee",
+      "webshopId": 588115,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "330 ml",
+      "subCategory": "High protein drinks",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Caramel macchiato ijskoffie",
+      "webshopId": 548274,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Hazelnut macchiato ijskoffie",
+      "webshopId": 515794,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.05,
+      "currentPrice": null,
+      "salesUnitSize": "220 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Frappuccino caramel ijskoffie",
+      "webshopId": 388995,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.35,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks White chocolate mocha",
+      "webshopId": 553401,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Frappuccino cookies & cream ijskoffie",
+      "webshopId": 493101,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.35,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Johma 100% plantaardig gevulde eitje salade",
+      "webshopId": 577291,
+      "bonusMechanism": "2 voor 3.99",
+      "priceBeforeBonus": 3.19,
+      "currentPrice": null,
+      "salesUnitSize": "175 g",
+      "subCategory": "Plantaardige spreads",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Caramel macchiato ijskoffie grande cup",
+      "webshopId": 509580,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.05,
+      "currentPrice": null,
+      "salesUnitSize": "330 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Lurpak Roomboter gezouten",
+      "webshopId": 548040,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Gezouten roomboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Cappuccino grande cup ijskoffie",
+      "webshopId": 551351,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.05,
+      "currentPrice": null,
+      "salesUnitSize": "330 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Frappuccino caramel flavour ijskoffie",
+      "webshopId": 608938,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.19,
+      "currentPrice": null,
+      "salesUnitSize": "0,7 l",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Protein drink chocolate mocha coffee",
+      "webshopId": 588114,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "330 ml",
+      "subCategory": "High protein drinks",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Lurpak Light ongezouten",
+      "webshopId": 607352,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.39,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Ongezouten roomboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Mini Melts Ice cream balls cotton candy",
+      "webshopId": 585067,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Roomijs bekertjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Magnum Bonbon cherry",
+      "webshopId": 608099,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.29,
+      "currentPrice": null,
+      "salesUnitSize": "204 ml",
+      "subCategory": "Roomijs pints",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Frappuccino mocha delight flavour",
+      "webshopId": 608940,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.19,
+      "currentPrice": null,
+      "salesUnitSize": "0,7 l",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Mini Melts Ice cream bubble gum",
+      "webshopId": 625221,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Roomijs bekertjes",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Vol 24-pack",
+      "webshopId": 601559,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 22.99,
+      "currentPrice": null,
+      "salesUnitSize": "24 stuks",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Frappuccino pumpkin spice",
+      "webshopId": 515733,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.35,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Fristi Rood fruitsmaak 24-pack",
+      "webshopId": 601558,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 22.99,
+      "currentPrice": null,
+      "salesUnitSize": "24 stuks",
+      "subCategory": "Drinkyoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Ola Solero bonbon exotic",
+      "webshopId": 608299,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.29,
+      "currentPrice": null,
+      "salesUnitSize": "192 ml",
+      "subCategory": "Roomijs pints",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Fristi Rood fruitsmaak",
+      "webshopId": 242328,
+      "bonusMechanism": "2 + 1 GRATIS",
+      "priceBeforeBonus": 1.55,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Drinkyoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Chocomel Vol",
+      "webshopId": 487533,
+      "bonusMechanism": "2 + 1 GRATIS",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Chocolademelk",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Protein drink caramel hazelnut coffee",
+      "webshopId": 588113,
+      "bonusMechanism": "2e GRATIS",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "330 ml",
+      "subCategory": "High protein drinks",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Starbucks Oat cappuccino plantaardige ijskoffie",
+      "webshopId": 588116,
+      "bonusMechanism": "2e GRATIS",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "220 ml",
+      "subCategory": "IJskoffie",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Calvé Mayonaise licht & romig",
+      "webshopId": 163404,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "0,65 l",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles kip",
+      "webshopId": 614420,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.19,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles kip",
+      "webshopId": 606909,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "65 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles groente",
+      "webshopId": 614421,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.19,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Noedelsoep groenten",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Samyang Buldak hot chicken ramen carbonara",
+      "webshopId": 565172,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "130 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Mayonaise",
+      "webshopId": 429373,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.09,
+      "currentPrice": null,
+      "salesUnitSize": "650 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup champignon crème",
+      "webshopId": 603462,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": null,
+      "salesUnitSize": "51 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup tomaat",
+      "webshopId": 598982,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "54 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup kip",
+      "webshopId": 598985,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": null,
+      "salesUnitSize": "36 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup champignon crème 10-pack",
+      "webshopId": 603460,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 6.19,
+      "currentPrice": null,
+      "salesUnitSize": "170 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Mascarpone roomkaas chili dip",
+      "webshopId": 604908,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "110 g",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles groente",
+      "webshopId": 606910,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "65 g",
+      "subCategory": "Noedelsoep groenten",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup tomaat 10-pack",
+      "webshopId": 598961,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 6.29,
+      "currentPrice": null,
+      "salesUnitSize": "180 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Real",
+      "webshopId": 239736,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.59,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Santa Maria Kruidenmix crispy chicken",
+      "webshopId": 425973,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 1.09,
+      "currentPrice": 0.71,
+      "salesUnitSize": "50 g",
+      "subCategory": "Maaltijd Kruidenmixen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup Indiase curry",
+      "webshopId": 598964,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "51 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup tomaat crème",
+      "webshopId": 598983,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "54 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Aioli",
+      "webshopId": 604904,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "175 g",
+      "subCategory": "Aioli",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup kip 10-pack",
+      "webshopId": 598960,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 6.29,
+      "currentPrice": null,
+      "salesUnitSize": "120 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup Chinese tomaat",
+      "webshopId": 598984,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "51 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup mosterd",
+      "webshopId": 603467,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "60 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup pittige tomaat",
+      "webshopId": 603465,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "48 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup groente",
+      "webshopId": 603463,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "48 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Kaas saus",
+      "webshopId": 159522,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "44 g",
+      "subCategory": "Kaassaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Mayonaise",
+      "webshopId": 199243,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup asperge",
+      "webshopId": 603466,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "45 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Yofresh mayonaise",
+      "webshopId": 163403,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.39,
+      "currentPrice": null,
+      "salesUnitSize": "0,65 l",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup rundvlees",
+      "webshopId": 603461,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "45 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Tzatziki",
+      "webshopId": 604907,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "130 g",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Extra vierge olijfolie knijpfles",
+      "webshopId": 613016,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 7.65,
+      "currentPrice": 5.74,
+      "salesUnitSize": "460 ml",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles kerrie",
+      "webshopId": 614422,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.19,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Noedelsoep groenten",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Classico olijfolie knijpfles",
+      "webshopId": 613015,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 6.69,
+      "currentPrice": 5.02,
+      "salesUnitSize": "460 ml",
+      "subCategory": "Olijfolie basis",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup prei créme",
+      "webshopId": 603470,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "48 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Mayonaise yofresh",
+      "webshopId": 174017,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.95,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Santa Maria Dipmix guacamole",
+      "webshopId": 417524,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 0.99,
+      "currentPrice": 0.64,
+      "salesUnitSize": "15 g",
+      "subCategory": "Dipmix",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Whisky cocktail saus",
+      "webshopId": 193445,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.75,
+      "currentPrice": null,
+      "salesUnitSize": "320 ml",
+      "subCategory": "Cocktailsaus en whiskeysaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Carapelli Bio extra vierge olijfolie",
+      "webshopId": 429760,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 14.85,
+      "currentPrice": 11.14,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Olijfolie biologisch",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Knoflooksaus",
+      "webshopId": 193444,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "320 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Real",
+      "webshopId": 516642,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 5.59,
+      "currentPrice": null,
+      "salesUnitSize": "0,65 l",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup hongaarse goulash",
+      "webshopId": 603469,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "42 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Samyang Hot chicken ramen cheese",
+      "webshopId": 503862,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "140 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles pittige kip",
+      "webshopId": 606908,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "64 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Real",
+      "webshopId": 226246,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.39,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup Franse ui",
+      "webshopId": 598965,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "39 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles teriyaki",
+      "webshopId": 606907,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "65 g",
+      "subCategory": "Noedelsoep groenten",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles teriyaki",
+      "webshopId": 614414,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.25,
+      "currentPrice": null,
+      "salesUnitSize": "75 g",
+      "subCategory": "Noedelsoep groenten",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup Chinese tomaat 10-pack",
+      "webshopId": 598962,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 6.29,
+      "currentPrice": null,
+      "salesUnitSize": "170 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Mayonaise",
+      "webshopId": 2037,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup koninginnensoep",
+      "webshopId": 598963,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "54 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Samyang Buldak hot chicken ramen",
+      "webshopId": 503859,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "140 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Saus voor groente",
+      "webshopId": 192711,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "29 g",
+      "subCategory": "Roomsaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles oosterse kip",
+      "webshopId": 614423,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.19,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup chinese kip",
+      "webshopId": 603464,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "36 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Champignonsaus",
+      "webshopId": 159526,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "40 g",
+      "subCategory": "Champignonsaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Mix witte saus",
+      "webshopId": 159528,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.39,
+      "currentPrice": null,
+      "salesUnitSize": "22 g",
+      "subCategory": "Roomsaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Pittige feta dip",
+      "webshopId": 604906,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "110 g",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Broodje unox saus",
+      "webshopId": 384747,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.89,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Mosterd",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Santa Maria Dip mix American ranch",
+      "webshopId": 425971,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 0.99,
+      "currentPrice": 0.64,
+      "salesUnitSize": "14 g",
+      "subCategory": "Dipmix",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Basilicum roomsaus",
+      "webshopId": 200649,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "45 g",
+      "subCategory": "Roomsaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Cup-a-soup champignon ham",
+      "webshopId": 603468,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "48 g",
+      "subCategory": "Kopsoep",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Airfryer mix voor krokante kip knoflook",
+      "webshopId": 615444,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.75,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Maaltijd Kruidenmixen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Mix kerriesaus",
+      "webshopId": 159512,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "24 g",
+      "subCategory": "Kerriesauzen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Samba saus",
+      "webshopId": 210071,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "320 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Mayonaise licht & romig",
+      "webshopId": 163406,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.65,
+      "currentPrice": null,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Mix vis-dillesaus",
+      "webshopId": 159532,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "42 g",
+      "subCategory": "Vissauzen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Classico olijfolie",
+      "webshopId": 571759,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 10.59,
+      "currentPrice": 7.94,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Olijfolie basis",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Santa Maria Kruidenmix chicken taco",
+      "webshopId": 425868,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 1.09,
+      "currentPrice": 0.71,
+      "salesUnitSize": "28 g",
+      "subCategory": "Kipkruiden",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Yofresh mayonaise",
+      "webshopId": 163405,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": null,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Truffelmayonaise",
+      "webshopId": 217313,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "100 g",
+      "subCategory": "Truffel-, pesto mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Mix peperroomsaus",
+      "webshopId": 159531,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "30 g",
+      "subCategory": "Pepersaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Light",
+      "webshopId": 596328,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.39,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Labneh stijl met kruiden",
+      "webshopId": 604930,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "125 g",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Classico olijfolie",
+      "webshopId": 429753,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 7.25,
+      "currentPrice": 5.44,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie basis",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Pesto mayonaise",
+      "webshopId": 389145,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "100 g",
+      "subCategory": "Truffel-, pesto mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Plant-based",
+      "webshopId": 576658,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "340 ml",
+      "subCategory": "Vegan mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Excellent Oude kaas truffel",
+      "webshopId": 604929,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "90 g",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Tromp&Rueb Appelazijn",
+      "webshopId": 365765,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": 1.87,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Appelazijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Real",
+      "webshopId": 420245,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.19,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Honing appel salade dressing",
+      "webshopId": 457589,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.29,
+      "currentPrice": null,
+      "salesUnitSize": "70 ml",
+      "subCategory": "Sladressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Salademix tuinkruiden",
+      "webshopId": 433693,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.65,
+      "currentPrice": null,
+      "salesUnitSize": "24 g",
+      "subCategory": "Slaversierders",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Airfryer mix voor krokante kip nuggets",
+      "webshopId": 615445,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Maaltijd Kruidenmixen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Ketchup 50% minder suiker",
+      "webshopId": 622568,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "Ketchup",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Mayonaise",
+      "webshopId": 199281,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "225 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Asperge hollandaise saus",
+      "webshopId": 237845,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Aspergesaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Kerriesaus",
+      "webshopId": 237846,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Kerriesauzen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Mazzetti Condimento bianco",
+      "webshopId": 227196,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 2.24,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Balsamico azijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Iliada Biologische extra vierge olijfolie",
+      "webshopId": 365797,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 11.49,
+      "currentPrice": 8.62,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie biologisch",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Salademix kruiden knoflook",
+      "webshopId": 433695,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": null,
+      "salesUnitSize": "24 g",
+      "subCategory": "Knoflookpoeder, uienpoeder",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Truffle saus",
+      "webshopId": 571940,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.75,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Truffel-, pesto mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Monini Classico extra vierge olijfolie",
+      "webshopId": 121663,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 7.49,
+      "currentPrice": 5.62,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Mix roomsaus",
+      "webshopId": 159521,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "46 g",
+      "subCategory": "Roomsaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles kip piri piri",
+      "webshopId": 614418,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.25,
+      "currentPrice": null,
+      "salesUnitSize": "73 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Iliada Kalamata extra vierge olijfolie",
+      "webshopId": 227144,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 8.99,
+      "currentPrice": 6.74,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Samyang Buldak spicy ramen cheese",
+      "webshopId": 589032,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Classico olijfolie spray",
+      "webshopId": 216486,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.49,
+      "currentPrice": 3.37,
+      "salesUnitSize": "200 ml",
+      "subCategory": "Olijfolie spray",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Originale extra vierge olijfolie",
+      "webshopId": 571760,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 11.79,
+      "currentPrice": 8.84,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Tomato ketchup",
+      "webshopId": 622571,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "Ketchup",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Santa Maria Chipotle chili mayo",
+      "webshopId": 591881,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.14,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Good noodles zoetzure kip",
+      "webshopId": 614419,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.25,
+      "currentPrice": null,
+      "salesUnitSize": "75 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Carapelli Bio extra vierge olijfolie",
+      "webshopId": 556357,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 5.69,
+      "currentPrice": 4.27,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Olijfolie biologisch",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé BBQ saus",
+      "webshopId": 429242,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Carapelli Bio non filtrato extra vierge olijfolie",
+      "webshopId": 480802,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 14.85,
+      "currentPrice": 11.14,
+      "salesUnitSize": "750 ml",
+      "subCategory": "Olijfolie biologisch",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Samyang Buldak spicy ramen original",
+      "webshopId": 589034,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Loaded dip zalm met kappertjes",
+      "webshopId": 604942,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Kerrie ananas saus",
+      "webshopId": 164406,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Monini Bios organic extra virgin olive oil",
+      "webshopId": 198717,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 10.99,
+      "currentPrice": 8.24,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie biologisch",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Bio extra vierge olijfolie",
+      "webshopId": 429755,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 9.15,
+      "currentPrice": 6.86,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie biologisch",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Hamburger saus",
+      "webshopId": 485550,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Loaded dip caesar kip",
+      "webshopId": 604941,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Tromp&Rueb Natuurazijn op eikenhout gerijpt",
+      "webshopId": 227153,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.25,
+      "currentPrice": 0.94,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Natuurazijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Cremissimo balsamicoazijn uit Modena",
+      "webshopId": 465690,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 2.99,
+      "salesUnitSize": "260 g",
+      "subCategory": "Balsamico azijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Airfryer mix Koreaanse kip",
+      "webshopId": 615443,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "30 g",
+      "subCategory": "Maaltijd Kruidenmixen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Allegro Olijfolie pomace",
+      "webshopId": 563297,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 5.24,
+      "salesUnitSize": "1 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Balsamicoazijn uit Modena",
+      "webshopId": 129604,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 2.99,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Balsamico azijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Mazzetti Balsamico bio",
+      "webshopId": 480892,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": 3.74,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Balsamico azijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Filippo Berio Classico olive oil",
+      "webshopId": 575754,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 8.99,
+      "currentPrice": 6.74,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Olijfolie basis",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Caesar dressing",
+      "webshopId": 457592,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.29,
+      "currentPrice": null,
+      "salesUnitSize": "70 ml",
+      "subCategory": "Caesar dressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Salsa alla tzatziki",
+      "webshopId": 596327,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.85,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Schaschlik saus",
+      "webshopId": 170515,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Knoflooksaus",
+      "webshopId": 485543,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.69,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Samyang Hot chicken flavor ramen",
+      "webshopId": 503861,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "140 g",
+      "subCategory": "Noedelsoep kip",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Plant-based",
+      "webshopId": 571942,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 4.45,
+      "currentPrice": null,
+      "salesUnitSize": "430 ml",
+      "subCategory": "Vegan mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Creamy ranch",
+      "webshopId": 596415,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.09,
+      "currentPrice": null,
+      "salesUnitSize": "245 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Tromp&Rueb Appelazijn biologisch",
+      "webshopId": 613024,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.89,
+      "currentPrice": 2.17,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Appelazijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Knoflooksaus",
+      "webshopId": 177245,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.89,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Honing mosterd salade dressing",
+      "webshopId": 457591,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.29,
+      "currentPrice": null,
+      "salesUnitSize": "70 ml",
+      "subCategory": "Honing-mosterd dressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Samba saus",
+      "webshopId": 493108,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.39,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Zoetzuur",
+      "webshopId": 571938,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Originale extra vierge olijfolie",
+      "webshopId": 429754,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 8.29,
+      "currentPrice": 6.22,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Yoghurtdip tomaat basilicum",
+      "webshopId": 604919,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "125 g",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Knorr Saus voor asperges",
+      "webshopId": 170030,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 1.45,
+      "currentPrice": null,
+      "salesUnitSize": "40 g",
+      "subCategory": "Aspergesaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Mazzetti Cremaceto classico 55% balsam azijn",
+      "webshopId": 227158,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": 2.69,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Balsamico azijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Honing Mosterd saus",
+      "webshopId": 429247,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.95,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Carapelli Oro verde extra vierge olijfolie",
+      "webshopId": 429759,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 14.59,
+      "currentPrice": 10.94,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Filippo Berio Extra virgin olive oil",
+      "webshopId": 575726,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 9.89,
+      "currentPrice": 7.42,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Santa Maria Lime & jalapeño mayo",
+      "webshopId": 591882,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.14,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Carapelli Terra di Bari extra vierge olijfolie bio",
+      "webshopId": 613041,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 19.99,
+      "currentPrice": 14.99,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Mazzetti Aceto balsamico di modena",
+      "webshopId": 227154,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 8.49,
+      "currentPrice": 6.37,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Balsamico azijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Honey BBQ saus",
+      "webshopId": 194153,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.75,
+      "currentPrice": null,
+      "salesUnitSize": "320 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Monini Olijfolie gran frutatto extra vierge",
+      "webshopId": 121662,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 9.99,
+      "currentPrice": 7.49,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Extra vierge olijfolie spray",
+      "webshopId": 216487,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.89,
+      "currentPrice": 3.67,
+      "salesUnitSize": "200 ml",
+      "subCategory": "Olijfolie spray",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Real",
+      "webshopId": 226248,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.19,
+      "currentPrice": null,
+      "salesUnitSize": "210 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Classico olijfolie",
+      "webshopId": 429752,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.09,
+      "currentPrice": 3.07,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Olijfolie basis",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Mazzetti Organic cremaceto",
+      "webshopId": 480978,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.09,
+      "currentPrice": 3.07,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Balsamico azijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Yoghurtdip harissa",
+      "webshopId": 604952,
+      "bonusMechanism": "3 VOOR 5.99",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "125 g",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gkazas Extra virgin olive oil",
+      "webshopId": 613025,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 9.99,
+      "currentPrice": 7.49,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Santa Maria Roasted garlic & pepper",
+      "webshopId": 398778,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": 3.24,
+      "salesUnitSize": "80 g",
+      "subCategory": "Knoflookpoeder, uienpoeder",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Monini Il poggiolo extra vergine olijfolie",
+      "webshopId": 425675,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 7.69,
+      "currentPrice": 5.77,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Samourai saus",
+      "webshopId": 429245,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Tromp&Rueb Troebele appelazijn",
+      "webshopId": 462570,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": 1.94,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Appelazijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gkazas Olijfolie extra virgin",
+      "webshopId": 575753,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 19.99,
+      "currentPrice": 14.99,
+      "salesUnitSize": "1 l",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Hellmann's Spicy ranch",
+      "webshopId": 596416,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.09,
+      "currentPrice": null,
+      "salesUnitSize": "245 ml",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Originale extra vierge olijfolie",
+      "webshopId": 198580,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.55,
+      "currentPrice": 3.41,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Olijfolie extra vierge",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Calvé Ravigote",
+      "webshopId": 493188,
+      "bonusMechanism": "2e gratis",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Vissauzen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Bertolli Olijfolie mild",
+      "webshopId": 613014,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 10.59,
+      "currentPrice": 7.94,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Olijfolie mild",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Santa Maria Black pepper tellicherry",
+      "webshopId": 607330,
+      "bonusMechanism": "35% korting",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": 3.24,
+      "salesUnitSize": "70 g",
+      "subCategory": "Zwarte peper",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Mazzetti Aceto balsamico di Modena",
+      "webshopId": 613022,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 2.99,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Balsamico azijn",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    }
+  ]
+}

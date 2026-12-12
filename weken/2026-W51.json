@@ -1,0 +1,391 @@
+{
+  "jaar": 2026,
+  "week": 51,
+  "van": "2026-12-14",
+  "tot": "2026-12-18",
+  "bron": "bonus",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-12-14",
+      "gerecht": "Snelle couscous met kippenbout",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel kippenbouten",
+      "eiwit_kosten": 8.09,
+      "bijgerecht": "couscous",
+      "bijgerecht_type": "couscous",
+      "tijd_min": 30,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R231650/snelle-couscous-met-kippenbout",
+      "bonus": [
+        {
+          "titel": "AH Scharrel kippenbouten",
+          "webshopId": 531855,
+          "deal": "10% korting",
+          "prijs": 8.09,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "AH Scharrel kippenbouten",
+          "hoeveelheid": "1 bak (ca. 1500 g)",
+          "afdeling": "Vlees en vega",
+          "bonus": true,
+          "webshopId": 531855
+        },
+        {
+          "item": "Couscous",
+          "hoeveelheid": "300 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "zoekterm": "AH couscous",
+          "webshopId": 525361,
+          "product_titel": "AH Couscous"
+        },
+        {
+          "item": "Paprika",
+          "hoeveelheid": "3 stuks",
+          "afdeling": "Groente en fruit",
+          "webshopId": 629726,
+          "product_titel": "AH Buitenbeentjes Paprika"
+        },
+        {
+          "item": "Ui",
+          "hoeveelheid": "2 stuks",
+          "afdeling": "Groente en fruit",
+          "webshopId": 525847,
+          "product_titel": "AH Gele uien"
+        },
+        {
+          "item": "Citroen",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "webshopId": 230708,
+          "product_titel": "AH Citroen"
+        },
+        {
+          "item": "Kipkruiden",
+          "hoeveelheid": "1 potje",
+          "afdeling": "Kruiden en overig",
+          "zoekterm": "AH kipkruiden",
+          "webshopId": 164637,
+          "product_titel": "AH Kruidenmix voor kip"
+        },
+        {
+          "item": "Kippenbouillon",
+          "hoeveelheid": "500 ml",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "AH bouillon kip",
+          "webshopId": 388347,
+          "product_titel": "AH Bouillon kip"
+        },
+        {
+          "item": "Olijfolie",
+          "hoeveelheid": "scheutje",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 58055,
+          "product_titel": "AH Olijfolie traditioneel"
+        },
+        {
+          "item": "Verse peterselie",
+          "hoeveelheid": "1 bosje",
+          "afdeling": "Groente en fruit",
+          "webshopId": 611646,
+          "product_titel": "AH Peterselie"
+        }
+      ]
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-12-15",
+      "gerecht": "Erwtensoep met gebakken rookworst",
+      "eiwit_type": "worst",
+      "eiwit_product": "AH Rookworst",
+      "eiwit_kosten": 5.08,
+      "bijgerecht": "stokbrood",
+      "bijgerecht_type": "brood",
+      "tijd_min": 40,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1197973/erwtensoep-met-gebakken-rookworst",
+      "bonus": [
+        {
+          "titel": "AH Rookworst",
+          "webshopId": 160782,
+          "deal": "15% korting",
+          "prijs": 2.54,
+          "aantal": 2
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "AH Rookworst",
+          "hoeveelheid": "2 stuks",
+          "afdeling": "Vlees en vega",
+          "bonus": true,
+          "webshopId": 160782
+        },
+        {
+          "item": "Verse erwtensoep",
+          "hoeveelheid": "2 bakken (ca. 1,6 l)",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "AH verse erwtensoep",
+          "webshopId": 166560,
+          "product_titel": "AH Erwtensoep verspakket"
+        },
+        {
+          "item": "Stokbrood",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Brood",
+          "zoekterm": "AH stokbrood",
+          "webshopId": 228354,
+          "product_titel": "AH Stokbrood kruidenboter"
+        },
+        {
+          "item": "Verse peterselie",
+          "hoeveelheid": "1 bosje",
+          "afdeling": "Groente en fruit",
+          "webshopId": 611646,
+          "product_titel": "AH Peterselie"
+        },
+        {
+          "item": "Roomboter",
+          "hoeveelheid": "klontje",
+          "afdeling": "Zuivel en eieren",
+          "zoekterm": "AH roomboter kuipje",
+          "webshopId": 127486,
+          "product_titel": "AH Roomboter gezouten in kuip"
+        }
+      ]
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-12-16",
+      "gerecht": "Chili con carne met rijst",
+      "eiwit_type": "gehakt",
+      "eiwit_product": "AH Rundergehakt",
+      "eiwit_kosten": 4.49,
+      "bijgerecht": "rijst",
+      "bijgerecht_type": "rijst",
+      "tijd_min": 30,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1199959/chili-con-carne-met-rijst",
+      "bonus": [
+        {
+          "titel": "AH Rundergehakt",
+          "webshopId": 4011,
+          "deal": "voor €4,49",
+          "prijs": 4.49,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "AH Rundergehakt",
+          "hoeveelheid": "500 g",
+          "afdeling": "Vlees en vega",
+          "bonus": true,
+          "webshopId": 4011
+        },
+        {
+          "item": "Rijst",
+          "hoeveelheid": "320 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "zoekterm": "AH witte rijst",
+          "webshopId": 421641,
+          "product_titel": "AH Witte rijst"
+        },
+        {
+          "item": "Kidneybonen",
+          "hoeveelheid": "1 blik",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "zoekterm": "AH kidneybonen",
+          "webshopId": 30428,
+          "product_titel": "AH Terra Kidneybonen"
+        },
+        {
+          "item": "Gezeefde tomaten",
+          "hoeveelheid": "1 pak (690 g)",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "AH tomaten passata",
+          "webshopId": 481844,
+          "product_titel": "AH Tomaten passata gezeefd"
+        },
+        {
+          "item": "Paprika",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "webshopId": 629726,
+          "product_titel": "AH Buitenbeentjes Paprika"
+        },
+        {
+          "item": "Ui",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "webshopId": 525847,
+          "product_titel": "AH Gele uien"
+        },
+        {
+          "item": "Knoflook",
+          "hoeveelheid": "2 tenen",
+          "afdeling": "Groente en fruit",
+          "webshopId": 4160,
+          "product_titel": "AH Knoflook"
+        },
+        {
+          "item": "Mexicaanse kruidenmix",
+          "hoeveelheid": "1 zakje",
+          "afdeling": "Kruiden en overig",
+          "zoekterm": "AH chili con carne kruiden",
+          "webshopId": 437580,
+          "product_titel": "Santa Maria Kruidenmix chili con carne"
+        },
+        {
+          "item": "Zure room",
+          "hoeveelheid": "1 bakje",
+          "afdeling": "Zuivel en eieren",
+          "webshopId": 3869,
+          "product_titel": "AH Sour cream"
+        }
+      ]
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-12-17",
+      "gerecht": "Wraps met vega shoarma, rodekool en knoflooksaus",
+      "eiwit_type": "vega",
+      "eiwit_product": "Redefine Meat Shoarma",
+      "eiwit_label": "vega-vervanging voor de kip-shoarma uit het originele recept",
+      "eiwit_kosten": 7.49,
+      "bijgerecht": "wraps",
+      "bijgerecht_type": "wrap",
+      "tijd_min": 20,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1197264/wraps-met-vegan-kip-shoarma-rodekool-en-knoflooksaus",
+      "bonus": [
+        {
+          "titel": "Redefine Meat Shoarma",
+          "webshopId": 606477,
+          "deal": "2e halve prijs",
+          "prijs": 4.99,
+          "aantal": 2
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Redefine Meat Shoarma",
+          "hoeveelheid": "2 bakjes (400 g)",
+          "afdeling": "Vlees en vega",
+          "bonus": true,
+          "webshopId": 606477
+        },
+        {
+          "item": "Wraps",
+          "hoeveelheid": "8 stuks",
+          "afdeling": "Brood",
+          "zoekterm": "AH tortilla wraps",
+          "webshopId": 173410,
+          "product_titel": "AH Tortilla naturel wraps large 12 stuks"
+        },
+        {
+          "item": "Rodekool",
+          "hoeveelheid": "300 g",
+          "afdeling": "Groente en fruit",
+          "webshopId": 165859,
+          "product_titel": "AH Biologisch Rode kool"
+        },
+        {
+          "item": "Komkommer",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "webshopId": 54074,
+          "product_titel": "AH Komkommer"
+        },
+        {
+          "item": "Knoflooksaus",
+          "hoeveelheid": "1 bakje",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "AH knoflooksaus",
+          "webshopId": 467793,
+          "product_titel": "AH Knoflooksaus"
+        },
+        {
+          "item": "Gemengde sla",
+          "hoeveelheid": "1 zak",
+          "afdeling": "Groente en fruit",
+          "webshopId": 185200,
+          "product_titel": "AH Gemengde salade"
+        }
+      ]
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-12-18",
+      "gerecht": "Varkenshaas met snelle zuurkool",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH Varkenshaas",
+      "eiwit_kosten": 4.75,
+      "bijgerecht": "aardappelpuree",
+      "bijgerecht_type": "aardappel",
+      "tijd_min": 30,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R138622/varkenshaas-met-snelle-zuurkool",
+      "bonus": [
+        {
+          "titel": "AH Varkenshaas",
+          "webshopId": 232208,
+          "deal": "100 gram voor €0,99",
+          "prijs": 4.75,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "AH Varkenshaas",
+          "hoeveelheid": "1 stuk (ca. 480 g)",
+          "afdeling": "Vlees en vega",
+          "bonus": true,
+          "webshopId": 232208
+        },
+        {
+          "item": "Zuurkool",
+          "hoeveelheid": "500 g",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 525272,
+          "product_titel": "AH Biologisch Zuurkool"
+        },
+        {
+          "item": "Appel",
+          "hoeveelheid": "2 stuks",
+          "afdeling": "Groente en fruit",
+          "webshopId": 123209,
+          "product_titel": "AH Elstar zak"
+        },
+        {
+          "item": "Ui",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "webshopId": 525847,
+          "product_titel": "AH Gele uien"
+        },
+        {
+          "item": "Aardappelpuree",
+          "hoeveelheid": "450 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "webshopId": 133275,
+          "product_titel": "AH Aardappelpuree"
+        },
+        {
+          "item": "Roomboter",
+          "hoeveelheid": "klontje",
+          "afdeling": "Zuivel en eieren",
+          "zoekterm": "AH roomboter kuipje",
+          "webshopId": 127486,
+          "product_titel": "AH Roomboter gezouten in kuip"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "Rundergehakt is bijna halve prijs: neem een extra pak mee voor in de vriezer, handig voor een snelle bolognese of gehaktballen later.",
+    "Kippenbouten zijn in het voordeelpak: wat je donderdag niet opmaakt voor de couscous, vries je rauw in voor een volgende week.",
+    "Rookworst 15% korting: koop er gelijk een extra voor in de vriezer, blijft maanden goed.",
+    "Varkenshaas is deze week spotgoedkoop (100 gram voor €0,99): een topkans om een extra stuk te pakken en in porties in te vriezen.",
+    "Bij de wraps gebruiken we Redefine Meat vega-shoarma in plaats van de kip-shoarma uit het origineel recept; qua bereiding en smaak is dat een 1-op-1 vervanging."
+  ],
+  "verzonden": "2026-12-12"
+}
