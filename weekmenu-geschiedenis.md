@@ -2,6 +2,15 @@
 
 <!-- Gegenereerd uit weken/*.json door scripts/update_history.py. Niet met de hand bewerken. -->
 
+## Week 52 (2026) — 21-12 t/m 25-12
+Verzonden: 2026-12-19
+
+- Maandag 21-12: Ketjap kip met rijst en komkommer-atjar — eiwit: AH Scharrel kipfilet blokjes (kip) — recept: https://www.ah.nl/allerhande/recept/R-R1200483/ketjap-kip-met-rijst-en-komkommer-atjar
+- Dinsdag 22-12: Wraps met ijsbergsla en varkenshaasreepjes — eiwit: AH Varkenshaas (varken) — recept: https://www.ah.nl/allerhande/recept/R-R824452/wraps-met-ijsbergsla
+- Woensdag 23-12: Spaghetti 'bolognese' met linzen — eiwit: AH Terra Linzen (vegetarisch) — recept: https://www.ah.nl/allerhande/recept/R-R1200910/spaghetti-bolognese-met-linzen
+- Donderdag 24-12: Taco's met gehakt, kidneybonen en guacamole — eiwit: AH Rundergehakt (rund/varken) — recept: https://www.ah.nl/allerhande/recept/R-R1190886/tacos-met-gehakt-kidneybonen-en-guacamole
+- Vrijdag 25-12: Kipschnitzel met gebakken aardappelen en spruitjes — eiwit: AH Scharrel kipschnitzel (kip) — recept: https://www.ah.nl/allerhande/recept/R-R1199341/kipschnitzel-met-gebakken-aardappelen-en-spruitjes
+
 ## Week 51 (2026) — 14-12 t/m 18-12
 Verzonden: 2026-12-12
 

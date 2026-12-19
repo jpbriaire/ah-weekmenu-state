@@ -1,0 +1,2467 @@
+{
+  "week": "2026-W52",
+  "aantal": 246,
+  "fouten": [],
+  "producten": [
+    {
+      "title": "AH Gebakken spekreepjes",
+      "webshopId": 130258,
+      "bonusMechanism": "VOOR 2.69",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 2.69,
+      "salesUnitSize": "70 g",
+      "subCategory": "Spek en bacon reepjes en -blokjes",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini hamburger",
+      "webshopId": 206969,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "8 stuks",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Hertenbiefstuk",
+      "webshopId": 165277,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 9.25,
+      "currentPrice": 6.94,
+      "salesUnitSize": "ca. 250 g",
+      "subCategory": "Luxe wildvlees, lamsvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Terra Plantaardige kipnuggets",
+      "webshopId": 564889,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini kogelbiefstuk",
+      "webshopId": 602112,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 150 g",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Scharrel eendenborstfilet",
+      "webshopId": 33636,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 8.39,
+      "currentPrice": 6.29,
+      "salesUnitSize": "ca. 280 g",
+      "subCategory": "Luxe kip en gevogelte vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini slavink",
+      "webshopId": 206970,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "8 stuks",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini grote garnalen knoflook",
+      "webshopId": 233447,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.69,
+      "currentPrice": null,
+      "salesUnitSize": "115 g",
+      "subCategory": "Gourmetmini's vis",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Black angus burger",
+      "webshopId": 383505,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 5.49,
+      "currentPrice": 2.74,
+      "salesUnitSize": "2 stuks",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini biefstuk black angus gemarineerd",
+      "webshopId": 607369,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 4.49,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 120 g",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini scharrel kipsate spies",
+      "webshopId": 218105,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Gourmetmini's kip en gevogelte",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel sticky chicken teriyaki",
+      "webshopId": 619335,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.8,
+      "salesUnitSize": "ca. 370 g",
+      "subCategory": "Kipvleugels",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini kaasschnitzeltjes",
+      "webshopId": 583904,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "160 g",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Ossenhaas",
+      "webshopId": 59698,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 10.99,
+      "currentPrice": 5.49,
+      "salesUnitSize": "ca. 140 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini scharrel kiphaasjes gemarineerd",
+      "webshopId": 379459,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 4.39,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Gourmetmini's kip en gevogelte",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Biefstuk",
+      "webshopId": 133173,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 11.99,
+      "currentPrice": 5.99,
+      "salesUnitSize": "ca. 280 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Terra Plantaardige mini frikandel",
+      "webshopId": 564870,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "180 g",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini zalmblokjes",
+      "webshopId": 409252,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 5.19,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Gourmetmini's vis",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini varkenshaas",
+      "webshopId": 607370,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 150 g",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini runder chipolataworstje",
+      "webshopId": 425152,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": null,
+      "salesUnitSize": "7 stuks",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel sticky chicken Korean BBQ stijl",
+      "webshopId": 619337,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.8,
+      "salesUnitSize": "ca. 370 g",
+      "subCategory": "Kipvleugels",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini scharrel krokante kipburger",
+      "webshopId": 540556,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Gourmetmini's kip en gevogelte",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini cordon bleu",
+      "webshopId": 446322,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "6 stuks",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini varken chipolataworstje",
+      "webshopId": 403015,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "8 stuks",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini ultimate burger",
+      "webshopId": 470442,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 4.49,
+      "currentPrice": null,
+      "salesUnitSize": "6 stuks",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Biefstuk",
+      "webshopId": 139457,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 7.49,
+      "currentPrice": 3.74,
+      "salesUnitSize": "ca. 150 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Scharrel sticky chicken sweet en spicy",
+      "webshopId": 619336,
+      "bonusMechanism": "15% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.8,
+      "salesUnitSize": "ca. 370 g",
+      "subCategory": "Kipvleugels",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini scharrel kipshoarma",
+      "webshopId": 628368,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "180 g",
+      "subCategory": "Gourmetmini's kip en gevogelte",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Entrecôte",
+      "webshopId": 143094,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 14.49,
+      "currentPrice": 7.24,
+      "salesUnitSize": "ca. 320 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Black angus carpaccio",
+      "webshopId": 602926,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 3.49,
+      "salesUnitSize": "160 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Scharrel kiprollade licht gekruid",
+      "webshopId": 470431,
+      "bonusMechanism": "BONUS",
+      "priceBeforeBonus": null,
+      "currentPrice": 7.19,
+      "salesUnitSize": "600 g",
+      "subCategory": "Luxe kip en gevogelte vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Ultimate wagyu beefburger",
+      "webshopId": 551140,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 1.99,
+      "salesUnitSize": "130 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini scharrel kipburgers gekruid",
+      "webshopId": 565727,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Gourmetmini's kip en gevogelte",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Runderdiamanthaas",
+      "webshopId": 593815,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 9.49,
+      "currentPrice": 4.74,
+      "salesUnitSize": "ca. 220 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini ossenhaaspuntjes",
+      "webshopId": 602030,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 8.29,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 150 g",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini gehaktschnitzel",
+      "webshopId": 602108,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini wagyu biefstuk",
+      "webshopId": 602025,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 8.29,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 150 g",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini kaasschnitzeltjes black garlic",
+      "webshopId": 628339,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "160 g",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Ribeye",
+      "webshopId": 133174,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 17.99,
+      "currentPrice": 8.99,
+      "salesUnitSize": "ca. 360 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Wagyu gehakt",
+      "webshopId": 621981,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": 3.49,
+      "salesUnitSize": "300 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Konijnenbout",
+      "webshopId": 189539,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 13.79,
+      "currentPrice": 10.34,
+      "salesUnitSize": "ca. 450 g",
+      "subCategory": "Wildvlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini pangasiusreepjes",
+      "webshopId": 510278,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Gourmetmini's vis",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini Scharrel kipfrietjes kaas",
+      "webshopId": 583851,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.79,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Gourmetmini's kip en gevogelte",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Terra mini biologisch groenteburgertjes",
+      "webshopId": 602166,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Ultimate beefburger",
+      "webshopId": 441916,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": 1.74,
+      "salesUnitSize": "150 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Terra mini hamburgertjes sweet onion",
+      "webshopId": 628335,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini diamanthaas",
+      "webshopId": 602024,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 150 g",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Terra mini falafel burgertjes",
+      "webshopId": 602167,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.79,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini garnalen thaise stijl",
+      "webshopId": 602130,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.69,
+      "currentPrice": null,
+      "salesUnitSize": "120 g",
+      "subCategory": "Gourmetmini's vis",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini hertenbiefstuk",
+      "webshopId": 602028,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 150 g",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Terra mini krokante champignonburgertjes",
+      "webshopId": 602170,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "160 g",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini grote garnalen truffelsmaak",
+      "webshopId": 583848,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "115 g",
+      "subCategory": "Gourmetmini's vis",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Fazantborstfilet",
+      "webshopId": 232235,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 6.59,
+      "currentPrice": 4.94,
+      "salesUnitSize": "ca. 200 g",
+      "subCategory": "Eend, fazant",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Hazenrugfilet",
+      "webshopId": 166284,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 11.0,
+      "currentPrice": 8.25,
+      "salesUnitSize": "ca. 220 g",
+      "subCategory": "Wildvlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Wagyu rump steak",
+      "webshopId": 610020,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 13.99,
+      "currentPrice": 6.99,
+      "salesUnitSize": "ca. 250 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Wagyu bavette",
+      "webshopId": 612598,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 29.99,
+      "currentPrice": 14.99,
+      "salesUnitSize": "ca. 500 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Reebiefstuk",
+      "webshopId": 232236,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 14.39,
+      "currentPrice": 10.79,
+      "salesUnitSize": "ca. 240 g",
+      "subCategory": "Wildvlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Runder ribeye graangevoerd",
+      "webshopId": 574679,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 29.99,
+      "currentPrice": 14.99,
+      "salesUnitSize": "ca. 500 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Runder bavette steak",
+      "webshopId": 619309,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 9.99,
+      "currentPrice": 4.99,
+      "salesUnitSize": "ca. 200 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Runder entrecôte",
+      "webshopId": 626988,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 24.99,
+      "currentPrice": 12.49,
+      "salesUnitSize": "ca. 500 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Bavette graangevoerd",
+      "webshopId": 584993,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 49.99,
+      "currentPrice": 24.99,
+      "salesUnitSize": "ca. 1000 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Terra tempeh Aziatische stijl",
+      "webshopId": 602169,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 0.99,
+      "currentPrice": null,
+      "salesUnitSize": "160 g",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Côte du boeuf",
+      "webshopId": 574669,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 44.99,
+      "currentPrice": 22.49,
+      "salesUnitSize": "ca. 1000 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Runder picanha graangevoerd",
+      "webshopId": 574677,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 50.0,
+      "currentPrice": 25.0,
+      "salesUnitSize": "ca. 1100 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Runder ossenhaas",
+      "webshopId": 574681,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 104.99,
+      "currentPrice": 52.49,
+      "salesUnitSize": "ca. 1500 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Chateau briand",
+      "webshopId": 612601,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 64.99,
+      "currentPrice": 32.49,
+      "salesUnitSize": "ca. 650 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Bavette",
+      "webshopId": 571286,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 29.99,
+      "currentPrice": 14.99,
+      "salesUnitSize": "ca. 700 g",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Gourmet pakket kinderen",
+      "webshopId": 630668,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 10.97,
+      "currentPrice": 6.98,
+      "salesUnitSize": "per pakket",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Kerst gourmet pakket rund",
+      "webshopId": 630669,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 23.76,
+      "currentPrice": 11.88,
+      "salesUnitSize": "per pakket",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Kerst gourmet pakket varken",
+      "webshopId": 630670,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 11.56,
+      "currentPrice": 5.78,
+      "salesUnitSize": "per pakket",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini hamburger 3-pack",
+      "webshopId": 630708,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 11.97,
+      "currentPrice": 7.98,
+      "salesUnitSize": "3 stuks",
+      "subCategory": "Gourmetmini's vlees",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Runder shortribs",
+      "webshopId": 574680,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 89.99,
+      "currentPrice": 44.99,
+      "salesUnitSize": "ca. 1500 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Runder tritip graangevoerd",
+      "webshopId": 574686,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 39.99,
+      "currentPrice": 19.99,
+      "salesUnitSize": "ca. 1000 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Tomahawk",
+      "webshopId": 574701,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 53.99,
+      "currentPrice": 26.99,
+      "salesUnitSize": "ca. 1200 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Wagyu ribeye",
+      "webshopId": 602928,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 67.5,
+      "currentPrice": 33.75,
+      "salesUnitSize": "ca. 450 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Kerst gourmet pakket kip",
+      "webshopId": 630690,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 13.06,
+      "currentPrice": 6.53,
+      "salesUnitSize": "per pakket",
+      "subCategory": "Gourmetmini's kip en gevogelte",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini garnalenspies",
+      "webshopId": 510346,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.69,
+      "currentPrice": null,
+      "salesUnitSize": "105 g",
+      "subCategory": "Gourmetmini's vis",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Wagyu Entrecote",
+      "webshopId": 602929,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 67.5,
+      "currentPrice": 33.75,
+      "salesUnitSize": "ca. 450 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent T-Bone steak",
+      "webshopId": 612599,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 44.99,
+      "currentPrice": 22.49,
+      "salesUnitSize": "ca. 750 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Wagyu ossobucco",
+      "webshopId": 626984,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 29.99,
+      "currentPrice": 14.99,
+      "salesUnitSize": "ca. 600 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Biefstuk whiskey-peperroomsaus en bimi",
+      "webshopId": 630664,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 13.66,
+      "currentPrice": 9.91,
+      "salesUnitSize": "per pakket",
+      "subCategory": "Luxe rundvlees vers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Kerst gourmet pakket vega(n)",
+      "webshopId": 630693,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 8.06,
+      "currentPrice": 4.03,
+      "salesUnitSize": "per pakket",
+      "subCategory": "Gourmetmini's vega",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Wagyu runderwangen",
+      "webshopId": 630749,
+      "bonusMechanism": "50% korting",
+      "priceBeforeBonus": 39.59,
+      "currentPrice": 19.79,
+      "salesUnitSize": "ca. 900 g",
+      "subCategory": "Luxe rundvlees vriesvers",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Scharrel kip kerststerren en bomen",
+      "webshopId": 170960,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.49,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Gourmetmini's kip en gevogelte",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Mini zalmspies",
+      "webshopId": 510345,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 5.29,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Gourmetmini's vis",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Pasteitjes met Kalfs truffel ragout",
+      "webshopId": 604421,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 9.48,
+      "currentPrice": 9.11,
+      "salesUnitSize": "per pakket",
+      "subCategory": "Ragout",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Pasteitjes met bospaddenstoelen ragout",
+      "webshopId": 604423,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 8.98,
+      "currentPrice": 8.68,
+      "salesUnitSize": "per pakket",
+      "subCategory": "Ragout",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Excellent Kerst gourmet pakket vis",
+      "webshopId": 630674,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 15.56,
+      "currentPrice": 7.78,
+      "salesUnitSize": "per pakket",
+      "subCategory": "Gourmetmini's vis",
+      "categorie": "Vlees"
+    },
+    {
+      "title": "AH Spruitjes",
+      "webshopId": 4095,
+      "bonusMechanism": "VOOR 0.99",
+      "priceBeforeBonus": 1.49,
+      "currentPrice": 0.99,
+      "salesUnitSize": "500 g",
+      "subCategory": "Spruitjes",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Witlof",
+      "webshopId": 238834,
+      "bonusMechanism": "VOOR 1.49",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": 1.49,
+      "salesUnitSize": "4 stuks",
+      "subCategory": "Witlof en roodlof",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Biologisch Snoepgroente tomaat",
+      "webshopId": 502389,
+      "bonusMechanism": "2 voor 4.99",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": null,
+      "salesUnitSize": "400 g",
+      "subCategory": "Snoepgroente",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Biologisch Trostomaten",
+      "webshopId": 389076,
+      "bonusMechanism": "2 voor 4.99",
+      "priceBeforeBonus": 2.89,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Tomaten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Biologisch Cherrytomaten",
+      "webshopId": 67739,
+      "bonusMechanism": "2 voor 4.99",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Tomaten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Excellent Haricots verts",
+      "webshopId": 164108,
+      "bonusMechanism": "VOOR 2.99",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": 2.99,
+      "salesUnitSize": "350 g",
+      "subCategory": "Haricots verts",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Prei-kerrie soep verspakket",
+      "webshopId": 491171,
+      "bonusMechanism": "BONUS",
+      "priceBeforeBonus": null,
+      "currentPrice": 4.89,
+      "salesUnitSize": "6 pers | 35 min",
+      "subCategory": "Soeppakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Excellent Aardappel kerststerren",
+      "webshopId": 510317,
+      "bonusMechanism": "BONUS",
+      "priceBeforeBonus": null,
+      "currentPrice": 1.99,
+      "salesUnitSize": "600 g",
+      "subCategory": "Kerst aardappelen Excellent",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Excellent Regenboog wortelmix",
+      "webshopId": 226180,
+      "bonusMechanism": "BONUS",
+      "priceBeforeBonus": null,
+      "currentPrice": 2.99,
+      "salesUnitSize": "600 g",
+      "subCategory": "Kerst groente Excellent",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Excellent Geroosterde tomatensoep verspakket",
+      "webshopId": 567660,
+      "bonusMechanism": "BONUS",
+      "priceBeforeBonus": null,
+      "currentPrice": 4.99,
+      "salesUnitSize": "6 pers | 40 min",
+      "subCategory": "Kerst verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Mini Romanesco",
+      "webshopId": 604090,
+      "bonusMechanism": "3 voor 4.00",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": null,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Kerst groente Excellent",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Mini Paarse Bloemkool",
+      "webshopId": 603925,
+      "bonusMechanism": "3 voor 4.00",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": null,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Kerst groente Excellent",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Mini Bloemkool",
+      "webshopId": 603924,
+      "bonusMechanism": "3 voor 4.00",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": null,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Kerst groente Excellent",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Excellent Chantenay mini worteltjes",
+      "webshopId": 631288,
+      "bonusMechanism": "3 voor 4.00",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Kerst groente Excellent",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Mini spitskool",
+      "webshopId": 631289,
+      "bonusMechanism": "3 voor 4.00",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": null,
+      "salesUnitSize": "per stuk",
+      "subCategory": "Spitskool",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Excellent Mini prei",
+      "webshopId": 631290,
+      "bonusMechanism": "3 voor 4.00",
+      "priceBeforeBonus": 1.69,
+      "currentPrice": null,
+      "salesUnitSize": "4 stuks",
+      "subCategory": "Kerst groente Excellent",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "AH Excellent Basis voor vissoep pakket",
+      "webshopId": 631703,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 30.51,
+      "currentPrice": 28.01,
+      "salesUnitSize": "6 pers | 35 min",
+      "subCategory": "Kerst verspakketten",
+      "categorie": "Groente/aardappelen"
+    },
+    {
+      "title": "Galbani Mozzarella",
+      "webshopId": 123142,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 1.79,
+      "currentPrice": 1.34,
+      "salesUnitSize": "225 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Galbani Mozzarella mini",
+      "webshopId": 163826,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.89,
+      "currentPrice": 2.17,
+      "salesUnitSize": "260 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Galbani Mozzarella maxi",
+      "webshopId": 168583,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": 2.24,
+      "salesUnitSize": "385 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Biologisch Buffelmozzarella 52+",
+      "webshopId": 238912,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.79,
+      "currentPrice": null,
+      "salesUnitSize": "280 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Parmigiano reggiano",
+      "webshopId": 163822,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 6.39,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 165 g",
+      "subCategory": "Parmezaanse kaas, grano padano, pecorino",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Remia Satésaus kant & klaar",
+      "webshopId": 485545,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "325 g",
+      "subCategory": "Satésaus",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Biologisch Parmigiano reggiano",
+      "webshopId": 238913,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 6.59,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 145 g",
+      "subCategory": "Parmezaanse kaas, grano padano, pecorino",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Quiche kip pesto spinazie",
+      "webshopId": 465735,
+      "bonusMechanism": "2 voor 5.99",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Quiches",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Remia Satésaus kant en klaar",
+      "webshopId": 485544,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.49,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Satésaus",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Galbani Burrata",
+      "webshopId": 462714,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.95,
+      "currentPrice": 2.96,
+      "salesUnitSize": "285 g",
+      "subCategory": "Burrata",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Pecorino romano",
+      "webshopId": 163821,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 6.99,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 190 g",
+      "subCategory": "Parmezaanse kaas, grano padano, pecorino",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Quiche spinazie geitenkaas",
+      "webshopId": 474117,
+      "bonusMechanism": "2 voor 5.99",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Quiches",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Galbani Mozzarella bufala",
+      "webshopId": 186787,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": 2.47,
+      "salesUnitSize": "235 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Excellent Biologische kalamata olijven met pit 2pk",
+      "webshopId": 621563,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 6.98,
+      "currentPrice": 4.99,
+      "salesUnitSize": "2 stuks",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Galbani Mozzarella latte di bufala mini",
+      "webshopId": 518702,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.95,
+      "currentPrice": 2.96,
+      "salesUnitSize": "245 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Zanetti Burrata Italiana bio",
+      "webshopId": 516376,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "260 g",
+      "subCategory": "Burrata",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Excellent Nocellara rozemarijn peper olijven 2-pck",
+      "webshopId": 621488,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 6.58,
+      "currentPrice": 4.99,
+      "salesUnitSize": "2 stuks",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Quiche zalm spinazie",
+      "webshopId": 577109,
+      "bonusMechanism": "2 voor 5.99",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "300 g",
+      "subCategory": "Quiches",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Excellent Mediterrane olijfmix met knoflook 2-pack",
+      "webshopId": 621615,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 6.58,
+      "currentPrice": 4.99,
+      "salesUnitSize": "2 stuks",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Fernandes Cherry bouquet",
+      "webshopId": 466975,
+      "bonusMechanism": "2 voor 4.49",
+      "priceBeforeBonus": 3.05,
+      "currentPrice": null,
+      "salesUnitSize": "1,5 l",
+      "subCategory": "Surinaams, Antiliaans fris",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Zanetti Stracciatella di burrata",
+      "webshopId": 540350,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": null,
+      "salesUnitSize": "150 g",
+      "subCategory": "Burrata",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Fernandes Green punch",
+      "webshopId": 466977,
+      "bonusMechanism": "2 voor 4.49",
+      "priceBeforeBonus": 3.05,
+      "currentPrice": null,
+      "salesUnitSize": "1,5 l",
+      "subCategory": "Surinaams, Antiliaans fris",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Remia Satésaus kant & klaar",
+      "webshopId": 485547,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.89,
+      "currentPrice": null,
+      "salesUnitSize": "540 g",
+      "subCategory": "Satésaus",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Galbani Mini burrata",
+      "webshopId": 575923,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.15,
+      "currentPrice": 3.11,
+      "salesUnitSize": "180 g",
+      "subCategory": "Burrata",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Galbani Di latte di bufala maxi",
+      "webshopId": 457607,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.89,
+      "currentPrice": 3.67,
+      "salesUnitSize": "380 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Biologisch Mini buffelmozzarella",
+      "webshopId": 550417,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 3.39,
+      "currentPrice": null,
+      "salesUnitSize": "280 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Galbani Stracciatella",
+      "webshopId": 613384,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.55,
+      "currentPrice": 2.66,
+      "salesUnitSize": "140 g",
+      "subCategory": "Burrata",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Zanetti Burrata",
+      "webshopId": 238951,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 4.29,
+      "currentPrice": null,
+      "salesUnitSize": "285 g",
+      "subCategory": "Burrata",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Zanetti Mozzarella di bufala campana",
+      "webshopId": 132259,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 3.69,
+      "currentPrice": null,
+      "salesUnitSize": "280 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Fernandes Super pineapple",
+      "webshopId": 466976,
+      "bonusMechanism": "2 voor 4.49",
+      "priceBeforeBonus": 3.05,
+      "currentPrice": null,
+      "salesUnitSize": "1,5 l",
+      "subCategory": "Surinaams, Antiliaans fris",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Fernandes Cherry bouquet zero sugar",
+      "webshopId": 544484,
+      "bonusMechanism": "2 voor 4.49",
+      "priceBeforeBonus": 3.05,
+      "currentPrice": null,
+      "salesUnitSize": "1,5 l",
+      "subCategory": "Surinaams, Antiliaans fris",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Remia Satésaus zero added sugar kant & klaar",
+      "webshopId": 596161,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "325 g",
+      "subCategory": "Satésaus",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Remia Pinda tafelsaus",
+      "webshopId": 607563,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Satésaus",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Excellent Bella di Cerignola olijven 2-pack",
+      "webshopId": 621560,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 6.58,
+      "currentPrice": 4.99,
+      "salesUnitSize": "2 stuks",
+      "subCategory": "Verse olijven",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Excellent Parmigiano reggiano montagna 32+",
+      "webshopId": 550407,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 7.79,
+      "currentPrice": null,
+      "salesUnitSize": "200 g",
+      "subCategory": "Parmezaanse kaas, grano padano, pecorino",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Zanetti Mozzarella di bufala campana",
+      "webshopId": 384976,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "AH Grana padano 32+",
+      "webshopId": 104406,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 6.69,
+      "currentPrice": null,
+      "salesUnitSize": "ca. 190 g",
+      "subCategory": "Parmezaanse kaas, grano padano, pecorino",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Zanetti Burrata con latte di bufala",
+      "webshopId": 437504,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 g",
+      "subCategory": "Burrata",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Remia Satésaus hot kant en klaar",
+      "webshopId": 485546,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "325 g",
+      "subCategory": "Satésaus",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Zanetti Mini burratine",
+      "webshopId": 474824,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": null,
+      "salesUnitSize": "370 g",
+      "subCategory": "Mozzarella",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Remia Satésaus kant en klaar",
+      "webshopId": 457214,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 4.39,
+      "currentPrice": null,
+      "salesUnitSize": "850 g",
+      "subCategory": "Satésaus",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Zanetti Burrata truffel",
+      "webshopId": 492765,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 4.69,
+      "currentPrice": null,
+      "salesUnitSize": "260 g",
+      "subCategory": "Burrata",
+      "categorie": "Pasta/rijst/wereldkeuken"
+    },
+    {
+      "title": "Campina Echte slagroom",
+      "webshopId": 2455,
+      "bonusMechanism": "VOOR 1.49",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": 1.49,
+      "salesUnitSize": "250 g",
+      "subCategory": "Slagroom",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Magere milde kwark naturel voordeelpak",
+      "webshopId": 429777,
+      "bonusMechanism": "VOOR 2.75",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": 2.75,
+      "salesUnitSize": "1 kg",
+      "subCategory": "Magere kwark",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina High protein Greek yoghurt 1,5% fat",
+      "webshopId": 585849,
+      "bonusMechanism": "VOOR 2.75",
+      "priceBeforeBonus": 3.79,
+      "currentPrice": 2.75,
+      "salesUnitSize": "1 kg",
+      "subCategory": "Griekse yoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Blue Band Vloeibaar voordeelpak",
+      "webshopId": 607360,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": 2.62,
+      "salesUnitSize": "0,7 l",
+      "subCategory": "Bak- en braadboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Yoghurt Griekse stijl 2%",
+      "webshopId": 498204,
+      "bonusMechanism": "VOOR 2.75",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": 2.75,
+      "salesUnitSize": "1 kg",
+      "subCategory": "Griekse yoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Griekse stijl yoghurt",
+      "webshopId": 469187,
+      "bonusMechanism": "VOOR 2.75",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": 2.75,
+      "salesUnitSize": "1 kg",
+      "subCategory": "Griekse yoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Croma Bakken en braden voordeelfles",
+      "webshopId": 214660,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.99,
+      "currentPrice": 3.74,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Bak- en braadboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Croma Bakken en braden",
+      "webshopId": 214658,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.95,
+      "currentPrice": 2.96,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Bak- en braadboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Blue Band Vloeibaar",
+      "webshopId": 607359,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": 2.02,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Bak- en braadboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina High protein Greek yoghurt 5% fat",
+      "webshopId": 585851,
+      "bonusMechanism": "VOOR 2.75",
+      "priceBeforeBonus": 3.89,
+      "currentPrice": 2.75,
+      "salesUnitSize": "1 kg",
+      "subCategory": "Griekse yoghurt",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Magere milde kwark vanille voordeelpak",
+      "webshopId": 555453,
+      "bonusMechanism": "VOOR 2.75",
+      "priceBeforeBonus": 3.79,
+      "currentPrice": 2.75,
+      "salesUnitSize": "1 kg",
+      "subCategory": "Kwark met smaak",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Campina Volle kwark naturel voordeelpak",
+      "webshopId": 498201,
+      "bonusMechanism": "VOOR 2.75",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 2.75,
+      "salesUnitSize": "1 kg",
+      "subCategory": "Volle kwark",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "AH Terra Plantaardige filet americain",
+      "webshopId": 577300,
+      "bonusMechanism": "10% korting",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": 1.97,
+      "salesUnitSize": "150 g",
+      "subCategory": "Plantaardige vleeswaren",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Bertolli Vloeibaar",
+      "webshopId": 214657,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 3.99,
+      "currentPrice": 2.99,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Plantaardig bakalternatief",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Croma Bakken en braden met olijfolie",
+      "webshopId": 214659,
+      "bonusMechanism": "25% korting",
+      "priceBeforeBonus": 4.49,
+      "currentPrice": 3.37,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Bak- en braadboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "AH Kruidenboter",
+      "webshopId": 231699,
+      "bonusMechanism": "2 + 1 gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "100 g",
+      "subCategory": "Kruidenboter",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "AH Excellent Gezouten karamel roomijs",
+      "webshopId": 625393,
+      "bonusMechanism": "3 voor 3.00",
+      "priceBeforeBonus": 1.39,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Roomijs pints",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "AH Terra Plantaardige filet americain peper",
+      "webshopId": 577301,
+      "bonusMechanism": "10% korting",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": 1.97,
+      "salesUnitSize": "150 g",
+      "subCategory": "Plantaardige vleeswaren",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "AH Excellent Appeltaart roomijs",
+      "webshopId": 625391,
+      "bonusMechanism": "3 voor 3.00",
+      "priceBeforeBonus": 1.39,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Roomijs pints",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "AH Excellent Stroopwafel roomijs",
+      "webshopId": 625392,
+      "bonusMechanism": "3 voor 3.00",
+      "priceBeforeBonus": 1.39,
+      "currentPrice": null,
+      "salesUnitSize": "70 g",
+      "subCategory": "Room handijs",
+      "categorie": "Zuivel/eieren"
+    },
+    {
+      "title": "Remia Friteslijn",
+      "webshopId": 194759,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "350 ml",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Mayonaise extra romig",
+      "webshopId": 166519,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.55,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Verse soep tomaat",
+      "webshopId": 561686,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Fritessaus classic",
+      "webshopId": 166523,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Curry saus",
+      "webshopId": 166522,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Currysaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Verse soep tomaat crème",
+      "webshopId": 597803,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Fritessaus zero sugar",
+      "webshopId": 493044,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.25,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Friteslijn American",
+      "webshopId": 628284,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.25,
+      "currentPrice": null,
+      "salesUnitSize": "350 ml",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Turkse knoflooksaus",
+      "webshopId": 194767,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "265 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Fritessaus classic XL",
+      "webshopId": 199161,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.39,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Mayolijn 100% plantaardig",
+      "webshopId": 437725,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.35,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Vegan mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Terra Verse soep pompoen",
+      "webshopId": 561685,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Mayolijn 100% plantaardig",
+      "webshopId": 467674,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.65,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Vegan mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Fritessaus American",
+      "webshopId": 189280,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.19,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Warme schenkjus vlees",
+      "webshopId": 188918,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.25,
+      "currentPrice": null,
+      "salesUnitSize": "175 ml",
+      "subCategory": "Jus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Turkse knoflooksaus",
+      "webshopId": 202509,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 4.35,
+      "currentPrice": null,
+      "salesUnitSize": "0,54 l",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Terra Verse soep linzen",
+      "webshopId": 578799,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Tomaten ketchup",
+      "webshopId": 166520,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Ketchup",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Friteslijn truffel",
+      "webshopId": 596159,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.89,
+      "currentPrice": null,
+      "salesUnitSize": "350 ml",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Friteslijn knoflook",
+      "webshopId": 596160,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "350 ml",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Verse soep Chinese tomaat",
+      "webshopId": 597804,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Verse soep Oosterse kip",
+      "webshopId": 561682,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Mad sauce Original french fries sauce",
+      "webshopId": 171401,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.65,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Fritessaus halfvol",
+      "webshopId": 199162,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.25,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Verse soep champignon crème",
+      "webshopId": 597797,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Terra Verse soep veggie boost paprika tomaat",
+      "webshopId": 561684,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Fritessaus classic",
+      "webshopId": 62101,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.19,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Curry saus zero added sugar",
+      "webshopId": 589869,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Currysaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Friteslijn sriracha",
+      "webshopId": 596158,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "350 ml",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Verse soep paprika zoete aardappel",
+      "webshopId": 597813,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Slasaus fris & romig",
+      "webshopId": 420252,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Slasaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Verse soep veggie boost met pompoen",
+      "webshopId": 576198,
+      "bonusMechanism": "2 voor 6.00",
+      "priceBeforeBonus": 3.59,
+      "currentPrice": null,
+      "salesUnitSize": "500 g",
+      "subCategory": "Verse soepen",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Tomaten ketchup zero added sugar",
+      "webshopId": 551371,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Ketchup",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Knoflooksaus",
+      "webshopId": 166521,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.39,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Red hot samurai sauce",
+      "webshopId": 558429,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.49,
+      "currentPrice": null,
+      "salesUnitSize": "0,55 l",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Fritessaus halfvol XL",
+      "webshopId": 199184,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.39,
+      "currentPrice": null,
+      "salesUnitSize": "1 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Mosterd honing dressing zero%",
+      "webshopId": 494430,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Honing-mosterd dressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Black Jack smokey bbq",
+      "webshopId": 223436,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 4.19,
+      "currentPrice": null,
+      "salesUnitSize": "450 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Salata magere yoghurt dressing",
+      "webshopId": 551384,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": null,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Yoghurtdressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Thaise sriracha mayo",
+      "webshopId": 516327,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.55,
+      "currentPrice": null,
+      "salesUnitSize": "265 ml",
+      "subCategory": "Sriracha mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Noorse mosterd dille saus",
+      "webshopId": 202516,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.09,
+      "currentPrice": null,
+      "salesUnitSize": "265 ml",
+      "subCategory": "Mosterd",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Salata fijne kruiden dressing",
+      "webshopId": 551385,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": null,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Sladressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Fritessaus zacht & romig",
+      "webshopId": 519375,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.95,
+      "currentPrice": null,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "AH Excellent Oude kaas truffel 2-pack",
+      "webshopId": 622395,
+      "bonusMechanism": null,
+      "priceBeforeBonus": 6.58,
+      "currentPrice": 4.99,
+      "salesUnitSize": "2 stuks",
+      "subCategory": "Dipsaus (vers)",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Salata honing mosterd dressing",
+      "webshopId": 551375,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": null,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Honing-mosterd dressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Salata mosterd honing dressing",
+      "webshopId": 216012,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.89,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Honing-mosterd dressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Mayonaise vol & romig",
+      "webshopId": 596145,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.35,
+      "currentPrice": null,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Mayonaise naar Vlaams recept",
+      "webshopId": 571931,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.69,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Turkse shoarmasaus",
+      "webshopId": 194769,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "265 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Curry saus pittig gekruid",
+      "webshopId": 239726,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.79,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Currysaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Knoflook tafelsaus",
+      "webshopId": 607556,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Slasaus halfvol",
+      "webshopId": 571935,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Slasaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Spicy Andalouse sauce",
+      "webshopId": 558430,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "0,55 l",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Fresh garlic sauce",
+      "webshopId": 558427,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "0,55 l",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Salata caesar dressing",
+      "webshopId": 384750,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Caesar dressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Like! mayo 100% plantaardig",
+      "webshopId": 444052,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.99,
+      "currentPrice": null,
+      "salesUnitSize": "350 ml",
+      "subCategory": "Vegan mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Salata zero% naturel dressing",
+      "webshopId": 457481,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.15,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Sladressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Salata dressing naturel",
+      "webshopId": 551383,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": null,
+      "salesUnitSize": "450 ml",
+      "subCategory": "Sladressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Chili tafelsaus",
+      "webshopId": 607559,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Chilisaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Mayonaise",
+      "webshopId": 613962,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.79,
+      "currentPrice": null,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Sweet dalton smokey bbq honey",
+      "webshopId": 223437,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 4.19,
+      "currentPrice": null,
+      "salesUnitSize": "450 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Cocktail tafelsaus",
+      "webshopId": 607557,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Cocktailsaus en whiskeysaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Gevulde paprikasaus",
+      "webshopId": 384746,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.55,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Salata ranch dressing",
+      "webshopId": 437505,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.99,
+      "currentPrice": null,
+      "salesUnitSize": "250 ml",
+      "subCategory": "Sladressing",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Fritessaus classic",
+      "webshopId": 516672,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 1.79,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Schotse cocktailsaus",
+      "webshopId": 223426,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "265 g",
+      "subCategory": "Cocktailsaus en whiskeysaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Barbecue tafelsaus",
+      "webshopId": 607562,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Shoarma tafelsaus",
+      "webshopId": 607560,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Fritessaus halfvol",
+      "webshopId": 519397,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.95,
+      "currentPrice": null,
+      "salesUnitSize": "0,75 l",
+      "subCategory": "Fritessaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Burger tafelsaus",
+      "webshopId": 607564,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Cocktailsaus en whiskeysaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Remia Ravigote tafelsaus",
+      "webshopId": 607561,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.29,
+      "currentPrice": null,
+      "salesUnitSize": "300 ml",
+      "subCategory": "Ravigottesaus, tartare saus, remoulade",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Griekse knoflooksaus",
+      "webshopId": 202512,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "265 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Sweet & spicy bang bang sauce",
+      "webshopId": 589854,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "0,55 l",
+      "subCategory": "BBQ saus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Slasaus zero 0% toegevoegde suikers",
+      "webshopId": 596162,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.09,
+      "currentPrice": null,
+      "salesUnitSize": "0,5 l",
+      "subCategory": "Slasaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Thaise sriracha mayo",
+      "webshopId": 613961,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 4.35,
+      "currentPrice": null,
+      "salesUnitSize": "0,54 l",
+      "subCategory": "Sriracha mayonaise",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Thaise sriracha saus",
+      "webshopId": 454148,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "265 ml",
+      "subCategory": "Sriracha",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Turkse knoflooksaus hot",
+      "webshopId": 474857,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "265 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Yildriz Knoflook Turkse kebab",
+      "webshopId": 551386,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 2.59,
+      "currentPrice": null,
+      "salesUnitSize": "265 ml",
+      "subCategory": "Knoflooksaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    },
+    {
+      "title": "Gouda's Glorie Sweet onion sauce",
+      "webshopId": 571937,
+      "bonusMechanism": "1 + 1 gratis",
+      "priceBeforeBonus": 3.29,
+      "currentPrice": null,
+      "salesUnitSize": "0,55 l",
+      "subCategory": "Slasaus",
+      "categorie": "Soepen/sauzen/kruiden/olie"
+    }
+  ]
+}

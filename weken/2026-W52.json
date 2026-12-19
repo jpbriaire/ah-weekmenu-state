@@ -1,0 +1,403 @@
+{
+  "jaar": 2026,
+  "week": 52,
+  "van": "2026-12-21",
+  "tot": "2026-12-25",
+  "bron": "bonus",
+  "kop_opmerking": "Let op: vrijdag is 1e Kerstdag. Dit is een simpel avondmaal voor als dat die avond uitkomt.",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-12-21",
+      "gerecht": "Ketjap kip met rijst en komkommer-atjar",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel kipfilet blokjes",
+      "eiwit_kosten": 7.85,
+      "bijgerecht": "rijst",
+      "bijgerecht_type": "rijst",
+      "tijd_min": 25,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1200483/ketjap-kip-met-rijst-en-komkommer-atjar",
+      "bonus": [],
+      "boodschappen": [
+        {
+          "item": "Kipfilet blokjes",
+          "hoeveelheid": "600 g",
+          "afdeling": "Vlees en vega",
+          "webshopId": 531835
+        },
+        {
+          "item": "Witte rijst",
+          "hoeveelheid": "400 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "webshopId": 421641
+        },
+        {
+          "item": "Ketjap manis",
+          "hoeveelheid": "1 fles",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 388293
+        },
+        {
+          "item": "Atjar tjampoer",
+          "hoeveelheid": "1 pot",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 577745
+        },
+        {
+          "item": "Sambal oelek",
+          "hoeveelheid": "1 potje",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 450146
+        },
+        {
+          "item": "Komkommer",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "webshopId": 54074
+        },
+        {
+          "item": "Sjalot",
+          "hoeveelheid": "2 stuks",
+          "afdeling": "Groente en fruit",
+          "webshopId": 525846
+        },
+        {
+          "item": "Knoflook",
+          "hoeveelheid": "2 tenen",
+          "afdeling": "Kruiden en overig",
+          "webshopId": 4160
+        },
+        {
+          "item": "Gember",
+          "hoeveelheid": "stukje",
+          "afdeling": "Kruiden en overig",
+          "webshopId": 104818,
+          "product_titel": "AH Biologisch Gember"
+        },
+        {
+          "item": "Olijfolie",
+          "hoeveelheid": "scheutje",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 58055
+        }
+      ]
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-12-22",
+      "gerecht": "Wraps met ijsbergsla en varkenshaasreepjes",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH Varkenshaas",
+      "eiwit_kosten": 6.49,
+      "bijgerecht": "wrap",
+      "bijgerecht_type": "wrap",
+      "tijd_min": 20,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R824452/wraps-met-ijsbergsla",
+      "bonus": [],
+      "boodschappen": [
+        {
+          "item": "Varkenshaas",
+          "hoeveelheid": "ca. 480 g",
+          "afdeling": "Vlees en vega",
+          "webshopId": 232208
+        },
+        {
+          "item": "Tortilla wraps",
+          "hoeveelheid": "1 pak (8 stuks)",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "webshopId": 136836
+        },
+        {
+          "item": "IJsbergsla",
+          "hoeveelheid": "1 zak",
+          "afdeling": "Groente en fruit",
+          "webshopId": 129684
+        },
+        {
+          "item": "Tomaten",
+          "hoeveelheid": "4 stuks",
+          "afdeling": "Groente en fruit",
+          "webshopId": 4088
+        },
+        {
+          "item": "Zure room",
+          "hoeveelheid": "1 bakje",
+          "afdeling": "Zuivel en eieren",
+          "webshopId": 3869
+        },
+        {
+          "item": "Limoen",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "webshopId": 231211
+        },
+        {
+          "item": "Paprikapoeder",
+          "hoeveelheid": "1 potje",
+          "afdeling": "Kruiden en overig",
+          "webshopId": 197977
+        },
+        {
+          "item": "Gemalen komijn",
+          "hoeveelheid": "1 potje",
+          "afdeling": "Kruiden en overig",
+          "zoekterm": "AH gemalen komijn",
+          "webshopId": 570443,
+          "product_titel": "AH Komijn gemalen"
+        },
+        {
+          "item": "Olijfolie",
+          "hoeveelheid": "scheutje",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 58055
+        }
+      ]
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-12-23",
+      "gerecht": "Spaghetti 'bolognese' met linzen",
+      "eiwit_type": "vega",
+      "eiwit_product": "AH Terra Linzen",
+      "eiwit_kosten": 0.99,
+      "bijgerecht": "spaghetti",
+      "bijgerecht_type": "pasta",
+      "tijd_min": 40,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1200910/spaghetti-bolognese-met-linzen",
+      "bonus": [
+        {
+          "titel": "AH Parmigiano reggiano",
+          "webshopId": 163822,
+          "deal": "2 + 1 gratis",
+          "prijs": 6.39,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Linzen",
+          "hoeveelheid": "400 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "webshopId": 167872
+        },
+        {
+          "item": "Spaghetti",
+          "hoeveelheid": "500 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "webshopId": 62028
+        },
+        {
+          "item": "Tomatenblokjes",
+          "hoeveelheid": "2 blikken",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 30851
+        },
+        {
+          "item": "Tomatenpuree",
+          "hoeveelheid": "1 tube",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 3527
+        },
+        {
+          "item": "Ui",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "webshopId": 525847
+        },
+        {
+          "item": "Worteltjes",
+          "hoeveelheid": "2 stuks",
+          "afdeling": "Groente en fruit",
+          "webshopId": 39144
+        },
+        {
+          "item": "Bleekselderij",
+          "hoeveelheid": "2 stengels",
+          "afdeling": "Groente en fruit",
+          "webshopId": 4178
+        },
+        {
+          "item": "Knoflook",
+          "hoeveelheid": "2 tenen",
+          "afdeling": "Kruiden en overig",
+          "webshopId": 4160
+        },
+        {
+          "item": "Italiaanse kruiden",
+          "hoeveelheid": "1 potje",
+          "afdeling": "Kruiden en overig",
+          "webshopId": 238967
+        },
+        {
+          "item": "Parmigiano reggiano",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Zuivel en eieren",
+          "bonus": true,
+          "webshopId": 163822
+        },
+        {
+          "item": "Olijfolie",
+          "hoeveelheid": "scheutje",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 58055
+        }
+      ]
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-12-24",
+      "gerecht": "Taco's met gehakt, kidneybonen en guacamole",
+      "eiwit_type": "gehakt",
+      "eiwit_product": "AH Rundergehakt",
+      "eiwit_kosten": 5.29,
+      "bijgerecht": "taco schelpen",
+      "bijgerecht_type": "wrap",
+      "tijd_min": 25,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1190886/tacos-met-gehakt-kidneybonen-en-guacamole",
+      "bonus": [
+        {
+          "titel": "AH Biologisch Cherrytomaten",
+          "webshopId": 67739,
+          "deal": "2 voor 4.99",
+          "prijs": 2.99,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Rundergehakt",
+          "hoeveelheid": "500 g",
+          "afdeling": "Vlees en vega",
+          "webshopId": 4011
+        },
+        {
+          "item": "Taco schelpen",
+          "hoeveelheid": "1 doos",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "webshopId": 140638
+        },
+        {
+          "item": "Kidneybonen",
+          "hoeveelheid": "1 blik",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 30428
+        },
+        {
+          "item": "Taco kruidenmix",
+          "hoeveelheid": "1 zakje",
+          "afdeling": "Kruiden en overig",
+          "webshopId": 140615
+        },
+        {
+          "item": "Guacamole",
+          "hoeveelheid": "1 bakje",
+          "afdeling": "Houdbaar en sauzen",
+          "webshopId": 590094
+        },
+        {
+          "item": "Paprika",
+          "hoeveelheid": "2 stuks",
+          "afdeling": "Groente en fruit",
+          "webshopId": 629726
+        },
+        {
+          "item": "Cherrytomaten",
+          "hoeveelheid": "1 bakje",
+          "afdeling": "Groente en fruit",
+          "bonus": true,
+          "webshopId": 67739
+        },
+        {
+          "item": "IJsbergsla",
+          "hoeveelheid": "1 zak",
+          "afdeling": "Groente en fruit",
+          "webshopId": 129684
+        },
+        {
+          "item": "Geraspte kaas",
+          "hoeveelheid": "1 zakje",
+          "afdeling": "Zuivel en eieren",
+          "webshopId": 478232
+        },
+        {
+          "item": "Zure room",
+          "hoeveelheid": "1 bakje",
+          "afdeling": "Zuivel en eieren",
+          "webshopId": 3869
+        }
+      ]
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2026-12-25",
+      "gerecht": "Kipschnitzel met gebakken aardappelen en spruitjes",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel kipschnitzel",
+      "eiwit_kosten": 6.78,
+      "bijgerecht": "aardappelen",
+      "bijgerecht_type": "aardappel",
+      "tijd_min": 30,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1199341/kipschnitzel-met-gebakken-aardappelen-en-spruitjes",
+      "bonus": [
+        {
+          "titel": "AH Spruitjes",
+          "webshopId": 4095,
+          "deal": "VOOR 0.99",
+          "prijs": 0.99,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Kipschnitzel",
+          "hoeveelheid": "4 stuks",
+          "afdeling": "Vlees en vega",
+          "webshopId": 619803
+        },
+        {
+          "item": "Krieltjes",
+          "hoeveelheid": "1 kg",
+          "afdeling": "Groente en fruit",
+          "webshopId": 215683
+        },
+        {
+          "item": "Spruitjes",
+          "hoeveelheid": "1 zak",
+          "afdeling": "Groente en fruit",
+          "bonus": true,
+          "webshopId": 4095
+        },
+        {
+          "item": "Rode ui",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "webshopId": 490280
+        },
+        {
+          "item": "Kerriepoeder",
+          "hoeveelheid": "1 potje",
+          "afdeling": "Kruiden en overig",
+          "zoekterm": "AH kerrie gemalen",
+          "webshopId": 197972,
+          "product_titel": "AH Kerrie gemalen"
+        },
+        {
+          "item": "Roomboter",
+          "hoeveelheid": "1 pakje",
+          "afdeling": "Zuivel en eieren",
+          "zoekterm": "AH roomboter",
+          "webshopId": 127487,
+          "product_titel": "AH Roomboter ongezouten"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "Rundergehakt invriezen: koop gerust een groter pak dan nodig, de rest vries je gewoon in porties in voor een volgende keer.",
+    "Spruitjes zijn in de bonus: neem gelijk een zak extra mee, ze zijn ook lekker als restje bij de lunch.",
+    "Parmigiano reggiano 2+1 gratis: rasp een voorraad en bewaar de rest luchtdicht in de koelkast, hij blijft weken goed.",
+    "Varkenshaas zelf in reepjes snijden: scheelt in prijs ten opzichte van kant-en-klare reepjes.",
+    "Taco-restjes: over van de gehaktvulling? Lekker de volgende dag door een salade of op een broodje."
+  ],
+  "verzonden": "2026-12-19"
+}
