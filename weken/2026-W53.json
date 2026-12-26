@@ -1,0 +1,373 @@
+{
+  "jaar": 2026,
+  "week": 53,
+  "van": "2026-12-28",
+  "tot": "2027-01-01",
+  "bron": "bonus",
+  "dagen": [
+    {
+      "dag": "Maandag",
+      "datum": "2026-12-28",
+      "gerecht": "Zoetzure kip met noedels en roerbakgroente",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel kipfilet blokjes",
+      "eiwit_kosten": 8.38,
+      "bijgerecht": "eiernoedels en roerbakgroente",
+      "bijgerecht_type": "noedels",
+      "tijd_min": 20,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R1193641/zoetzure-kip-met-noedels-en-roerbakgroente",
+      "bonus": [
+        {
+          "titel": "AH Scharrel kipfilet blokjes",
+          "webshopId": 533080,
+          "deal": "voor 4.19",
+          "prijs": 4.19,
+          "aantal": 2
+        },
+        {
+          "titel": "AH Eiernoedels",
+          "webshopId": 597626,
+          "deal": "1 + 1 gratis",
+          "prijs": 2.79,
+          "aantal": 1
+        },
+        {
+          "titel": "AH Wokgroente Chinees kleinverpakking",
+          "webshopId": 67690,
+          "deal": "2 voor 2.49",
+          "prijs": 1.99,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Kipfilet blokjes",
+          "hoeveelheid": "600 g",
+          "afdeling": "Vlees en vega",
+          "bonus": true,
+          "webshopId": 533080
+        },
+        {
+          "item": "Eiernoedels",
+          "hoeveelheid": "250 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "bonus": true,
+          "webshopId": 597626
+        },
+        {
+          "item": "Wokgroente Chinees",
+          "hoeveelheid": "2 bakjes",
+          "afdeling": "Groente en fruit",
+          "bonus": true,
+          "webshopId": 67690
+        },
+        {
+          "item": "Ketjap manis",
+          "hoeveelheid": "4 el",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "AH ketjap manis",
+          "webshopId": 388293,
+          "product_titel": "AH Ketjap manis"
+        },
+        {
+          "item": "Rijstazijn",
+          "hoeveelheid": "2 el",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "AH rijstazijn",
+          "webshopId": 553418,
+          "product_titel": "AH Rijstazijn"
+        },
+        {
+          "item": "Gember",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "zoekterm": "AH gemberwortel vers"
+        }
+      ]
+    },
+    {
+      "dag": "Dinsdag",
+      "datum": "2026-12-29",
+      "gerecht": "Ketjap spareribs met reuzenbonensalade",
+      "eiwit_type": "varken",
+      "eiwit_product": "AH BBQ spareribs zoet",
+      "eiwit_kosten": 7.92,
+      "bijgerecht": "reuzenbonensalade met zoetzure ui",
+      "bijgerecht_type": "geen",
+      "tijd_min": 30,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R444892/ketjap-spareribs-met-reuzenbonensalade",
+      "bonus": [
+        {
+          "titel": "AH BBQ spareribs zoet",
+          "webshopId": 412503,
+          "deal": "100 gram voor 0.99",
+          "prijs": 0.99,
+          "aantal": 8
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Spareribs zoet",
+          "hoeveelheid": "ca. 800 g",
+          "afdeling": "Vlees en vega",
+          "bonus": true,
+          "webshopId": 412503
+        },
+        {
+          "item": "Reuzenbonen",
+          "hoeveelheid": "1 blik",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "AH grote witte bonen blik",
+          "webshopId": 159536,
+          "product_titel": "AH Terra Witte bonen"
+        },
+        {
+          "item": "Zoetzure Amsterdamse uitjes",
+          "hoeveelheid": "1 potje",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "zoetzure zilveruitjes",
+          "webshopId": 913,
+          "product_titel": "AH Zilveruitjes zoetzuur"
+        },
+        {
+          "item": "Gemengde sla",
+          "hoeveelheid": "1 zak",
+          "afdeling": "Groente en fruit",
+          "zoekterm": "AH gemengde sla",
+          "webshopId": 185200,
+          "product_titel": "AH Gemengde salade"
+        },
+        {
+          "item": "Citroen",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "zoekterm": "citroen",
+          "webshopId": 230708,
+          "product_titel": "AH Citroen"
+        }
+      ]
+    },
+    {
+      "dag": "Woensdag",
+      "datum": "2026-12-30",
+      "gerecht": "Ravioli met kaas en spinazie",
+      "eiwit_type": "vega",
+      "eiwit_product": "AH Verse ravioli 5 formaggio met gorgonzola",
+      "eiwit_kosten": 5.48,
+      "bijgerecht": "verse spinazie in romige gorgonzolasaus",
+      "bijgerecht_type": "pasta",
+      "tijd_min": 20,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R614978/ravioli-met-kaas-en-spinazie",
+      "bonus": [
+        {
+          "titel": "AH Verse ravioli 5 formaggio",
+          "webshopId": 142435,
+          "deal": "1 + 1 gratis",
+          "prijs": 2.49,
+          "aantal": 1
+        },
+        {
+          "titel": "AH Spinazie kleinverpakking",
+          "webshopId": 395948,
+          "deal": "2 voor 2.49",
+          "prijs": 1.89,
+          "aantal": 1
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Ravioli 5 formaggio",
+          "hoeveelheid": "500 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "bonus": true,
+          "webshopId": 142435
+        },
+        {
+          "item": "Verse spinazie",
+          "hoeveelheid": "450 g",
+          "afdeling": "Groente en fruit",
+          "bonus": true,
+          "webshopId": 395948
+        },
+        {
+          "item": "Gorgonzola",
+          "hoeveelheid": "150 g",
+          "afdeling": "Zuivel en eieren",
+          "zoekterm": "AH gorgonzola",
+          "webshopId": 567317,
+          "product_titel": "AH Gorgonzola 48+"
+        },
+        {
+          "item": "Rode ui",
+          "hoeveelheid": "2 stuks",
+          "afdeling": "Groente en fruit",
+          "zoekterm": "rode ui",
+          "webshopId": 490280,
+          "product_titel": "AH Rode uien"
+        },
+        {
+          "item": "Knoflook",
+          "hoeveelheid": "1 teen",
+          "afdeling": "Kruiden en overig",
+          "zoekterm": "knoflook",
+          "webshopId": 4160,
+          "product_titel": "AH Knoflook"
+        }
+      ]
+    },
+    {
+      "dag": "Donderdag",
+      "datum": "2026-12-31",
+      "gerecht": "Ovenschotel met gehakt en groente",
+      "eiwit_type": "gehakt",
+      "eiwit_product": "AH Gemengd gehakt",
+      "eiwit_label": "half-om-half",
+      "eiwit_kosten": 5.98,
+      "bijgerecht": "aardappelschijfjes en groente uit de oven, met kaas",
+      "bijgerecht_type": "aardappel",
+      "tijd_min": 35,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R640382/ovenschotel-met-gehakt-en-groente",
+      "bonus": [
+        {
+          "titel": "AH Gemengd gehakt",
+          "webshopId": 561333,
+          "deal": "voor 2.99",
+          "prijs": 2.99,
+          "aantal": 2
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Gemengd gehakt",
+          "hoeveelheid": "750 g",
+          "afdeling": "Vlees en vega",
+          "bonus": true,
+          "webshopId": 561333
+        },
+        {
+          "item": "Aardappelen",
+          "hoeveelheid": "750 g",
+          "afdeling": "Pasta, rijst en wereldkeuken",
+          "zoekterm": "AH kruimige aardappelen",
+          "webshopId": 123955,
+          "product_titel": "AH Kruimige aardappelen"
+        },
+        {
+          "item": "Gesneden groentemix",
+          "hoeveelheid": "400 g",
+          "afdeling": "Groente en fruit",
+          "zoekterm": "AH gesneden wortel prei mix"
+        },
+        {
+          "item": "Geraspte kaas",
+          "hoeveelheid": "150 g",
+          "afdeling": "Zuivel en eieren",
+          "zoekterm": "AH geraspte jonge belegen kaas",
+          "webshopId": 130834,
+          "product_titel": "AH Goudse jong belegen 30+ geraspt"
+        },
+        {
+          "item": "Ui",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "zoekterm": "ui",
+          "webshopId": 525847,
+          "product_titel": "AH Gele uien"
+        }
+      ]
+    },
+    {
+      "dag": "Vrijdag",
+      "datum": "2027-01-01",
+      "gerecht": "Kipkluifjes met sesam",
+      "eiwit_type": "kip",
+      "eiwit_product": "AH Scharrel kipkluifjes",
+      "eiwit_kosten": 5.98,
+      "bijgerecht": "komkommer-wortelsalade en broccoli",
+      "bijgerecht_type": "geen",
+      "tijd_min": 10,
+      "recept_url": "https://www.ah.nl/allerhande/recept/R-R517058/kipkluifjes-met-sesam",
+      "bonus": [
+        {
+          "titel": "AH Scharrel kipkluifjes",
+          "webshopId": 531883,
+          "deal": "1 euro korting",
+          "prijs": 2.99,
+          "aantal": 2
+        }
+      ],
+      "boodschappen": [
+        {
+          "item": "Kipkluifjes",
+          "hoeveelheid": "2 schalen",
+          "afdeling": "Vlees en vega",
+          "bonus": true,
+          "webshopId": 531883
+        },
+        {
+          "item": "Sojasaus",
+          "hoeveelheid": "3 el",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "AH sojasaus",
+          "webshopId": 496227,
+          "product_titel": "AH Sojasaus"
+        },
+        {
+          "item": "Honing",
+          "hoeveelheid": "2 el",
+          "afdeling": "Houdbaar en sauzen",
+          "zoekterm": "honing",
+          "webshopId": 479788,
+          "product_titel": "AH Honing"
+        },
+        {
+          "item": "Sesamzaad",
+          "hoeveelheid": "2 el",
+          "afdeling": "Kruiden en overig",
+          "zoekterm": "sesamzaad",
+          "webshopId": 164740,
+          "product_titel": "AH Sesamzaad"
+        },
+        {
+          "item": "Knoflook",
+          "hoeveelheid": "1 teen",
+          "afdeling": "Kruiden en overig",
+          "zoekterm": "knoflook",
+          "webshopId": 4160,
+          "product_titel": "AH Knoflook"
+        },
+        {
+          "item": "Komkommer",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "zoekterm": "komkommer",
+          "webshopId": 54074,
+          "product_titel": "AH Komkommer"
+        },
+        {
+          "item": "Winterpeen",
+          "hoeveelheid": "2 stuks",
+          "afdeling": "Groente en fruit",
+          "zoekterm": "winterpeen",
+          "webshopId": 4076,
+          "product_titel": "AH Winterpeen"
+        },
+        {
+          "item": "Broccoli",
+          "hoeveelheid": "1 stuk",
+          "afdeling": "Groente en fruit",
+          "zoekterm": "broccoli",
+          "webshopId": 395954,
+          "product_titel": "AH Broccoli"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    "Spareribs zijn extreem afgeprijsd: haal gerust een extra bak mee en vries de rest ongemarineerd in.",
+    "Gemengd gehakt is bijna 35% goedkoper: neem een extra pak mee en vries het plat in voor snel ontdooien.",
+    "Eiernoedels, wokgroente en ravioli zijn allemaal 1+1 gratis: pak er gelijk een extra van voor volgende week.",
+    "Donderdag is oudjaarsdag en vrijdag Nieuwjaarsdag: verschuif gerust een avond als dat beter uitkomt met de feestdagen."
+  ],
+  "verzonden": "2026-12-26"
+}

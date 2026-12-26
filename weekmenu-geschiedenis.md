@@ -2,6 +2,15 @@
 
 <!-- Gegenereerd uit weken/*.json door scripts/update_history.py. Niet met de hand bewerken. -->
 
+## Week 53 (2026) — 28-12 t/m 01-01
+Verzonden: 2026-12-26
+
+- Maandag 28-12: Zoetzure kip met noedels en roerbakgroente — eiwit: AH Scharrel kipfilet blokjes (kip) — recept: https://www.ah.nl/allerhande/recept/R-R1193641/zoetzure-kip-met-noedels-en-roerbakgroente
+- Dinsdag 29-12: Ketjap spareribs met reuzenbonensalade — eiwit: AH BBQ spareribs zoet (varken) — recept: https://www.ah.nl/allerhande/recept/R-R444892/ketjap-spareribs-met-reuzenbonensalade
+- Woensdag 30-12: Ravioli met kaas en spinazie — eiwit: AH Verse ravioli 5 formaggio met gorgonzola (vegetarisch) — recept: https://www.ah.nl/allerhande/recept/R-R614978/ravioli-met-kaas-en-spinazie
+- Donderdag 31-12: Ovenschotel met gehakt en groente — eiwit: AH Gemengd gehakt (half-om-half) — recept: https://www.ah.nl/allerhande/recept/R-R640382/ovenschotel-met-gehakt-en-groente
+- Vrijdag 01-01: Kipkluifjes met sesam — eiwit: AH Scharrel kipkluifjes (kip) — recept: https://www.ah.nl/allerhande/recept/R-R517058/kipkluifjes-met-sesam
+
 ## Week 52 (2026) — 21-12 t/m 25-12
 Verzonden: 2026-12-19
 
